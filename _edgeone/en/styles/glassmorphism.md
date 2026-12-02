@@ -2,7 +2,7 @@
 
 > Styles · `id: glassmorphism`
 
-A visual language that expresses floating layers as frosted glass: a blurred backdrop (backdrop-filter), a low-opacity fill and a thin white rim of light. Panels literally reveal the vivid background beneath them, so the style is about depth — it only works over rich, colorful content worth revealing.
+Build a glassmorphism CSS card with backdrop-filter. Try the live Aurora example, check contrast, and add a fallback for browsers without blur.
 
 **Aliases:** 毛玻璃 · 苹果那种透明玻璃效果 · 玻璃拟态 · 磨砂玻璃 · 玻璃效果 · 半透明模糊背景 · Frosted Glass · Glassmorphism UI
 

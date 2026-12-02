@@ -2,7 +2,7 @@
 
 > Styles · `id: minimalism`
 
-A visual language built on "less is more": generous whitespace, a restrained monochrome palette and very few type scales let the content speak. All decoration is stripped away; hierarchy is created purely by space, weight and rhythm. Quiet, restrained, content-first.
+Try a minimalist landing page with a working product demo. Compare desktop and mobile layouts, whitespace, type and the primary action.
 
 **Aliases:** 极简风 · 简约风格 · 性冷淡风 · 大量留白那种设计 · 性冷淡设计 · Minimal · Minimalist Design · Less is more
 
