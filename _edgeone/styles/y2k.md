@@ -45,24 +45,13 @@
 ## 交给 Agent 的任务 Prompt
 
 ```text
-用当前风格完成 ☆ CyberDream ☆ 同品牌完整页面，从原首屏延续到内容、具体操作结果和返回路径，而非孤立控件或局部 demo。保留品牌、首屏文案、素材、构图、tokens 与全部 variants。以当前 YAML preview 为品牌、原导航与 CTA 的事实来源，不替换成通用营销模板。
+以 /styles/y2k/ 为整页入口。标题表达：YOUR FUTURE IS LOADING；页面气质：来自千禧年的数字浪漫。。按最新整页图像提案设计布局、字体、图形、材质与组件；桌面区域构图为 "title title" "notes art" "variants art" "controls prompt"，不能只换颜色。
 
-保留 CyberDream 银紫粉浅渐变、圆体字、紫色 CTA、右侧数据图表与三张浅色功能卡，不把原文字替换成强制 background-clip 镀铬字或新增闪星组件。会员卡沿用浅粉蓝渐变、白色 2px 边、28px 圆角与 -2deg 轻倾斜；昵称和装扮属于卡片内容。
+首页入口固定在左上角，图标加“首页”，点击区域至少 44×44px；手机上不收进菜单。变体只使用 糖果塑料、镀铬金属、珠光幻彩，切换同步材质、构图或控件与提示词；保留用户已编辑文字。详情通过原生 dialog 打开，支持 Escape、焦点归还和浏览器前进后退。保留收藏、语言切换、风格指南与可编辑提示词；复制失败选中文本供手动复制。当前风格过渡基准 220ms，减少动态效果时取消动画。桌面、390px、320px 按内容重排。
 
-复用当前 preview.tokens：背景 linear-gradient(160deg,#DDE7F5 0%,#EFD3E8 55%,#C9C8F4 100%)；前景 #3A3A55；强调 #7B61FF / #fff；卡面 rgba(255,255,255,.78)；边框 #B8B8E0；圆角 20px；字体 ui-rounded, 'Arial Rounded MT Bold', 'PingFang SC', sans-serif；卡影 0 8px 18px rgba(123,97,255,.18)。
+实现入口为 src/components/atlas/AtlasPage.astro；逐风格顺序在 src/lib/atlas-designs.ts；交互在 src/lib/atlas-runtime.ts；整页样式在 src/styles/atlas-pages.css。既有 /style-scenes/ 独立案例保留，但不要重新嵌入详情页。
 
-dark 与 variants 复用 generic-style-pages.css 已有工作区选择器，不据通用历史变体重画首屏；保留 renderer 内各视觉面板的局部高光、渐变和投影。
-
-完整页面操作：
-立即进入后输入昵称、选择装扮生成对应会员卡，可修改后重做；音乐、装扮、星球、会员卡入口均有可查看内容，仅在本地生成身份。
-
-静态封面、详情演示与 /style-scenes/y2k/（英文 /en/style-scenes/y2k/）共用 renderer；静态封面不嵌套真实按钮，详情在独立文档中启用同款页面的语义控件与品牌内容延续。原导航和 CTA 必须到达对应内容或工作流，不用占位链接、仅变颜色或一句 toast 代替结果。
-
-操作状态仅存在当前页面内存；刷新、工具栏重载/重置与模式切换均恢复初始状态，不使用 localStorage 或 sessionStorage。页内清空/重置用于撤销本次操作，不暗示跨页或持久保存。
-
-提供返回、取消或清空/重置路径，说明仅当前页内存的状态边界；不伪装真实支付、邮件、登录、AI 或云同步。桌面、390px、320px 按内容换行重排，保留可读字号和触控目标，不整体缩小桌面页。控件有可访问名称、键盘操作、可见焦点；弹层支持关闭和焦点返回，表单校验与结果可被辅助技术读到；尊重 prefers-reduced-motion。
-
-不新增依赖。检查中英文、原导航与 CTA、具体结果、返回/重置和窄屏重排；报告实际运行的检查与待验项，不将实现要求写成已通过结论。
+先核对设计稿的构图、比例、字体、素材、组件和交互，再修改代码。不要把生成图当成可点击网页或实机截图；素材不含伪按钮与伪文字。验证首页始终可见可点、弹层历史、编辑保留、复制失败、键盘、移动端溢出与减少动态效果。使用 tests/atlas-pages.spec.mjs 保存真实浏览器截图与操作结果，报告未达成项。
 ```
 
 ### 其余层级 Prompt
@@ -71,21 +60,11 @@ dark 与 variants 复用 generic-style-pages.css 已有工作区选择器，不�
 
 **Design:** Y2K 设计规范：底色粉紫渐变（#FFC8F0 → #C8B8FF → #A8D8FF）或银白；主按钮 用胶囊形 + 铬渐变（灰白四段）+ 白高光内阴影；卡片为半透明糖果色圆角块， 顶部白色内发光；标题用气泡粗字或镀铬字（background-clip: text）；点缀 四角星闪光；深色模式用紫黑底 + 银铬高亮。
 
-**Implementation:** 用当前风格完成 ☆ CyberDream ☆ 同品牌完整页面，从原首屏延续到内容、具体操作结果和返回路径，而非孤立控件或局部 demo。保留品牌、首屏文案、素材、构图、tokens 与全部 variants。以当前 YAML preview 为品牌、原导航与 CTA 的事实来源，不替换成通用营销模板。
+**Implementation:** 以 /styles/y2k/ 为整页入口。标题表达：YOUR FUTURE IS LOADING；页面气质：来自千禧年的数字浪漫。。按最新整页图像提案设计布局、字体、图形、材质与组件；桌面区域构图为 "title title" "notes art" "variants art" "controls prompt"，不能只换颜色。
 
-保留 CyberDream 银紫粉浅渐变、圆体字、紫色 CTA、右侧数据图表与三张浅色功能卡，不把原文字替换成强制 background-clip 镀铬字或新增闪星组件。会员卡沿用浅粉蓝渐变、白色 2px 边、28px 圆角与 -2deg 轻倾斜；昵称和装扮属于卡片内容。
+首页入口固定在左上角，图标加“首页”，点击区域至少 44×44px；手机上不收进菜单。变体只使用 糖果塑料、镀铬金属、珠光幻彩，切换同步材质、构图或控件与提示词；保留用户已编辑文字。详情通过原生 dialog 打开，支持 Escape、焦点归还和浏览器前进后退。保留收藏、语言切换、风格指南与可编辑提示词；复制失败选中文本供手动复制。当前风格过渡基准 220ms，减少动态效果时取消动画。桌面、390px、320px 按内容重排。
 
-复用当前 preview.tokens：背景 linear-gradient(160deg,#DDE7F5 0%,#EFD3E8 55%,#C9C8F4 100%)；前景 #3A3A55；强调 #7B61FF / #fff；卡面 rgba(255,255,255,.78)；边框 #B8B8E0；圆角 20px；字体 ui-rounded, 'Arial Rounded MT Bold', 'PingFang SC', sans-serif；卡影 0 8px 18px rgba(123,97,255,.18)。
-
-dark 与 variants 复用 generic-style-pages.css 已有工作区选择器，不据通用历史变体重画首屏；保留 renderer 内各视觉面板的局部高光、渐变和投影。
-
-立即进入后输入昵称、选择装扮生成对应会员卡，可修改后重做；音乐、装扮、星球、会员卡入口均有可查看内容，仅在本地生成身份。
-
-静态封面、详情演示与 /style-scenes/y2k/（英文 /en/style-scenes/y2k/）共用 renderer；静态封面不嵌套真实按钮，详情在独立文档中启用同款页面的语义控件与品牌内容延续。原导航和 CTA 必须到达对应内容或工作流，不用占位链接、仅变颜色或一句 toast 代替结果。
-
-操作状态仅存在当前页面内存；刷新、工具栏重载/重置与模式切换均恢复初始状态，不使用 localStorage 或 sessionStorage。页内清空/重置用于撤销本次操作，不暗示跨页或持久保存。
-
-提供返回、取消或清空/重置路径，说明仅当前页内存的状态边界；不伪装真实支付、邮件、登录、AI 或云同步。桌面、390px、320px 按内容换行重排，保留可读字号和触控目标，不整体缩小桌面页。控件有可访问名称、键盘操作、可见焦点；弹层支持关闭和焦点返回，表单校验与结果可被辅助技术读到；尊重 prefers-reduced-motion。
+实现入口为 src/components/atlas/AtlasPage.astro；逐风格顺序在 src/lib/atlas-designs.ts；交互在 src/lib/atlas-runtime.ts；整页样式在 src/styles/atlas-pages.css。既有 /style-scenes/ 独立案例保留，但不要重新嵌入详情页。
 
 ## 相关概念
 

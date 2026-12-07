@@ -45,20 +45,13 @@ Grid first: a 12-column or simple 3×3 grid that every element snaps to — no a
 ## Agent task prompt
 
 ```text
-Build a complete VERTEX page in this style, extending the original hero into content, concrete operations and return paths rather than isolated controls or a partial demo. Preserve brand, hero copy, assets, composition, tokens and all variants. Keep preview.brand aligned with shared REFERENCE_BRANDS; ReferenceStyleScene defines the hero structure, actual navigation and assets.
+Build the full /en/styles/swiss-style/ page. Display direction: ORDNUNG / 02; Order is a visual language.. Follow the latest whole-page image proposal for layout, typography, artwork, materials and components. Desktop grid areas: "title title variants" "art notes controls" "prompt prompt prompt". Do not just recolour a template.
 
-Reuse .vertex-body with grid-template-columns: 49% 27% 24%: the IDEAS / BUILD / TOMORROW display, central copy and full #ff3511 poster. Use the existing Atlas Heavy (Anton) / Atlas Display / Impact condensed stack, 8.1cqw/.95 for the left display and 3.65cqw for poster type; retain Arial body copy and 1px column rules. Preserve the existing glyph-width treatment, not whole-page scaling. Continue with three case-study columns and red/black/paper-grey project art, stacking hero and cases below 600px. Do not introduce a 12-column 44px Helvetica section or restrict red to indices/rules; use the existing document dark/variants selectors.
+Keep an icon plus Home link fixed at the top left, at least 44×44px, visible on mobile without opening a menu. Variants: Zurich School, Basel School, New Swiss. Update the design and prompt without overwriting manual edits. Native dialogs support Escape, focus return and browser Back/Forward. Preserve saves, locale switching, style guide and editable prompts; select text for manual copy when clipboard access fails. Base transition: 80ms, disabled with reduced motion. Reflow at desktop, 390px and 320px.
 
-Full-page operations:
-Explore work opens selected projects; inspect NORTH / OPEN / FORM and return. The menu reaches WORK / STUDIO / APPROACH / CONTACT. Validate name, email and brief and show an editable local summary without sending email; the language control opens the translated page.
+Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Keep the legacy /style-scenes/ examples separate; do not embed them into the detail page.
 
-Share one renderer between static covers, the detail experience and /style-scenes/swiss-style/ (English /en/style-scenes/swiss-style/). Static covers contain no nested live buttons; the detail experience enables the same page’s semantic controls and brand continuation in an independent document. Original navigation and CTAs reach actual content or workflows, not placeholder links, color-only changes or one-line toasts.
-
-Interaction state lives only in this page’s memory. Reload, toolbar reset and mode changes restore initial state; do not use localStorage or sessionStorage. In-page clear/reset undoes this visit’s operations without implying cross-page or persistent saves.
-
-Provide return, cancel or clear/reset paths and disclose the page-memory state boundary; never fake real payments, email, login, AI or cloud sync. Reflow desktop, 390px and 320px layouts with readable text and usable targets rather than shrinking the desktop page. Give controls accessible names, keyboard access and visible focus; overlays close and return focus, validation/results are announced; respect prefers-reduced-motion.
-
-Add no dependencies. Check both languages, original navigation/CTAs, concrete results, return/reset and narrow reflow; report checks actually run and pending items, never requirements as passed results.
+Compare composition, proportions, typography, artwork and interactions before changing code. Never treat a generated image as a functional page or runtime screenshot. Verify Home visibility, dialog history, preserved edits, clipboard failure, keyboard, narrow layouts and reduced motion. Capture actual screenshots and outcomes with tests/atlas-pages.spec.mjs and report remaining gaps.
 ```
 
 ### Other prompt layers
@@ -67,17 +60,11 @@ Add no dependencies. Check both languages, original navigation/CTAs, concrete re
 
 **Design:** "Swiss style spec: white ground, black Helvetica (or Inter); a 12-column grid everything aligns to; headings at 4x+ body size; one red #E30613 for indices and heavy rules only; generous modular whitespace (multiples of 8); no shadows, gradients or big radii. Dark mode: near-black ground, inverted text, red retained."
 
-**Implementation:** Build a complete VERTEX page in this style, extending the original hero into content, concrete operations and return paths rather than isolated controls or a partial demo. Preserve brand, hero copy, assets, composition, tokens and all variants. Keep preview.brand aligned with shared REFERENCE_BRANDS; ReferenceStyleScene defines the hero structure, actual navigation and assets.
+**Implementation:** Build the full /en/styles/swiss-style/ page. Display direction: ORDNUNG / 02; Order is a visual language.. Follow the latest whole-page image proposal for layout, typography, artwork, materials and components. Desktop grid areas: "title title variants" "art notes controls" "prompt prompt prompt". Do not just recolour a template.
 
-Reuse .vertex-body with grid-template-columns: 49% 27% 24%: the IDEAS / BUILD / TOMORROW display, central copy and full #ff3511 poster. Use the existing Atlas Heavy (Anton) / Atlas Display / Impact condensed stack, 8.1cqw/.95 for the left display and 3.65cqw for poster type; retain Arial body copy and 1px column rules. Preserve the existing glyph-width treatment, not whole-page scaling. Continue with three case-study columns and red/black/paper-grey project art, stacking hero and cases below 600px. Do not introduce a 12-column 44px Helvetica section or restrict red to indices/rules; use the existing document dark/variants selectors.
+Keep an icon plus Home link fixed at the top left, at least 44×44px, visible on mobile without opening a menu. Variants: Zurich School, Basel School, New Swiss. Update the design and prompt without overwriting manual edits. Native dialogs support Escape, focus return and browser Back/Forward. Preserve saves, locale switching, style guide and editable prompts; select text for manual copy when clipboard access fails. Base transition: 80ms, disabled with reduced motion. Reflow at desktop, 390px and 320px.
 
-Explore work opens selected projects; inspect NORTH / OPEN / FORM and return. The menu reaches WORK / STUDIO / APPROACH / CONTACT. Validate name, email and brief and show an editable local summary without sending email; the language control opens the translated page.
-
-Share one renderer between static covers, the detail experience and /style-scenes/swiss-style/ (English /en/style-scenes/swiss-style/). Static covers contain no nested live buttons; the detail experience enables the same page’s semantic controls and brand continuation in an independent document. Original navigation and CTAs reach actual content or workflows, not placeholder links, color-only changes or one-line toasts.
-
-Interaction state lives only in this page’s memory. Reload, toolbar reset and mode changes restore initial state; do not use localStorage or sessionStorage. In-page clear/reset undoes this visit’s operations without implying cross-page or persistent saves.
-
-Provide return, cancel or clear/reset paths and disclose the page-memory state boundary; never fake real payments, email, login, AI or cloud sync. Reflow desktop, 390px and 320px layouts with readable text and usable targets rather than shrinking the desktop page. Give controls accessible names, keyboard access and visible focus; overlays close and return focus, validation/results are announced; respect prefers-reduced-motion.
+Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Keep the legacy /style-scenes/ examples separate; do not embed them into the detail page.
 
 ## Related
 
