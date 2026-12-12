@@ -64,10 +64,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [search-filtering](/en/patterns/search-filtering) — Used with
-- [checkbox](/en/components/checkbox) — Similar
-- [drawer](/en/components/drawer) — Similar
-- [search](/en/pages/search) — Used with
+- [search-filtering](/en/patterns/search-filtering/) — Used with
+- [checkbox](/en/components/checkbox/) — Similar
+- [drawer](/en/components/drawer/) — Similar
+- [search](/en/pages/search/) — Used with
 
 ## Applicable styles
 
@@ -80,4 +80,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/filter-panel.json` · Site: /en/components/filter-panel
+JSON: `/api/concept/components/filter-panel.json` · Site: /en/components/filter-panel/

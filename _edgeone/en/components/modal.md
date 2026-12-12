@@ -84,17 +84,17 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [drawer](/en/components/drawer) — Alternative
-- [popover](/en/components/popover) — Alternative
-- [toast](/en/components/toast) — Similar
-- [alert](/en/components/alert) — Similar
+- [drawer](/en/components/drawer/) — Alternative
+- [popover](/en/components/popover/) — Alternative
+- [toast](/en/components/toast/) — Similar
+- [alert](/en/components/alert/) — Similar
 
 ## Confusable
 
-- [drawer](/en/components/drawer) — A drawer slides from an edge with more room; a modal is centered and more interrupting.
-- [popover](/en/components/popover) — A popover is non-modal and anchored; a modal dims the page and blocks.
-- [alert](/en/components/alert) — Alert is in-page messaging; a modal is a blocking overlay.
-- [lightbox](/en/components/lightbox) — Lightbox is media zoom; a modal hosts general tasks.
+- [drawer](/en/components/drawer/) — A drawer slides from an edge with more room; a modal is centered and more interrupting.
+- [popover](/en/components/popover/) — A popover is non-modal and anchored; a modal dims the page and blocks.
+- [alert](/en/components/alert/) — Alert is in-page messaging; a modal is a blocking overlay.
+- [lightbox](/en/components/lightbox/) — Lightbox is media zoom; a modal hosts general tasks.
 
 ## Applicable styles
 
@@ -107,4 +107,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/modal.json` · Site: /en/components/modal
+JSON: `/api/concept/components/modal.json` · Site: /en/components/modal/

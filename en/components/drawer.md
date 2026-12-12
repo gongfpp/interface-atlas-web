@@ -71,10 +71,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [modal](/interface-atlas-web/en/components/modal) — Alternative
-- [sidebar](/interface-atlas-web/en/components/sidebar) — Similar
-- [popover](/interface-atlas-web/en/components/popover) — Alternative
-- [drawer-slide](/interface-atlas-web/en/motion/drawer-slide) — Used with
+- [modal](/interface-atlas-web/en/components/modal/) — Alternative
+- [sidebar](/interface-atlas-web/en/components/sidebar/) — Similar
+- [popover](/interface-atlas-web/en/components/popover/) — Alternative
+- [drawer-slide](/interface-atlas-web/en/motion/drawer-slide/) — Used with
 
 ## Applicable styles
 
@@ -87,4 +87,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/drawer.json` · Site: /interface-atlas-web/en/components/drawer
+JSON: `/interface-atlas-web/api/concept/components/drawer.json` · Site: /interface-atlas-web/en/components/drawer/

@@ -70,9 +70,9 @@
 
 ## 相关概念
 
-- [checkbox](/components/checkbox) — 相似概念
-- [press-feedback](/motion/press-feedback) — 搭配使用
-- [settings](/pages/settings) — 搭配使用
+- [checkbox](/components/checkbox/) — 相似概念
+- [press-feedback](/motion/press-feedback/) — 搭配使用
+- [settings](/pages/settings/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -85,4 +85,4 @@
 
 ---
 
-JSON: `/api/concept/components/switch.json` · 站点: /components/switch
+JSON: `/api/concept/components/switch.json` · 站点: /components/switch/

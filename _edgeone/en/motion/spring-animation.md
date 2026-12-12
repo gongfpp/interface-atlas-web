@@ -63,9 +63,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [elastic-bounce](/en/motion/elastic-bounce) — Alternative
-- [press-feedback](/en/motion/press-feedback) — Used with
-- [hover-lift](/en/motion/hover-lift) — Used with
+- [elastic-bounce](/en/motion/elastic-bounce/) — Alternative
+- [press-feedback](/en/motion/press-feedback/) — Used with
+- [hover-lift](/en/motion/hover-lift/) — Used with
 
 ## Sources
 
@@ -75,4 +75,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/motion/spring-animation.json` · Site: /en/motion/spring-animation
+JSON: `/api/concept/motion/spring-animation.json` · Site: /en/motion/spring-animation/

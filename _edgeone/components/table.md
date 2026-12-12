@@ -70,10 +70,10 @@
 
 ## 相关概念
 
-- [card](/components/card) — 替代方案
-- [pagination](/components/pagination) — 相似概念
-- [filter-panel](/components/filter-panel) — 相似概念
-- [master-detail](/patterns/master-detail) — 搭配使用
+- [card](/components/card/) — 替代方案
+- [pagination](/components/pagination/) — 相似概念
+- [filter-panel](/components/filter-panel/) — 相似概念
+- [master-detail](/patterns/master-detail/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -86,4 +86,4 @@
 
 ---
 
-JSON: `/api/concept/components/table.json` · 站点: /components/table
+JSON: `/api/concept/components/table.json` · 站点: /components/table/

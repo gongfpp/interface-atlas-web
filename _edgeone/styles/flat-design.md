@@ -68,11 +68,11 @@
 
 ## 相关概念
 
-- [minimalism](/styles/minimalism) — 相似概念
-- [skeuomorphism](/styles/skeuomorphism) — 相似概念
-- [swiss-style](/styles/swiss-style) — 相似概念
-- [button](/components/button) — 影响组件
-- [card](/components/card) — 影响组件
+- [minimalism](/styles/minimalism/) — 相似概念
+- [skeuomorphism](/styles/skeuomorphism/) — 相似概念
+- [swiss-style](/styles/swiss-style/) — 相似概念
+- [button](/components/button/) — 影响组件
+- [card](/components/card/) — 影响组件
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/styles/flat-design.json` · 站点: /styles/flat-design
+JSON: `/api/concept/styles/flat-design.json` · 站点: /styles/flat-design/

@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [editorial](/en/styles/editorial) — Used with
-- [landing-page](/en/pages/landing-page) — Used with
-- [scroll-reveal](/en/motion/scroll-reveal) — Similar
-- [text-reveal](/en/motion/text-reveal) — Similar
+- [editorial](/en/styles/editorial/) — Used with
+- [landing-page](/en/pages/landing-page/) — Used with
+- [scroll-reveal](/en/motion/scroll-reveal/) — Similar
+- [text-reveal](/en/motion/text-reveal/) — Similar
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/marquee.json` · Site: /en/motion/marquee
+JSON: `/api/concept/motion/marquee.json` · Site: /en/motion/marquee/

@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [timeline](/components/timeline) — 包含组件
-- [card](/components/card) — 包含组件
-- [button](/components/button) — 包含组件
-- [confetti](/motion/confetti) — 搭配使用
-- [checkout](/pages/checkout) — 相似概念
+- [timeline](/components/timeline/) — 包含组件
+- [card](/components/card/) — 包含组件
+- [button](/components/button/) — 包含组件
+- [confetti](/motion/confetti/) — 搭配使用
+- [checkout](/pages/checkout/) — 相似概念
 
 ## Sources
 
@@ -80,4 +80,4 @@
 
 ---
 
-JSON: `/api/concept/pages/order-confirmation.json` · 站点: /pages/order-confirmation
+JSON: `/api/concept/pages/order-confirmation.json` · 站点: /pages/order-confirmation/

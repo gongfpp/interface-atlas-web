@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [elastic-bounce](/motion/elastic-bounce) — 相似概念
-- [empty-state](/patterns/empty-state) — 搭配使用
-- [button](/components/button) — 应用于
-- [optimistic-ui](/patterns/optimistic-ui) — 搭配使用
+- [elastic-bounce](/motion/elastic-bounce/) — 相似概念
+- [empty-state](/patterns/empty-state/) — 搭配使用
+- [button](/components/button/) — 应用于
+- [optimistic-ui](/patterns/optimistic-ui/) — 搭配使用
 
 ## Sources
 
@@ -68,4 +68,4 @@
 
 ---
 
-JSON: `/api/concept/motion/confetti.json` · 站点: /motion/confetti
+JSON: `/api/concept/motion/confetti.json` · 站点: /motion/confetti/

@@ -68,12 +68,12 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [organic](/en/styles/organic) — Similar
-- [neobrutalism](/en/styles/neobrutalism) — Similar
-- [minimalism](/en/styles/minimalism) — Alternative
-- [empty-state](/en/patterns/empty-state) — Used with
-- [button](/en/components/button) — Affects
-- [card](/en/components/card) — Affects
+- [organic](/en/styles/organic/) — Similar
+- [neobrutalism](/en/styles/neobrutalism/) — Similar
+- [minimalism](/en/styles/minimalism/) — Alternative
+- [empty-state](/en/patterns/empty-state/) — Used with
+- [button](/en/components/button/) — Affects
+- [card](/en/components/card/) — Affects
 
 ## Sources
 
@@ -82,4 +82,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/hand-drawn.json` · Site: /en/styles/hand-drawn
+JSON: `/api/concept/styles/hand-drawn.json` · Site: /en/styles/hand-drawn/

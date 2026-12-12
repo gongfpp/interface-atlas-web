@@ -58,11 +58,11 @@
 
 ## 相关概念
 
-- [sidebar](/components/sidebar) — 搭配使用
-- [table](/components/table) — 搭配使用
-- [card](/components/card) — 搭配使用
-- [drawer](/components/drawer) — 搭配使用
-- [tabs](/components/tabs) — 搭配使用
+- [sidebar](/components/sidebar/) — 搭配使用
+- [table](/components/table/) — 搭配使用
+- [card](/components/card/) — 搭配使用
+- [drawer](/components/drawer/) — 搭配使用
+- [tabs](/components/tabs/) — 搭配使用
 
 ## Sources
 
@@ -71,4 +71,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/master-detail.json` · 站点: /patterns/master-detail
+JSON: `/api/concept/patterns/master-detail.json` · 站点: /patterns/master-detail/

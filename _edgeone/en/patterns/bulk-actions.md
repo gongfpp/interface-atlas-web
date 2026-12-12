@@ -57,10 +57,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [table](/en/components/table) — Used with
-- [checkbox](/en/components/checkbox) — Used with
-- [undo-action](/en/patterns/undo-action) — Used with
-- [filter-panel](/en/components/filter-panel) — Used with
+- [table](/en/components/table/) — Used with
+- [checkbox](/en/components/checkbox/) — Used with
+- [undo-action](/en/patterns/undo-action/) — Used with
+- [filter-panel](/en/components/filter-panel/) — Used with
 
 ## Sources
 
@@ -70,4 +70,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/bulk-actions.json` · Site: /en/patterns/bulk-actions
+JSON: `/api/concept/patterns/bulk-actions.json` · Site: /en/patterns/bulk-actions/

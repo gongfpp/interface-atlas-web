@@ -63,10 +63,10 @@
 
 ## 相关概念
 
-- [hover-lift](/motion/hover-lift) — 替代方案
-- [press-feedback](/motion/press-feedback) — 相似概念
-- [button](/components/button) — 应用于
-- [glassmorphism](/styles/glassmorphism) — 搭配使用
+- [hover-lift](/motion/hover-lift/) — 替代方案
+- [press-feedback](/motion/press-feedback/) — 相似概念
+- [button](/components/button/) — 应用于
+- [glassmorphism](/styles/glassmorphism/) — 搭配使用
 
 ## Sources
 
@@ -74,4 +74,4 @@
 
 ---
 
-JSON: `/api/concept/motion/hover-glow.json` · 站点: /motion/hover-glow
+JSON: `/api/concept/motion/hover-glow.json` · 站点: /motion/hover-glow/

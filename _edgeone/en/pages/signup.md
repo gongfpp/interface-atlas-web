@@ -72,10 +72,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [input](/en/components/input) — Contains
-- [button](/en/components/button) — Contains
-- [form-validation](/en/patterns/form-validation) — Uses pattern
-- [login](/en/pages/login) — Alternative
+- [input](/en/components/input/) — Contains
+- [button](/en/components/button/) — Contains
+- [form-validation](/en/patterns/form-validation/) — Uses pattern
+- [login](/en/pages/login/) — Alternative
 
 ## Sources
 
@@ -84,4 +84,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/signup.json` · Site: /en/pages/signup
+JSON: `/api/concept/pages/signup.json` · Site: /en/pages/signup/

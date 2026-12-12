@@ -73,13 +73,13 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [keyboard-navigation](/en/a11y/keyboard-navigation) — Used with
-- [navbar](/en/components/navbar) — Used with
-- [focus-ring](/en/a11y/focus-ring) — Used with
+- [keyboard-navigation](/en/a11y/keyboard-navigation/) — Used with
+- [navbar](/en/components/navbar/) — Used with
+- [focus-ring](/en/a11y/focus-ring/) — Used with
 
 ## Confusable
 
-- [navbar](/en/components/navbar) — navbar is the long nav being skipped, not the skipping mechanism — making "skip nav" its first item defeats the point.
+- [navbar](/en/components/navbar/) — navbar is the long nav being skipped, not the skipping mechanism — making "skip nav" its first item defeats the point.
 
 ## Sources
 
@@ -88,4 +88,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/a11y/skip-link.json` · Site: /en/a11y/skip-link
+JSON: `/api/concept/a11y/skip-link.json` · Site: /en/a11y/skip-link/

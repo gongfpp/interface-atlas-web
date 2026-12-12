@@ -62,9 +62,9 @@
 
 ## 相关概念
 
-- [badge](/components/badge) — 相似概念
-- [dropdown](/components/dropdown) — 相似概念
-- [profile](/pages/profile) — 搭配使用
+- [badge](/components/badge/) — 相似概念
+- [dropdown](/components/dropdown/) — 相似概念
+- [profile](/pages/profile/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -77,4 +77,4 @@
 
 ---
 
-JSON: `/api/concept/components/avatar.json` · 站点: /components/avatar
+JSON: `/api/concept/components/avatar.json` · 站点: /components/avatar/

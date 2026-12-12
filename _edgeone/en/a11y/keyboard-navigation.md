@@ -73,14 +73,14 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [focus-ring](/en/a11y/focus-ring) — Used with
-- [skip-link](/en/a11y/skip-link) — Used with
-- [menu](/en/components/menu) — Used with
-- [command-palette](/en/components/command-palette) — Used with
+- [focus-ring](/en/a11y/focus-ring/) — Used with
+- [skip-link](/en/a11y/skip-link/) — Used with
+- [menu](/en/components/menu/) — Used with
+- [command-palette](/en/components/command-palette/) — Used with
 
 ## Confusable
 
-- [tabs](/en/components/tabs) — tabs is the tab component; the Tab key in keyboard-navigation is the focus-mover — same word, different things.
+- [tabs](/en/components/tabs/) — tabs is the tab component; the Tab key in keyboard-navigation is the focus-mover — same word, different things.
 
 ## Sources
 
@@ -89,4 +89,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/a11y/keyboard-navigation.json` · Site: /en/a11y/keyboard-navigation
+JSON: `/api/concept/a11y/keyboard-navigation.json` · Site: /en/a11y/keyboard-navigation/

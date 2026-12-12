@@ -78,10 +78,10 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ## Related
 
-- [skeuomorphism](/en/styles/skeuomorphism) — Similar
-- [claymorphism](/en/styles/claymorphism) — Similar
-- [minimalism](/en/styles/minimalism) — Similar
-- [button](/en/components/button) — Affects
+- [skeuomorphism](/en/styles/skeuomorphism/) — Similar
+- [claymorphism](/en/styles/claymorphism/) — Similar
+- [minimalism](/en/styles/minimalism/) — Similar
+- [button](/en/components/button/) — Affects
 
 ## Sources
 
@@ -89,4 +89,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/api/concept/styles/neumorphism.json` · Site: /en/styles/neumorphism
+JSON: `/api/concept/styles/neumorphism.json` · Site: /en/styles/neumorphism/

@@ -80,10 +80,10 @@
 
 ## 相关概念
 
-- [loading-spinner](/motion/loading-spinner) — 替代方案
-- [skeleton-loading](/patterns/skeleton-loading) — 替代方案
-- [number-counter](/motion/number-counter) — 搭配使用
-- [optimistic-ui](/patterns/optimistic-ui) — 搭配使用
+- [loading-spinner](/motion/loading-spinner/) — 替代方案
+- [skeleton-loading](/patterns/skeleton-loading/) — 替代方案
+- [number-counter](/motion/number-counter/) — 搭配使用
+- [optimistic-ui](/patterns/optimistic-ui/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -96,4 +96,4 @@
 
 ---
 
-JSON: `/api/concept/components/progress-bar.json` · 站点: /components/progress-bar
+JSON: `/api/concept/components/progress-bar.json` · 站点: /components/progress-bar/

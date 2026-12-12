@@ -56,10 +56,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [scroll-reveal](/en/motion/scroll-reveal) — Similar
-- [text-reveal](/en/motion/text-reveal) — Similar
-- [card](/en/components/card) — Applies to
-- [menu](/en/components/menu) — Applies to
+- [scroll-reveal](/en/motion/scroll-reveal/) — Similar
+- [text-reveal](/en/motion/text-reveal/) — Similar
+- [card](/en/components/card/) — Applies to
+- [menu](/en/components/menu/) — Applies to
 
 ## Sources
 
@@ -67,4 +67,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/stagger-reveal.json` · Site: /en/motion/stagger-reveal
+JSON: `/api/concept/motion/stagger-reveal.json` · Site: /en/motion/stagger-reveal/

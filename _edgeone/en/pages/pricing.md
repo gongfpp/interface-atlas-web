@@ -67,11 +67,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [card](/en/components/card) — Contains
-- [badge](/en/components/badge) — Contains
-- [switch](/en/components/switch) — Contains
-- [accordion](/en/components/accordion) — Contains
-- [table](/en/components/table) — Contains
+- [card](/en/components/card/) — Contains
+- [badge](/en/components/badge/) — Contains
+- [switch](/en/components/switch/) — Contains
+- [accordion](/en/components/accordion/) — Contains
+- [table](/en/components/table/) — Contains
 
 ## Sources
 
@@ -80,4 +80,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/pricing.json` · Site: /en/pages/pricing
+JSON: `/api/concept/pages/pricing.json` · Site: /en/pages/pricing/

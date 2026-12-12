@@ -45,24 +45,13 @@ Give the primaries fixed roles: red as the hero plane, yellow the warm accent, b
 ## Agent task prompt
 
 ```text
-Build a complete BAUHAUS page in this style, extending the original hero into content, concrete operations and return paths rather than isolated controls or a partial demo. Preserve brand, hero copy, assets, composition, tokens and all variants. The current YAML preview is authoritative for the brand, original navigation and CTAs; never substitute a generic marketing template.
+Build the full /en/styles/bauhaus/ page. Display direction: BAU / HAUS; Geometry builds clarity.. Follow the latest whole-page image proposal for layout, typography, artwork, materials and components. Desktop grid areas: "title variants variants notes" "title art art controls" "title prompt prompt prompt". Do not just recolour a template.
 
-Keep BAUHAUS’s cream hero, red primary action and red/blue/yellow cards. Use the original StyleSignatureArt SVG: a large red circle, blue rectangle, yellow triangle, black axis and fine measurement frame touch and overlap without floating icons or shadows. Tighten the uppercase headline. Continue the workshop with a quarter-grid canvas, an empty-state cross, a clear selected outline and the 0 / 12 counter.
+Keep an icon plus Home link fixed at the top left, at least 44×44px, visible on mobile without opening a menu. Variants: Weimar, Dessau, Contemporary Bauhaus. Update the design and prompt without overwriting manual edits. Native dialogs support Escape, focus return and browser Back/Forward. Preserve saves, locale switching, style guide and editable prompts; select text for manual copy when clipboard access fails. Base transition: 80ms, disabled with reduced motion. Reflow at desktop, 390px and 320px.
 
-Reuse current preview.tokens: background #F4EFE6; foreground #141414; accent #E23B2E / #000; card #FFFFFF; border #141414; radius 0px; font 'Helvetica Neue', 'PingFang SC', 'Noto Sans CJK SC', sans-serif; card shadow none.
+Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Keep the legacy /style-scenes/ examples separate; do not embed them into the detail page.
 
-Reuse existing workspace tokens for dark and variants. Share StyleSignatureArt and style-signatures.css between cover and page, preserving the paper, geometric or radio materials. Reflow content on narrow screens.
-
-Full-page operations:
-Enter the workshop, choose a red circle, blue square or yellow triangle and place up to 12 shapes on the canvas, then clear and restart. Form, Color and Workshop have matching content.
-
-Share one renderer between static covers, the detail experience and /style-scenes/bauhaus/ (English /en/style-scenes/bauhaus/). Static covers contain no nested live buttons; the detail experience enables the same page’s semantic controls and brand continuation in an independent document. Original navigation and CTAs reach actual content or workflows, not placeholder links, color-only changes or one-line toasts.
-
-Interaction state lives only in this page’s memory. Reload, toolbar reset and mode changes restore initial state; do not use localStorage or sessionStorage. In-page clear/reset undoes this visit’s operations without implying cross-page or persistent saves.
-
-Provide return, cancel or clear/reset paths and disclose the page-memory state boundary; never fake real payments, email, login, AI or cloud sync. Reflow desktop, 390px and 320px layouts with readable text and usable targets rather than shrinking the desktop page. Give controls accessible names, keyboard access and visible focus; overlays close and return focus, validation/results are announced; respect prefers-reduced-motion.
-
-Add no dependencies. Check both languages, original navigation/CTAs, concrete results, return/reset and narrow reflow; report checks actually run and pending items, never requirements as passed results.
+Compare composition, proportions, typography, artwork and interactions before changing code. Never treat a generated image as a functional page or runtime screenshot. Verify Home visibility, dialog history, preserved edits, clipboard failure, keyboard, narrow layouts and reduced motion. Capture actual screenshots and outcomes with tests/atlas-pages.spec.mjs and report remaining gaps.
 ```
 
 ### Other prompt layers
@@ -71,29 +60,19 @@ Add no dependencies. Check both languages, original navigation/CTAs, concrete re
 
 **Design:** "Bauhaus spec: cream #F4EFE6 or black ground; hero geometry (at least two of red circle, yellow triangle, blue square) interlocking with type; black geometric sans, uppercase or heavy; no gradients, shadows or textures; asymmetric yet balanced. Dark mode on near-black with primaries lifted one step."
 
-**Implementation:** Build a complete BAUHAUS page in this style, extending the original hero into content, concrete operations and return paths rather than isolated controls or a partial demo. Preserve brand, hero copy, assets, composition, tokens and all variants. The current YAML preview is authoritative for the brand, original navigation and CTAs; never substitute a generic marketing template.
+**Implementation:** Build the full /en/styles/bauhaus/ page. Display direction: BAU / HAUS; Geometry builds clarity.. Follow the latest whole-page image proposal for layout, typography, artwork, materials and components. Desktop grid areas: "title variants variants notes" "title art art controls" "title prompt prompt prompt". Do not just recolour a template.
 
-Keep BAUHAUS’s cream hero, red primary action and red/blue/yellow cards. Use the original StyleSignatureArt SVG: a large red circle, blue rectangle, yellow triangle, black axis and fine measurement frame touch and overlap without floating icons or shadows. Tighten the uppercase headline. Continue the workshop with a quarter-grid canvas, an empty-state cross, a clear selected outline and the 0 / 12 counter.
+Keep an icon plus Home link fixed at the top left, at least 44×44px, visible on mobile without opening a menu. Variants: Weimar, Dessau, Contemporary Bauhaus. Update the design and prompt without overwriting manual edits. Native dialogs support Escape, focus return and browser Back/Forward. Preserve saves, locale switching, style guide and editable prompts; select text for manual copy when clipboard access fails. Base transition: 80ms, disabled with reduced motion. Reflow at desktop, 390px and 320px.
 
-Reuse current preview.tokens: background #F4EFE6; foreground #141414; accent #E23B2E / #000; card #FFFFFF; border #141414; radius 0px; font 'Helvetica Neue', 'PingFang SC', 'Noto Sans CJK SC', sans-serif; card shadow none.
-
-Reuse existing workspace tokens for dark and variants. Share StyleSignatureArt and style-signatures.css between cover and page, preserving the paper, geometric or radio materials. Reflow content on narrow screens.
-
-Enter the workshop, choose a red circle, blue square or yellow triangle and place up to 12 shapes on the canvas, then clear and restart. Form, Color and Workshop have matching content.
-
-Share one renderer between static covers, the detail experience and /style-scenes/bauhaus/ (English /en/style-scenes/bauhaus/). Static covers contain no nested live buttons; the detail experience enables the same page’s semantic controls and brand continuation in an independent document. Original navigation and CTAs reach actual content or workflows, not placeholder links, color-only changes or one-line toasts.
-
-Interaction state lives only in this page’s memory. Reload, toolbar reset and mode changes restore initial state; do not use localStorage or sessionStorage. In-page clear/reset undoes this visit’s operations without implying cross-page or persistent saves.
-
-Provide return, cancel or clear/reset paths and disclose the page-memory state boundary; never fake real payments, email, login, AI or cloud sync. Reflow desktop, 390px and 320px layouts with readable text and usable targets rather than shrinking the desktop page. Give controls accessible names, keyboard access and visible focus; overlays close and return focus, validation/results are announced; respect prefers-reduced-motion.
+Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Keep the legacy /style-scenes/ examples separate; do not embed them into the detail page.
 
 ## Related
 
-- [swiss-style](/interface-atlas-web/en/styles/swiss-style) — Similar
-- [memphis](/interface-atlas-web/en/styles/memphis) — Similar
-- [flat-design](/interface-atlas-web/en/styles/flat-design) — Similar
-- [button](/interface-atlas-web/en/components/button) — Affects
-- [card](/interface-atlas-web/en/components/card) — Affects
+- [swiss-style](/interface-atlas-web/en/styles/swiss-style/) — Similar
+- [memphis](/interface-atlas-web/en/styles/memphis/) — Similar
+- [flat-design](/interface-atlas-web/en/styles/flat-design/) — Similar
+- [button](/interface-atlas-web/en/components/button/) — Affects
+- [card](/interface-atlas-web/en/components/card/) — Affects
 
 ## Sources
 
@@ -102,4 +81,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/bauhaus.json` · Site: /interface-atlas-web/en/styles/bauhaus
+JSON: `/interface-atlas-web/api/concept/styles/bauhaus.json` · Site: /interface-atlas-web/en/styles/bauhaus/

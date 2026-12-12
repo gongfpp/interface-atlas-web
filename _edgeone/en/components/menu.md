@@ -74,16 +74,16 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [dropdown](/en/components/dropdown) — Similar
-- [navbar](/en/components/navbar) — Alternative
-- [command-palette](/en/components/command-palette) — Similar
-- [popover](/en/components/popover) — Similar
+- [dropdown](/en/components/dropdown/) — Similar
+- [navbar](/en/components/navbar/) — Alternative
+- [command-palette](/en/components/command-palette/) — Similar
+- [popover](/en/components/popover/) — Similar
 
 ## Confusable
 
-- [dropdown](/en/components/dropdown) — Dropdown is the full button+menu control; Menu is only the popup command list.
-- [navbar](/en/components/navbar) — Navbar jumps to destinations; Menu runs immediate commands.
-- [select](/en/components/select) — Select picks a value for a form; Menu triggers an action.
+- [dropdown](/en/components/dropdown/) — Dropdown is the full button+menu control; Menu is only the popup command list.
+- [navbar](/en/components/navbar/) — Navbar jumps to destinations; Menu runs immediate commands.
+- [select](/en/components/select/) — Select picks a value for a form; Menu triggers an action.
 
 ## Applicable styles
 
@@ -96,4 +96,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/menu.json` · Site: /en/components/menu
+JSON: `/api/concept/components/menu.json` · Site: /en/components/menu/

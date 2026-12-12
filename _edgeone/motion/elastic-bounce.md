@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [press-feedback](/motion/press-feedback) — 相似概念
-- [magnetic-button](/motion/magnetic-button) — 相似概念
-- [confetti](/motion/confetti) — 相似概念
-- [card](/components/card) — 应用于
+- [press-feedback](/motion/press-feedback/) — 相似概念
+- [magnetic-button](/motion/magnetic-button/) — 相似概念
+- [confetti](/motion/confetti/) — 相似概念
+- [card](/components/card/) — 应用于
 
 ## Sources
 
@@ -68,4 +68,4 @@
 
 ---
 
-JSON: `/api/concept/motion/elastic-bounce.json` · 站点: /motion/elastic-bounce
+JSON: `/api/concept/motion/elastic-bounce.json` · 站点: /motion/elastic-bounce/

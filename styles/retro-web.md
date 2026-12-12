@@ -78,14 +78,14 @@
 
 ## 相关概念
 
-- [pixel-art](/interface-atlas-web/styles/pixel-art) — 相似概念
-- [skeuomorphism](/interface-atlas-web/styles/skeuomorphism) — 相似概念
-- [y2k](/interface-atlas-web/styles/y2k) — 相似概念
-- [tabs](/interface-atlas-web/components/tabs) — 搭配使用
+- [pixel-art](/interface-atlas-web/styles/pixel-art/) — 相似概念
+- [skeuomorphism](/interface-atlas-web/styles/skeuomorphism/) — 相似概念
+- [y2k](/interface-atlas-web/styles/y2k/) — 相似概念
+- [tabs](/interface-atlas-web/components/tabs/) — 搭配使用
 
 ## 容易混淆
 
-- [pixel-art](/interface-atlas-web/styles/pixel-art) — 像素艺术由点阵与有限色板定义；复古互联网由页面结构、超链接和旧浏览器视觉语汇定义，可包含照片与常规文字。
+- [pixel-art](/interface-atlas-web/styles/pixel-art/) — 像素艺术由点阵与有限色板定义；复古互联网由页面结构、超链接和旧浏览器视觉语汇定义，可包含照片与常规文字。
 
 ## Sources
 
@@ -94,4 +94,4 @@
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/retro-web.json` · 站点: /interface-atlas-web/styles/retro-web
+JSON: `/interface-atlas-web/api/concept/styles/retro-web.json` · 站点: /interface-atlas-web/styles/retro-web/

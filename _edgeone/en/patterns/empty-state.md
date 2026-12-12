@@ -59,11 +59,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [skeleton-loading](/en/patterns/skeleton-loading) — Similar
-- [onboarding-tour](/en/patterns/onboarding-tour) — Similar
-- [button](/en/components/button) — Used with
-- [search-filtering](/en/patterns/search-filtering) — Similar
-- [card](/en/components/card) — Used with
+- [skeleton-loading](/en/patterns/skeleton-loading/) — Similar
+- [onboarding-tour](/en/patterns/onboarding-tour/) — Similar
+- [button](/en/components/button/) — Used with
+- [search-filtering](/en/patterns/search-filtering/) — Similar
+- [card](/en/components/card/) — Used with
 
 ## Sources
 
@@ -72,4 +72,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/empty-state.json` · Site: /en/patterns/empty-state
+JSON: `/api/concept/patterns/empty-state.json` · Site: /en/patterns/empty-state/

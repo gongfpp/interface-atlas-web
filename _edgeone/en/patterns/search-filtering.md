@@ -57,11 +57,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [filter-panel](/en/components/filter-panel) — Used with
-- [command-palette](/en/components/command-palette) — Used with
-- [input](/en/components/input) — Used with
-- [empty-state](/en/patterns/empty-state) — Similar
-- [infinite-scroll](/en/patterns/infinite-scroll) — Similar
+- [filter-panel](/en/components/filter-panel/) — Used with
+- [command-palette](/en/components/command-palette/) — Used with
+- [input](/en/components/input/) — Used with
+- [empty-state](/en/patterns/empty-state/) — Similar
+- [infinite-scroll](/en/patterns/infinite-scroll/) — Similar
 
 ## Applicable styles
 
@@ -74,4 +74,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/search-filtering.json` · Site: /en/patterns/search-filtering
+JSON: `/api/concept/patterns/search-filtering.json` · Site: /en/patterns/search-filtering/

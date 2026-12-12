@@ -56,10 +56,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [dashboard](/en/pages/dashboard) — Used with
-- [scroll-reveal](/en/motion/scroll-reveal) — Similar
-- [progress-bar](/en/components/progress-bar) — Applies to
-- [text-reveal](/en/motion/text-reveal) — Similar
+- [dashboard](/en/pages/dashboard/) — Used with
+- [scroll-reveal](/en/motion/scroll-reveal/) — Similar
+- [progress-bar](/en/components/progress-bar/) — Applies to
+- [text-reveal](/en/motion/text-reveal/) — Similar
 
 ## Sources
 
@@ -67,4 +67,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/number-counter.json` · Site: /en/motion/number-counter
+JSON: `/api/concept/motion/number-counter.json` · Site: /en/motion/number-counter/

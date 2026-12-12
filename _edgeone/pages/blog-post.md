@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [avatar](/components/avatar) — 包含组件
-- [breadcrumb](/components/breadcrumb) — 包含组件
-- [progressive-disclosure](/patterns/progressive-disclosure) — 使用模式
-- [scroll-reveal](/motion/scroll-reveal) — 搭配使用
-- [blog-index](/pages/blog-index) — 相似概念
+- [avatar](/components/avatar/) — 包含组件
+- [breadcrumb](/components/breadcrumb/) — 包含组件
+- [progressive-disclosure](/patterns/progressive-disclosure/) — 使用模式
+- [scroll-reveal](/motion/scroll-reveal/) — 搭配使用
+- [blog-index](/pages/blog-index/) — 相似概念
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/blog-post.json` · 站点: /pages/blog-post
+JSON: `/api/concept/pages/blog-post.json` · 站点: /pages/blog-post/

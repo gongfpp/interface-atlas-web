@@ -66,9 +66,9 @@
 
 ## 相关概念
 
-- [tabs](/components/tabs) — 替代方案
-- [marquee](/motion/marquee) — 替代方案
-- [card](/components/card) — 搭配使用
+- [tabs](/components/tabs/) — 替代方案
+- [marquee](/motion/marquee/) — 替代方案
+- [card](/components/card/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/components/carousel.json` · 站点: /components/carousel
+JSON: `/api/concept/components/carousel.json` · 站点: /components/carousel/

@@ -67,11 +67,11 @@
 
 ## 相关概念
 
-- [table](/components/table) — 包含组件
-- [segmented-control](/components/segmented-control) — 包含组件
-- [badge](/components/badge) — 包含组件
-- [progressive-disclosure](/patterns/progressive-disclosure) — 使用模式
-- [pricing](/pages/pricing) — 相似概念
+- [table](/components/table/) — 包含组件
+- [segmented-control](/components/segmented-control/) — 包含组件
+- [badge](/components/badge/) — 包含组件
+- [progressive-disclosure](/patterns/progressive-disclosure/) — 使用模式
+- [pricing](/pages/pricing/) — 相似概念
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/pages/features-comparison.json` · 站点: /pages/features-comparison
+JSON: `/api/concept/pages/features-comparison.json` · 站点: /pages/features-comparison/

@@ -56,10 +56,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [hover-lift](/en/motion/hover-lift) — Similar
-- [press-feedback](/en/motion/press-feedback) — Similar
-- [hover-glow](/en/motion/hover-glow) — Similar
-- [elastic-bounce](/en/motion/elastic-bounce) — Similar
+- [hover-lift](/en/motion/hover-lift/) — Similar
+- [press-feedback](/en/motion/press-feedback/) — Similar
+- [hover-glow](/en/motion/hover-glow/) — Similar
+- [elastic-bounce](/en/motion/elastic-bounce/) — Similar
 
 ## Sources
 
@@ -67,4 +67,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/magnetic-button.json` · Site: /en/motion/magnetic-button
+JSON: `/api/concept/motion/magnetic-button.json` · Site: /en/motion/magnetic-button/

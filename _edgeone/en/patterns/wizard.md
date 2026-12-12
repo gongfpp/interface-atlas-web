@@ -57,10 +57,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [form-validation](/en/patterns/form-validation) — Used with
-- [stepper](/en/components/stepper) — Used with
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Similar
-- [onboarding-tour](/en/patterns/onboarding-tour) — Similar
+- [form-validation](/en/patterns/form-validation/) — Used with
+- [stepper](/en/components/stepper/) — Used with
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Similar
+- [onboarding-tour](/en/patterns/onboarding-tour/) — Similar
 
 ## Sources
 
@@ -70,4 +70,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/wizard.json` · Site: /en/patterns/wizard
+JSON: `/api/concept/patterns/wizard.json` · Site: /en/patterns/wizard/

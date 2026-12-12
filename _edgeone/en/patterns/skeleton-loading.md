@@ -65,11 +65,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [loading-spinner](/en/motion/loading-spinner) — Alternative
-- [progress-bar](/en/components/progress-bar) — Alternative
-- [optimistic-ui](/en/patterns/optimistic-ui) — Similar
-- [lazy-loading](/en/patterns/lazy-loading) — Similar
-- [empty-state](/en/patterns/empty-state) — Similar
+- [loading-spinner](/en/motion/loading-spinner/) — Alternative
+- [progress-bar](/en/components/progress-bar/) — Alternative
+- [optimistic-ui](/en/patterns/optimistic-ui/) — Similar
+- [lazy-loading](/en/patterns/lazy-loading/) — Similar
+- [empty-state](/en/patterns/empty-state/) — Similar
 
 ## Applicable styles
 
@@ -82,4 +82,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/skeleton-loading.json` · Site: /en/patterns/skeleton-loading
+JSON: `/api/concept/patterns/skeleton-loading.json` · Site: /en/patterns/skeleton-loading/

@@ -69,10 +69,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [search](/en/pages/search) — Used with
-- [dropdown](/en/components/dropdown) — Alternative
-- [sidebar](/en/components/sidebar) — Similar
-- [menu](/en/components/menu) — Similar
+- [search](/en/pages/search/) — Used with
+- [dropdown](/en/components/dropdown/) — Alternative
+- [sidebar](/en/components/sidebar/) — Similar
+- [menu](/en/components/menu/) — Similar
 
 ## Applicable styles
 
@@ -85,4 +85,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/command-palette.json` · Site: /en/components/command-palette
+JSON: `/api/concept/components/command-palette.json` · Site: /en/components/command-palette/

@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [input](/en/components/input) — Contains
-- [form-validation](/en/patterns/form-validation) — Uses pattern
-- [progress-bar](/en/components/progress-bar) — Contains
-- [toast](/en/components/toast) — Contains
-- [button](/en/components/button) — Contains
+- [input](/en/components/input/) — Contains
+- [form-validation](/en/patterns/form-validation/) — Uses pattern
+- [progress-bar](/en/components/progress-bar/) — Contains
+- [toast](/en/components/toast/) — Contains
+- [button](/en/components/button/) — Contains
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/checkout.json` · Site: /en/pages/checkout
+JSON: `/api/concept/pages/checkout.json` · Site: /en/pages/checkout/

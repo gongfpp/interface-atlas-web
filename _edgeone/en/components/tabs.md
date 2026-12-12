@@ -76,17 +76,17 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [accordion](/en/components/accordion) — Similar
-- [breadcrumb](/en/components/breadcrumb) — Similar
-- [pagination](/en/components/pagination) — Similar
-- [dropdown](/en/components/dropdown) — Similar
-- [sidebar](/en/components/sidebar) — Similar
+- [accordion](/en/components/accordion/) — Similar
+- [breadcrumb](/en/components/breadcrumb/) — Similar
+- [pagination](/en/components/pagination/) — Similar
+- [dropdown](/en/components/dropdown/) — Similar
+- [sidebar](/en/components/sidebar/) — Similar
 
 ## Confusable
 
-- [segmented-control](/en/components/segmented-control) — A segmented control is compact for modes/filters; tabs section content.
-- [breadcrumb](/en/components/breadcrumb) — A breadcrumb shows hierarchy; tabs show peers.
-- [sidebar](/en/components/sidebar) — A sidebar is persistent navigation; tabs are a strip inside content.
+- [segmented-control](/en/components/segmented-control/) — A segmented control is compact for modes/filters; tabs section content.
+- [breadcrumb](/en/components/breadcrumb/) — A breadcrumb shows hierarchy; tabs show peers.
+- [sidebar](/en/components/sidebar/) — A sidebar is persistent navigation; tabs are a strip inside content.
 
 ## Applicable styles
 
@@ -99,4 +99,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/tabs.json` · Site: /en/components/tabs
+JSON: `/api/concept/components/tabs.json` · Site: /en/components/tabs/

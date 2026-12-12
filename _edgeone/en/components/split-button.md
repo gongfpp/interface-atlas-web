@@ -75,14 +75,14 @@ Run the existing project checks when done and list the modified files.
 
 ## Related
 
-- [button](/en/components/button) — Similar
-- [dropdown](/en/components/dropdown) — Used with
-- [menu](/en/components/menu) — Used with
+- [button](/en/components/button/) — Similar
+- [dropdown](/en/components/dropdown/) — Used with
+- [menu](/en/components/menu/) — Used with
 
 ## Confusable
 
-- [dropdown](/en/components/dropdown) — A dropdown opens a menu from the whole face; split-button runs an action on the main face
-- [button](/en/components/button) — A plain button has one action; split-button folds sibling variants into an attached menu
+- [dropdown](/en/components/dropdown/) — A dropdown opens a menu from the whole face; split-button runs an action on the main face
+- [button](/en/components/button/) — A plain button has one action; split-button folds sibling variants into an attached menu
 
 ## Applicable styles
 
@@ -96,4 +96,4 @@ Run the existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/split-button.json` · Site: /en/components/split-button
+JSON: `/api/concept/components/split-button.json` · Site: /en/components/split-button/

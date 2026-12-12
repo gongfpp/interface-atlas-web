@@ -69,11 +69,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [sidebar](/en/components/sidebar) — Alternative
-- [menu](/en/components/menu) — Alternative
-- [breadcrumb](/en/components/breadcrumb) — Similar
-- [tabs](/en/components/tabs) — Similar
-- [landing-page](/en/pages/landing-page) — Used with
+- [sidebar](/en/components/sidebar/) — Alternative
+- [menu](/en/components/menu/) — Alternative
+- [breadcrumb](/en/components/breadcrumb/) — Similar
+- [tabs](/en/components/tabs/) — Similar
+- [landing-page](/en/pages/landing-page/) — Used with
 
 ## Applicable styles
 
@@ -86,4 +86,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/navbar.json` · Site: /en/components/navbar
+JSON: `/api/concept/components/navbar.json` · Site: /en/components/navbar/

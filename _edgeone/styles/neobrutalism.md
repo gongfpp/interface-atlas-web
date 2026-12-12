@@ -68,11 +68,11 @@
 
 ## 相关概念
 
-- [bauhaus](/styles/bauhaus) — 相似概念
-- [memphis](/styles/memphis) — 相似概念
-- [y2k](/styles/y2k) — 相似概念
-- [button](/components/button) — 影响组件
-- [card](/components/card) — 影响组件
+- [bauhaus](/styles/bauhaus/) — 相似概念
+- [memphis](/styles/memphis/) — 相似概念
+- [y2k](/styles/y2k/) — 相似概念
+- [button](/components/button/) — 影响组件
+- [card](/components/card/) — 影响组件
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/styles/neobrutalism.json` · 站点: /styles/neobrutalism
+JSON: `/api/concept/styles/neobrutalism.json` · 站点: /styles/neobrutalism/

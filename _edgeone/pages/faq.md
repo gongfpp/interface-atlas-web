@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [accordion](/components/accordion) — 包含组件
-- [input](/components/input) — 包含组件
-- [filter-panel](/components/filter-panel) — 包含组件
-- [progressive-disclosure](/patterns/progressive-disclosure) — 使用模式
-- [documentation](/pages/documentation) — 相似概念
+- [accordion](/components/accordion/) — 包含组件
+- [input](/components/input/) — 包含组件
+- [filter-panel](/components/filter-panel/) — 包含组件
+- [progressive-disclosure](/patterns/progressive-disclosure/) — 使用模式
+- [documentation](/pages/documentation/) — 相似概念
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/faq.json` · 站点: /pages/faq
+JSON: `/api/concept/pages/faq.json` · 站点: /pages/faq/

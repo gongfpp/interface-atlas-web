@@ -73,13 +73,13 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [avatar](/en/components/avatar) — Used with
-- [card](/en/components/card) — Used with
-- [empty-state](/en/patterns/empty-state) — Used with
+- [avatar](/en/components/avatar/) — Used with
+- [card](/en/components/card/) — Used with
+- [empty-state](/en/patterns/empty-state/) — Used with
 
 ## Confusable
 
-- [tooltip](/en/components/tooltip) — tooltip is hover-only supplementary text; alt text is the image's required accessible stand-in.
+- [tooltip](/en/components/tooltip/) — tooltip is hover-only supplementary text; alt text is the image's required accessible stand-in.
 
 ## Sources
 
@@ -88,4 +88,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/a11y/alt-text.json` · Site: /en/a11y/alt-text
+JSON: `/api/concept/a11y/alt-text.json` · Site: /en/a11y/alt-text/

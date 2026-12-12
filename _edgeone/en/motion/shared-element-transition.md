@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [page-transition](/en/motion/page-transition) — Similar
-- [modal](/en/components/modal) — Applies to
-- [card](/en/components/card) — Applies to
-- [master-detail](/en/patterns/master-detail) — Used with
+- [page-transition](/en/motion/page-transition/) — Similar
+- [modal](/en/components/modal/) — Applies to
+- [card](/en/components/card/) — Applies to
+- [master-detail](/en/patterns/master-detail/) — Used with
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/shared-element-transition.json` · Site: /en/motion/shared-element-transition
+JSON: `/api/concept/motion/shared-element-transition.json` · Site: /en/motion/shared-element-transition/

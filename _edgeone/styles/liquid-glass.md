@@ -68,16 +68,16 @@
 
 ## 相关概念
 
-- [glassmorphism](/styles/glassmorphism) — 相似概念
-- [skeuomorphism](/styles/skeuomorphism) — 相似概念
-- [aurora](/styles/aurora) — 搭配使用
-- [navbar](/components/navbar) — 影响组件
-- [modal](/components/modal) — 影响组件
-- [button](/components/button) — 影响组件
+- [glassmorphism](/styles/glassmorphism/) — 相似概念
+- [skeuomorphism](/styles/skeuomorphism/) — 相似概念
+- [aurora](/styles/aurora/) — 搭配使用
+- [navbar](/components/navbar/) — 影响组件
+- [modal](/components/modal/) — 影响组件
+- [button](/components/button/) — 影响组件
 
 ## 容易混淆
 
-- [glassmorphism](/styles/glassmorphism) — 玻璃拟态是薄磨砂模糊（backdrop blur 一片雾）；液态玻璃是厚折射透镜，边缘变形并带镜面高光。
+- [glassmorphism](/styles/glassmorphism/) — 玻璃拟态是薄磨砂模糊（backdrop blur 一片雾）；液态玻璃是厚折射透镜，边缘变形并带镜面高光。
 
 ## Sources
 
@@ -86,4 +86,4 @@
 
 ---
 
-JSON: `/api/concept/styles/liquid-glass.json` · 站点: /styles/liquid-glass
+JSON: `/api/concept/styles/liquid-glass.json` · 站点: /styles/liquid-glass/

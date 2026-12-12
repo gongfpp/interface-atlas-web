@@ -68,11 +68,11 @@
 
 ## 相关概念
 
-- [swiss-style](/styles/swiss-style) — 相似概念
-- [minimalism](/styles/minimalism) — 相似概念
-- [documentation](/pages/documentation) — 搭配使用
-- [card](/components/card) — 影响组件
-- [navbar](/components/navbar) — 影响组件
+- [swiss-style](/styles/swiss-style/) — 相似概念
+- [minimalism](/styles/minimalism/) — 相似概念
+- [documentation](/pages/documentation/) — 搭配使用
+- [card](/components/card/) — 影响组件
+- [navbar](/components/navbar/) — 影响组件
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/styles/editorial.json` · 站点: /styles/editorial
+JSON: `/api/concept/styles/editorial.json` · 站点: /styles/editorial/

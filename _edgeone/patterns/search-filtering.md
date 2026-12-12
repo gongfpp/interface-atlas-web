@@ -57,11 +57,11 @@
 
 ## 相关概念
 
-- [filter-panel](/components/filter-panel) — 搭配使用
-- [command-palette](/components/command-palette) — 搭配使用
-- [input](/components/input) — 搭配使用
-- [empty-state](/patterns/empty-state) — 相似概念
-- [infinite-scroll](/patterns/infinite-scroll) — 相似概念
+- [filter-panel](/components/filter-panel/) — 搭配使用
+- [command-palette](/components/command-palette/) — 搭配使用
+- [input](/components/input/) — 搭配使用
+- [empty-state](/patterns/empty-state/) — 相似概念
+- [infinite-scroll](/patterns/infinite-scroll/) — 相似概念
 
 ## 可搭配的风格
 
@@ -74,4 +74,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/search-filtering.json` · 站点: /patterns/search-filtering
+JSON: `/api/concept/patterns/search-filtering.json` · 站点: /patterns/search-filtering/

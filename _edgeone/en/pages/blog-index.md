@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [card](/en/components/card) — Contains
-- [pagination](/en/components/pagination) — Contains
-- [infinite-scroll](/en/patterns/infinite-scroll) — Uses pattern
-- [search-filtering](/en/patterns/search-filtering) — Uses pattern
-- [blog-post](/en/pages/blog-post) — Similar
+- [card](/en/components/card/) — Contains
+- [pagination](/en/components/pagination/) — Contains
+- [infinite-scroll](/en/patterns/infinite-scroll/) — Uses pattern
+- [search-filtering](/en/patterns/search-filtering/) — Uses pattern
+- [blog-post](/en/pages/blog-post/) — Similar
 
 ## Sources
 
@@ -80,4 +80,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/blog-index.json` · Site: /en/pages/blog-index
+JSON: `/api/concept/pages/blog-index.json` · Site: /en/pages/blog-index/

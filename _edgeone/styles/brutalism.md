@@ -68,16 +68,16 @@
 
 ## 相关概念
 
-- [neobrutalism](/styles/neobrutalism) — 相似概念
-- [minimalism](/styles/minimalism) — 替代方案
-- [swiss-style](/styles/swiss-style) — 相似概念
-- [button](/components/button) — 影响组件
-- [card](/components/card) — 影响组件
-- [navbar](/components/navbar) — 影响组件
+- [neobrutalism](/styles/neobrutalism/) — 相似概念
+- [minimalism](/styles/minimalism/) — 替代方案
+- [swiss-style](/styles/swiss-style/) — 相似概念
+- [button](/components/button/) — 影响组件
+- [card](/components/card/) — 影响组件
+- [navbar](/components/navbar/) — 影响组件
 
 ## 容易混淆
 
-- [neobrutalism](/styles/neobrutalism) — 粗野主义是原始未修饰的网页，黑白为主；新粗野主义是糖果贴纸加粗黑边与硬阴影，色彩喧闹。
+- [neobrutalism](/styles/neobrutalism/) — 粗野主义是原始未修饰的网页，黑白为主；新粗野主义是糖果贴纸加粗黑边与硬阴影，色彩喧闹。
 
 ## Sources
 
@@ -86,4 +86,4 @@
 
 ---
 
-JSON: `/api/concept/styles/brutalism.json` · 站点: /styles/brutalism
+JSON: `/api/concept/styles/brutalism.json` · 站点: /styles/brutalism/

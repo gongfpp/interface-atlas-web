@@ -45,24 +45,13 @@ The grid horizon is the signature: a perspective container holding a rotateX(70d
 ## Agent task prompt
 
 ```text
-Build a complete MALL★95 page in this style, extending the original hero into content, concrete operations and return paths rather than isolated controls or a partial demo. Preserve brand, hero copy, assets, composition, tokens and all variants. The current YAML preview is authoritative for the brand, original navigation and CTAs; never substitute a generic marketing template.
+Build the full /en/styles/vaporwave/ page. Display direction: THE MALL OF MEMORY; The mall of memory never closes.. Follow the latest whole-page image proposal for layout, typography, artwork, materials and components. Desktop grid areas: "notes title title" "notes art art" "prompt art art" "prompt controls variants". Do not just recolour a template.
 
-Keep MALL★95’s original pink/violet gradient, cyan actions/rims, mountain-silhouette panel and pill feature cards; do not add a mandatory perspective horizon, clipped chrome type, palm/column stickers or glitches. The floor map uses its existing orthogonal repeating-gradient grid, cyan text glow and three-floor hue shifts; passport entries remain in normal document flow.
+Keep an icon plus Home link fixed at the top left, at least 44×44px, visible on mobile without opening a menu. Variants: Mall soft, Neon glitch, Holographic chrome. Update the design and prompt without overwriting manual edits. Native dialogs support Escape, focus return and browser Back/Forward. Preserve saves, locale switching, style guide and editable prompts; select text for manual copy when clipboard access fails. Base transition: 320ms, disabled with reduced motion. Reflow at desktop, 390px and 320px.
 
-Reuse current preview.tokens: background linear-gradient(180deg,#2B0F54 0%,#5B1E8C 45%,#FF71CE 100%); foreground #FFE9FF; accent #01CDFE / #0A0030; card rgba(255,113,206,.12); border rgba(1,205,254,.55); radius 999px; font Arial Black, Futura, Helvetica Neue, PingFang SC, sans-serif; card shadow 0 0 16px rgba(1,205,254,.45).
+Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Keep the legacy /style-scenes/ examples separate; do not embed them into the detail page.
 
-Use generic-style-pages.css’s existing workspace dark/variants selectors rather than redrawing the hero from generic historical variants; retain each rendered visual panel’s local highlights, gradients and shadows.
-
-Full-page operations:
-Enter the atrium opens the floor guide. Choose floors for media and food venues; stamp a passport without counting duplicates. Media, Food court and About return to the matching guide; there are no real purchases.
-
-Share one renderer between static covers, the detail experience and /style-scenes/vaporwave/ (English /en/style-scenes/vaporwave/). Static covers contain no nested live buttons; the detail experience enables the same page’s semantic controls and brand continuation in an independent document. Original navigation and CTAs reach actual content or workflows, not placeholder links, color-only changes or one-line toasts.
-
-Interaction state lives only in this page’s memory. Reload, toolbar reset and mode changes restore initial state; do not use localStorage or sessionStorage. In-page clear/reset undoes this visit’s operations without implying cross-page or persistent saves.
-
-Provide return, cancel or clear/reset paths and disclose the page-memory state boundary; never fake real payments, email, login, AI or cloud sync. Reflow desktop, 390px and 320px layouts with readable text and usable targets rather than shrinking the desktop page. Give controls accessible names, keyboard access and visible focus; overlays close and return focus, validation/results are announced; respect prefers-reduced-motion.
-
-Add no dependencies. Check both languages, original navigation/CTAs, concrete results, return/reset and narrow reflow; report checks actually run and pending items, never requirements as passed results.
+Compare composition, proportions, typography, artwork and interactions before changing code. Never treat a generated image as a functional page or runtime screenshot. Verify Home visibility, dialog history, preserved edits, clipboard failure, keyboard, narrow layouts and reduced motion. Capture actual screenshots and outcomes with tests/atlas-pages.spec.mjs and report remaining gaps.
 ```
 
 ### Other prompt layers
@@ -71,30 +60,20 @@ Add no dependencies. Check both languages, original navigation/CTAs, concrete re
 
 **Design:** "Vaporwave spec: deep purple-pink gradient ground (#2B0F54 → #FF71CE at the edges); cyan #01CDFE grid horizon; chrome headings (multi-stop silver or pink-cyan via background-clip: text); pill buttons with pink-cyan strokes and neon glow; one or two palm/column silhouettes; scanline overlay at opacity ≤ 0.06; dark is the native mode — a light ground only appears in the mall-soft variant."
 
-**Implementation:** Build a complete MALL★95 page in this style, extending the original hero into content, concrete operations and return paths rather than isolated controls or a partial demo. Preserve brand, hero copy, assets, composition, tokens and all variants. The current YAML preview is authoritative for the brand, original navigation and CTAs; never substitute a generic marketing template.
+**Implementation:** Build the full /en/styles/vaporwave/ page. Display direction: THE MALL OF MEMORY; The mall of memory never closes.. Follow the latest whole-page image proposal for layout, typography, artwork, materials and components. Desktop grid areas: "notes title title" "notes art art" "prompt art art" "prompt controls variants". Do not just recolour a template.
 
-Keep MALL★95’s original pink/violet gradient, cyan actions/rims, mountain-silhouette panel and pill feature cards; do not add a mandatory perspective horizon, clipped chrome type, palm/column stickers or glitches. The floor map uses its existing orthogonal repeating-gradient grid, cyan text glow and three-floor hue shifts; passport entries remain in normal document flow.
+Keep an icon plus Home link fixed at the top left, at least 44×44px, visible on mobile without opening a menu. Variants: Mall soft, Neon glitch, Holographic chrome. Update the design and prompt without overwriting manual edits. Native dialogs support Escape, focus return and browser Back/Forward. Preserve saves, locale switching, style guide and editable prompts; select text for manual copy when clipboard access fails. Base transition: 320ms, disabled with reduced motion. Reflow at desktop, 390px and 320px.
 
-Reuse current preview.tokens: background linear-gradient(180deg,#2B0F54 0%,#5B1E8C 45%,#FF71CE 100%); foreground #FFE9FF; accent #01CDFE / #0A0030; card rgba(255,113,206,.12); border rgba(1,205,254,.55); radius 999px; font Arial Black, Futura, Helvetica Neue, PingFang SC, sans-serif; card shadow 0 0 16px rgba(1,205,254,.45).
-
-Use generic-style-pages.css’s existing workspace dark/variants selectors rather than redrawing the hero from generic historical variants; retain each rendered visual panel’s local highlights, gradients and shadows.
-
-Enter the atrium opens the floor guide. Choose floors for media and food venues; stamp a passport without counting duplicates. Media, Food court and About return to the matching guide; there are no real purchases.
-
-Share one renderer between static covers, the detail experience and /style-scenes/vaporwave/ (English /en/style-scenes/vaporwave/). Static covers contain no nested live buttons; the detail experience enables the same page’s semantic controls and brand continuation in an independent document. Original navigation and CTAs reach actual content or workflows, not placeholder links, color-only changes or one-line toasts.
-
-Interaction state lives only in this page’s memory. Reload, toolbar reset and mode changes restore initial state; do not use localStorage or sessionStorage. In-page clear/reset undoes this visit’s operations without implying cross-page or persistent saves.
-
-Provide return, cancel or clear/reset paths and disclose the page-memory state boundary; never fake real payments, email, login, AI or cloud sync. Reflow desktop, 390px and 320px layouts with readable text and usable targets rather than shrinking the desktop page. Give controls accessible names, keyboard access and visible focus; overlays close and return focus, validation/results are announced; respect prefers-reduced-motion.
+Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Keep the legacy /style-scenes/ examples separate; do not embed them into the detail page.
 
 ## Related
 
-- [y2k](/interface-atlas-web/en/styles/y2k) — Similar
-- [cyberpunk](/interface-atlas-web/en/styles/cyberpunk) — Similar
-- [retro-futurism](/interface-atlas-web/en/styles/retro-futurism) — Similar
-- [memphis](/interface-atlas-web/en/styles/memphis) — Similar
-- [card](/interface-atlas-web/en/components/card) — Affects
-- [button](/interface-atlas-web/en/components/button) — Affects
+- [y2k](/interface-atlas-web/en/styles/y2k/) — Similar
+- [cyberpunk](/interface-atlas-web/en/styles/cyberpunk/) — Similar
+- [retro-futurism](/interface-atlas-web/en/styles/retro-futurism/) — Similar
+- [memphis](/interface-atlas-web/en/styles/memphis/) — Similar
+- [card](/interface-atlas-web/en/components/card/) — Affects
+- [button](/interface-atlas-web/en/components/button/) — Affects
 
 ## Sources
 
@@ -103,4 +82,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/vaporwave.json` · Site: /interface-atlas-web/en/styles/vaporwave
+JSON: `/interface-atlas-web/api/concept/styles/vaporwave.json` · Site: /interface-atlas-web/en/styles/vaporwave/

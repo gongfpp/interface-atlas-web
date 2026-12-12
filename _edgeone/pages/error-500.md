@@ -65,10 +65,10 @@
 
 ## 相关概念
 
-- [error-404](/pages/error-404) — 相似概念
-- [button](/components/button) — 包含组件
-- [alert](/components/alert) — 包含组件
-- [empty-state](/patterns/empty-state) — 使用模式
+- [error-404](/pages/error-404/) — 相似概念
+- [button](/components/button/) — 包含组件
+- [alert](/components/alert/) — 包含组件
+- [empty-state](/patterns/empty-state/) — 使用模式
 
 ## Sources
 
@@ -77,4 +77,4 @@
 
 ---
 
-JSON: `/api/concept/pages/error-500.json` · 站点: /pages/error-500
+JSON: `/api/concept/pages/error-500.json` · 站点: /pages/error-500/

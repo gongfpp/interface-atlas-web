@@ -68,11 +68,11 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [flat-design](/en/styles/flat-design) — Similar
-- [swiss-style](/en/styles/swiss-style) — Similar
-- [editorial](/en/styles/editorial) — Similar
-- [button](/en/components/button) — Affects
-- [card](/en/components/card) — Affects
+- [flat-design](/en/styles/flat-design/) — Similar
+- [swiss-style](/en/styles/swiss-style/) — Similar
+- [editorial](/en/styles/editorial/) — Similar
+- [button](/en/components/button/) — Affects
+- [card](/en/components/card/) — Affects
 
 ## Sources
 
@@ -81,4 +81,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/minimalism.json` · Site: /en/styles/minimalism
+JSON: `/api/concept/styles/minimalism.json` · Site: /en/styles/minimalism/

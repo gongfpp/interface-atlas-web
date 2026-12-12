@@ -68,16 +68,16 @@
 
 ## 相关概念
 
-- [flat-design](/styles/flat-design) — 相似概念
-- [memphis](/styles/memphis) — 替代方案
-- [organic](/styles/organic) — 替代方案
-- [empty-state](/patterns/empty-state) — 搭配使用
-- [onboarding-tour](/patterns/onboarding-tour) — 搭配使用
-- [card](/components/card) — 影响组件
+- [flat-design](/styles/flat-design/) — 相似概念
+- [memphis](/styles/memphis/) — 替代方案
+- [organic](/styles/organic/) — 替代方案
+- [empty-state](/patterns/empty-state/) — 搭配使用
+- [onboarding-tour](/patterns/onboarding-tour/) — 搭配使用
+- [card](/components/card/) — 影响组件
 
 ## 容易混淆
 
-- [memphis](/styles/memphis) — 企业孟菲斯是 2017 后的扁平人形插画；孟菲斯是 1980s 米兰的波点波浪撞色家具语汇。
+- [memphis](/styles/memphis/) — 企业孟菲斯是 2017 后的扁平人形插画；孟菲斯是 1980s 米兰的波点波浪撞色家具语汇。
 
 ## Sources
 
@@ -86,4 +86,4 @@
 
 ---
 
-JSON: `/api/concept/styles/corporate-memphis.json` · 站点: /styles/corporate-memphis
+JSON: `/api/concept/styles/corporate-memphis.json` · 站点: /styles/corporate-memphis/

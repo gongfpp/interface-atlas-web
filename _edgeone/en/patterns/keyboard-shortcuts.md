@@ -63,10 +63,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [command-palette](/en/components/command-palette) — Used with
-- [tooltip](/en/components/tooltip) — Used with
-- [focus-ring](/en/a11y/focus-ring) — Used with
-- [keyboard-navigation](/en/a11y/keyboard-navigation) — Used with
+- [command-palette](/en/components/command-palette/) — Used with
+- [tooltip](/en/components/tooltip/) — Used with
+- [focus-ring](/en/a11y/focus-ring/) — Used with
+- [keyboard-navigation](/en/a11y/keyboard-navigation/) — Used with
 
 ## Sources
 
@@ -76,4 +76,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/keyboard-shortcuts.json` · Site: /en/patterns/keyboard-shortcuts
+JSON: `/api/concept/patterns/keyboard-shortcuts.json` · Site: /en/patterns/keyboard-shortcuts/

@@ -70,9 +70,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [semantic-color](/en/foundation/semantic-color) — Used with
-- [glassmorphism](/en/styles/glassmorphism) — Used with
-- [hover-lift](/en/motion/hover-lift) — Used with
+- [semantic-color](/en/foundation/semantic-color/) — Used with
+- [glassmorphism](/en/styles/glassmorphism/) — Used with
+- [hover-lift](/en/motion/hover-lift/) — Used with
 
 ## Sources
 
@@ -82,4 +82,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/elevation.json` · Site: /en/foundation/elevation
+JSON: `/api/concept/foundation/elevation.json` · Site: /en/foundation/elevation/

@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [avatar](/en/components/avatar) — Contains
-- [timeline](/en/components/timeline) — Contains
-- [card](/en/components/card) — Contains
-- [scroll-reveal](/en/motion/scroll-reveal) — Used with
-- [contact](/en/pages/contact) — Similar
+- [avatar](/en/components/avatar/) — Contains
+- [timeline](/en/components/timeline/) — Contains
+- [card](/en/components/card/) — Contains
+- [scroll-reveal](/en/motion/scroll-reveal/) — Used with
+- [contact](/en/pages/contact/) — Similar
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/about.json` · Site: /en/pages/about
+JSON: `/api/concept/pages/about.json` · Site: /en/pages/about/

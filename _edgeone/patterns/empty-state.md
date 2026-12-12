@@ -59,11 +59,11 @@
 
 ## 相关概念
 
-- [skeleton-loading](/patterns/skeleton-loading) — 相似概念
-- [onboarding-tour](/patterns/onboarding-tour) — 相似概念
-- [button](/components/button) — 搭配使用
-- [search-filtering](/patterns/search-filtering) — 相似概念
-- [card](/components/card) — 搭配使用
+- [skeleton-loading](/patterns/skeleton-loading/) — 相似概念
+- [onboarding-tour](/patterns/onboarding-tour/) — 相似概念
+- [button](/components/button/) — 搭配使用
+- [search-filtering](/patterns/search-filtering/) — 相似概念
+- [card](/components/card/) — 搭配使用
 
 ## Sources
 
@@ -72,4 +72,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/empty-state.json` · 站点: /patterns/empty-state
+JSON: `/api/concept/patterns/empty-state.json` · 站点: /patterns/empty-state/

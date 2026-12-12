@@ -70,10 +70,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [input](/en/components/input) — Similar
-- [form-validation](/en/patterns/form-validation) — Used with
-- [inline-editing](/en/patterns/inline-editing) — Used with
-- [toast](/en/components/toast) — Similar
+- [input](/en/components/input/) — Similar
+- [form-validation](/en/patterns/form-validation/) — Used with
+- [inline-editing](/en/patterns/inline-editing/) — Used with
+- [toast](/en/components/toast/) — Similar
 
 ## Applicable styles
 
@@ -86,4 +86,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/textarea.json` · Site: /en/components/textarea
+JSON: `/api/concept/components/textarea.json` · Site: /en/components/textarea/

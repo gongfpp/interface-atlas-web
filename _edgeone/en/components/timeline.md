@@ -52,9 +52,9 @@ Run existing checks and list changed files and validation results.
 
 ## Related
 
-- [accordion](/en/components/accordion) — Similar
-- [card](/en/components/card) — Similar
-- [badge](/en/components/badge) — Similar
+- [accordion](/en/components/accordion/) — Similar
+- [card](/en/components/card/) — Similar
+- [badge](/en/components/badge/) — Similar
 
 ## Applicable styles
 
@@ -66,4 +66,4 @@ Run existing checks and list changed files and validation results.
 
 ---
 
-JSON: `/api/concept/components/timeline.json` · Site: /en/components/timeline
+JSON: `/api/concept/components/timeline.json` · Site: /en/components/timeline/

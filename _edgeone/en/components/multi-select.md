@@ -70,14 +70,14 @@ Run the existing project checks when done and list the modified files.
 
 ## Related
 
-- [select](/en/components/select) — Alternative
-- [combobox](/en/components/combobox) — Alternative
-- [tag-input](/en/components/tag-input) — Similar
+- [select](/en/components/select/) — Alternative
+- [combobox](/en/components/combobox/) — Alternative
+- [tag-input](/en/components/tag-input/) — Similar
 
 ## Confusable
 
-- [select](/en/components/select) — Select commits one value; multi-select accumulates many and echoes them as chips
-- [combobox](/en/components/combobox) — Combobox searches and commits one value; multi-select manages a set
+- [select](/en/components/select/) — Select commits one value; multi-select accumulates many and echoes them as chips
+- [combobox](/en/components/combobox/) — Combobox searches and commits one value; multi-select manages a set
 
 ## Applicable styles
 
@@ -91,4 +91,4 @@ Run the existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/multi-select.json` · Site: /en/components/multi-select
+JSON: `/api/concept/components/multi-select.json` · Site: /en/components/multi-select/

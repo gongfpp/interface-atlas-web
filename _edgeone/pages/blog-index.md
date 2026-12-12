@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [card](/components/card) — 包含组件
-- [pagination](/components/pagination) — 包含组件
-- [infinite-scroll](/patterns/infinite-scroll) — 使用模式
-- [search-filtering](/patterns/search-filtering) — 使用模式
-- [blog-post](/pages/blog-post) — 相似概念
+- [card](/components/card/) — 包含组件
+- [pagination](/components/pagination/) — 包含组件
+- [infinite-scroll](/patterns/infinite-scroll/) — 使用模式
+- [search-filtering](/patterns/search-filtering/) — 使用模式
+- [blog-post](/pages/blog-post/) — 相似概念
 
 ## Sources
 
@@ -80,4 +80,4 @@
 
 ---
 
-JSON: `/api/concept/pages/blog-index.json` · 站点: /pages/blog-index
+JSON: `/api/concept/pages/blog-index.json` · 站点: /pages/blog-index/

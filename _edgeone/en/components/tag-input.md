@@ -68,10 +68,10 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [input](/en/components/input) — Similar
-- [combobox](/en/components/combobox) — Similar
-- [badge](/en/components/badge) — Used with
-- [multi-select](/en/components/multi-select) — Used with
+- [input](/en/components/input/) — Similar
+- [combobox](/en/components/combobox/) — Similar
+- [badge](/en/components/badge/) — Used with
+- [multi-select](/en/components/multi-select/) — Used with
 
 ## Applicable styles
 
@@ -85,4 +85,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/tag-input.json` · Site: /en/components/tag-input
+JSON: `/api/concept/components/tag-input.json` · Site: /en/components/tag-input/

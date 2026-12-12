@@ -65,11 +65,11 @@
 
 ## 相关概念
 
-- [card](/components/card) — 包含组件
-- [avatar](/components/avatar) — 包含组件
-- [badge](/components/badge) — 包含组件
-- [profile](/pages/profile) — 相似概念
-- [hover-lift](/motion/hover-lift) — 搭配使用
+- [card](/components/card/) — 包含组件
+- [avatar](/components/avatar/) — 包含组件
+- [badge](/components/badge/) — 包含组件
+- [profile](/pages/profile/) — 相似概念
+- [hover-lift](/motion/hover-lift/) — 搭配使用
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/team.json` · 站点: /pages/team
+JSON: `/api/concept/pages/team.json` · 站点: /pages/team/

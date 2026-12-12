@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [button](/en/components/button) — Applies to
-- [menu](/en/components/menu) — Applies to
-- [drawer](/en/components/drawer) — Applies to
-- [press-feedback](/en/motion/press-feedback) — Similar
+- [button](/en/components/button/) — Applies to
+- [menu](/en/components/menu/) — Applies to
+- [drawer](/en/components/drawer/) — Applies to
+- [press-feedback](/en/motion/press-feedback/) — Similar
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/morphing-icon.json` · Site: /en/motion/morphing-icon
+JSON: `/api/concept/motion/morphing-icon.json` · Site: /en/motion/morphing-icon/

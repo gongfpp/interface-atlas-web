@@ -59,11 +59,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [toast](/en/components/toast) — Used with
-- [undo-action](/en/patterns/undo-action) — Similar
-- [skeleton-loading](/en/patterns/skeleton-loading) — Similar
-- [loading-spinner](/en/motion/loading-spinner) — Used with
-- [button](/en/components/button) — Used with
+- [toast](/en/components/toast/) — Used with
+- [undo-action](/en/patterns/undo-action/) — Similar
+- [skeleton-loading](/en/patterns/skeleton-loading/) — Similar
+- [loading-spinner](/en/motion/loading-spinner/) — Used with
+- [button](/en/components/button/) — Used with
 
 ## Sources
 
@@ -72,4 +72,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/optimistic-ui.json` · Site: /en/patterns/optimistic-ui
+JSON: `/api/concept/patterns/optimistic-ui.json` · Site: /en/patterns/optimistic-ui/

@@ -64,11 +64,11 @@
 
 ## 相关概念
 
-- [infinite-scroll](/patterns/infinite-scroll) — 替代方案
-- [pagination](/components/pagination) — 替代方案
-- [loading-spinner](/motion/loading-spinner) — 搭配使用
-- [skeleton-loading](/patterns/skeleton-loading) — 相似概念
-- [toast](/components/toast) — 搭配使用
+- [infinite-scroll](/patterns/infinite-scroll/) — 替代方案
+- [pagination](/components/pagination/) — 替代方案
+- [loading-spinner](/motion/loading-spinner/) — 搭配使用
+- [skeleton-loading](/patterns/skeleton-loading/) — 相似概念
+- [toast](/components/toast/) — 搭配使用
 
 ## Sources
 
@@ -77,4 +77,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/pull-to-refresh.json` · 站点: /patterns/pull-to-refresh
+JSON: `/api/concept/patterns/pull-to-refresh.json` · 站点: /patterns/pull-to-refresh/

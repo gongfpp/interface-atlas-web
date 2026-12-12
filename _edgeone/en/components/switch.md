@@ -70,9 +70,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [checkbox](/en/components/checkbox) — Similar
-- [press-feedback](/en/motion/press-feedback) — Used with
-- [settings](/en/pages/settings) — Used with
+- [checkbox](/en/components/checkbox/) — Similar
+- [press-feedback](/en/motion/press-feedback/) — Used with
+- [settings](/en/pages/settings/) — Used with
 
 ## Applicable styles
 
@@ -85,4 +85,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/switch.json` · Site: /en/components/switch
+JSON: `/api/concept/components/switch.json` · Site: /en/components/switch/

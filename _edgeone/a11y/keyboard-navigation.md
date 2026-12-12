@@ -73,14 +73,14 @@
 
 ## 相关概念
 
-- [focus-ring](/a11y/focus-ring) — 搭配使用
-- [skip-link](/a11y/skip-link) — 搭配使用
-- [menu](/components/menu) — 搭配使用
-- [command-palette](/components/command-palette) — 搭配使用
+- [focus-ring](/a11y/focus-ring/) — 搭配使用
+- [skip-link](/a11y/skip-link/) — 搭配使用
+- [menu](/components/menu/) — 搭配使用
+- [command-palette](/components/command-palette/) — 搭配使用
 
 ## 容易混淆
 
-- [tabs](/components/tabs) — tabs 是标签页组件；keyboard-navigation 里的 Tab 键是焦点移动按键——同名不同物。
+- [tabs](/components/tabs/) — tabs 是标签页组件；keyboard-navigation 里的 Tab 键是焦点移动按键——同名不同物。
 
 ## Sources
 
@@ -89,4 +89,4 @@
 
 ---
 
-JSON: `/api/concept/a11y/keyboard-navigation.json` · 站点: /a11y/keyboard-navigation
+JSON: `/api/concept/a11y/keyboard-navigation.json` · 站点: /a11y/keyboard-navigation/

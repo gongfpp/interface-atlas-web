@@ -73,10 +73,10 @@
 
 ## 相关概念
 
-- [textarea](/components/textarea) — 相似概念
-- [select](/components/select) — 相似概念
-- [form-validation](/patterns/form-validation) — 搭配使用
-- [search-filtering](/patterns/search-filtering) — 搭配使用
+- [textarea](/components/textarea/) — 相似概念
+- [select](/components/select/) — 相似概念
+- [form-validation](/patterns/form-validation/) — 搭配使用
+- [search-filtering](/patterns/search-filtering/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -89,4 +89,4 @@
 
 ---
 
-JSON: `/api/concept/components/input.json` · 站点: /components/input
+JSON: `/api/concept/components/input.json` · 站点: /components/input/

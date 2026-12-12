@@ -71,10 +71,10 @@
 
 ## 相关概念
 
-- [type-scale](/foundation/type-scale) — 相似概念
-- [touch-target](/foundation/touch-target) — 相似概念
-- [navbar](/components/navbar) — 搭配使用
-- [sidebar](/components/sidebar) — 搭配使用
+- [type-scale](/foundation/type-scale/) — 相似概念
+- [touch-target](/foundation/touch-target/) — 相似概念
+- [navbar](/components/navbar/) — 搭配使用
+- [sidebar](/components/sidebar/) — 搭配使用
 
 ## Sources
 
@@ -84,4 +84,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/breakpoints.json` · 站点: /foundation/breakpoints
+JSON: `/api/concept/foundation/breakpoints.json` · 站点: /foundation/breakpoints/

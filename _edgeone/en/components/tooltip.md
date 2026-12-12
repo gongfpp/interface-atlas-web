@@ -77,15 +77,15 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [popover](/en/components/popover) — Similar
-- [modal](/en/components/modal) — Similar
-- [toast](/en/components/toast) — Similar
-- [button](/en/components/button) — Similar
+- [popover](/en/components/popover/) — Similar
+- [modal](/en/components/modal/) — Similar
+- [toast](/en/components/toast/) — Similar
+- [button](/en/components/button/) — Similar
 
 ## Confusable
 
-- [popover](/en/components/popover) — A popover opens on click and is interactive; a tooltip shows on hover and is read-only.
-- [toast](/en/components/toast) — Toast is system feedback that auto-dismisses; a tooltip explains a control near the pointer.
+- [popover](/en/components/popover/) — A popover opens on click and is interactive; a tooltip shows on hover and is read-only.
+- [toast](/en/components/toast/) — Toast is system feedback that auto-dismisses; a tooltip explains a control near the pointer.
 
 ## Applicable styles
 
@@ -98,4 +98,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/tooltip.json` · Site: /en/components/tooltip
+JSON: `/api/concept/components/tooltip.json` · Site: /en/components/tooltip/

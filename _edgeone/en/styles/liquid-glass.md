@@ -68,16 +68,16 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [glassmorphism](/en/styles/glassmorphism) — Similar
-- [skeuomorphism](/en/styles/skeuomorphism) — Similar
-- [aurora](/en/styles/aurora) — Used with
-- [navbar](/en/components/navbar) — Affects
-- [modal](/en/components/modal) — Affects
-- [button](/en/components/button) — Affects
+- [glassmorphism](/en/styles/glassmorphism/) — Similar
+- [skeuomorphism](/en/styles/skeuomorphism/) — Similar
+- [aurora](/en/styles/aurora/) — Used with
+- [navbar](/en/components/navbar/) — Affects
+- [modal](/en/components/modal/) — Affects
+- [button](/en/components/button/) — Affects
 
 ## Confusable
 
-- [glassmorphism](/en/styles/glassmorphism) — Glassmorphism is thin frosted blur (a veil of blur); liquid-glass is a thick refractive lens with edge distortion and speculars.
+- [glassmorphism](/en/styles/glassmorphism/) — Glassmorphism is thin frosted blur (a veil of blur); liquid-glass is a thick refractive lens with edge distortion and speculars.
 
 ## Sources
 
@@ -86,4 +86,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/liquid-glass.json` · Site: /en/styles/liquid-glass
+JSON: `/api/concept/styles/liquid-glass.json` · Site: /en/styles/liquid-glass/

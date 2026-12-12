@@ -56,10 +56,10 @@
 
 ## 相关概念
 
-- [scroll-reveal](/motion/scroll-reveal) — 相似概念
-- [text-reveal](/motion/text-reveal) — 相似概念
-- [card](/components/card) — 应用于
-- [menu](/components/menu) — 应用于
+- [scroll-reveal](/motion/scroll-reveal/) — 相似概念
+- [text-reveal](/motion/text-reveal/) — 相似概念
+- [card](/components/card/) — 应用于
+- [menu](/components/menu/) — 应用于
 
 ## Sources
 
@@ -67,4 +67,4 @@
 
 ---
 
-JSON: `/api/concept/motion/stagger-reveal.json` · 站点: /motion/stagger-reveal
+JSON: `/api/concept/motion/stagger-reveal.json` · 站点: /motion/stagger-reveal/

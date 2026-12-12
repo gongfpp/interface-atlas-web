@@ -78,10 +78,10 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ## Related
 
-- [skeuomorphism](/interface-atlas-web/en/styles/skeuomorphism) — Similar
-- [claymorphism](/interface-atlas-web/en/styles/claymorphism) — Similar
-- [minimalism](/interface-atlas-web/en/styles/minimalism) — Similar
-- [button](/interface-atlas-web/en/components/button) — Affects
+- [skeuomorphism](/interface-atlas-web/en/styles/skeuomorphism/) — Similar
+- [claymorphism](/interface-atlas-web/en/styles/claymorphism/) — Similar
+- [minimalism](/interface-atlas-web/en/styles/minimalism/) — Similar
+- [button](/interface-atlas-web/en/components/button/) — Affects
 
 ## Sources
 
@@ -89,4 +89,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/neumorphism.json` · Site: /interface-atlas-web/en/styles/neumorphism
+JSON: `/interface-atlas-web/api/concept/styles/neumorphism.json` · Site: /interface-atlas-web/en/styles/neumorphism/

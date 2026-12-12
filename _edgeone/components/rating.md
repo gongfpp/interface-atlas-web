@@ -52,9 +52,9 @@
 
 ## 相关概念
 
-- [radio](/components/radio) — 相似概念
-- [slider](/components/slider) — 相似概念
-- [button](/components/button) — 相似概念
+- [radio](/components/radio/) — 相似概念
+- [slider](/components/slider/) — 相似概念
+- [button](/components/button/) — 相似概念
 
 ## 可搭配的风格
 
@@ -66,4 +66,4 @@
 
 ---
 
-JSON: `/api/concept/components/rating.json` · 站点: /components/rating
+JSON: `/api/concept/components/rating.json` · 站点: /components/rating/

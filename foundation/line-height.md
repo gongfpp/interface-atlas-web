@@ -74,9 +74,9 @@
 
 ## 相关概念
 
-- [type-scale](/interface-atlas-web/foundation/type-scale) — 搭配使用
-- [measure](/interface-atlas-web/foundation/measure) — 搭配使用
-- [font-stack](/interface-atlas-web/foundation/font-stack) — 搭配使用
+- [type-scale](/interface-atlas-web/foundation/type-scale/) — 搭配使用
+- [measure](/interface-atlas-web/foundation/measure/) — 搭配使用
+- [font-stack](/interface-atlas-web/foundation/font-stack/) — 搭配使用
 
 ## Sources
 
@@ -85,4 +85,4 @@
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/foundation/line-height.json` · 站点: /interface-atlas-web/foundation/line-height
+JSON: `/interface-atlas-web/api/concept/foundation/line-height.json` · 站点: /interface-atlas-web/foundation/line-height/

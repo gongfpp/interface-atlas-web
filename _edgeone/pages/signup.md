@@ -72,10 +72,10 @@
 
 ## 相关概念
 
-- [input](/components/input) — 包含组件
-- [button](/components/button) — 包含组件
-- [form-validation](/patterns/form-validation) — 使用模式
-- [login](/pages/login) — 替代方案
+- [input](/components/input/) — 包含组件
+- [button](/components/button/) — 包含组件
+- [form-validation](/patterns/form-validation/) — 使用模式
+- [login](/pages/login/) — 替代方案
 
 ## Sources
 
@@ -84,4 +84,4 @@
 
 ---
 
-JSON: `/api/concept/pages/signup.json` · 站点: /pages/signup
+JSON: `/api/concept/pages/signup.json` · 站点: /pages/signup/

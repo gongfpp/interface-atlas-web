@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [date-picker](/en/components/date-picker) — Contains
-- [segmented-control](/en/components/segmented-control) — Contains
-- [timeline](/en/components/timeline) — Contains
-- [drag-and-drop](/en/patterns/drag-and-drop) — Uses pattern
-- [empty-state](/en/patterns/empty-state) — Uses pattern
+- [date-picker](/en/components/date-picker/) — Contains
+- [segmented-control](/en/components/segmented-control/) — Contains
+- [timeline](/en/components/timeline/) — Contains
+- [drag-and-drop](/en/patterns/drag-and-drop/) — Uses pattern
+- [empty-state](/en/patterns/empty-state/) — Uses pattern
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/calendar.json` · Site: /en/pages/calendar
+JSON: `/api/concept/pages/calendar.json` · Site: /en/pages/calendar/

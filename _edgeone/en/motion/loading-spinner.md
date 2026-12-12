@@ -64,9 +64,9 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [skeleton-loading](/en/patterns/skeleton-loading) — Alternative
-- [progress-bar](/en/components/progress-bar) — Alternative
-- [button](/en/components/button) — Applies to
+- [skeleton-loading](/en/patterns/skeleton-loading/) — Alternative
+- [progress-bar](/en/components/progress-bar/) — Alternative
+- [button](/en/components/button/) — Applies to
 
 ## Sources
 
@@ -74,4 +74,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/loading-spinner.json` · Site: /en/motion/loading-spinner
+JSON: `/api/concept/motion/loading-spinner.json` · Site: /en/motion/loading-spinner/

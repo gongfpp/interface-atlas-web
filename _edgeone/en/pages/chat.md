@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [input](/en/components/input) — Contains
-- [avatar](/en/components/avatar) — Contains
-- [badge](/en/components/badge) — Contains
-- [infinite-scroll](/en/patterns/infinite-scroll) — Uses pattern
-- [optimistic-ui](/en/patterns/optimistic-ui) — Uses pattern
+- [input](/en/components/input/) — Contains
+- [avatar](/en/components/avatar/) — Contains
+- [badge](/en/components/badge/) — Contains
+- [infinite-scroll](/en/patterns/infinite-scroll/) — Uses pattern
+- [optimistic-ui](/en/patterns/optimistic-ui/) — Uses pattern
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/chat.json` · Site: /en/pages/chat
+JSON: `/api/concept/pages/chat.json` · Site: /en/pages/chat/

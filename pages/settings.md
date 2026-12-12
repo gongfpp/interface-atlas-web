@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [sidebar](/interface-atlas-web/components/sidebar) — 包含组件
-- [switch](/interface-atlas-web/components/switch) — 包含组件
-- [input](/interface-atlas-web/components/input) — 包含组件
-- [tabs](/interface-atlas-web/components/tabs) — 包含组件
-- [toast](/interface-atlas-web/components/toast) — 包含组件
+- [sidebar](/interface-atlas-web/components/sidebar/) — 包含组件
+- [switch](/interface-atlas-web/components/switch/) — 包含组件
+- [input](/interface-atlas-web/components/input/) — 包含组件
+- [tabs](/interface-atlas-web/components/tabs/) — 包含组件
+- [toast](/interface-atlas-web/components/toast/) — 包含组件
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/pages/settings.json` · 站点: /interface-atlas-web/pages/settings
+JSON: `/interface-atlas-web/api/concept/pages/settings.json` · 站点: /interface-atlas-web/pages/settings/

@@ -67,11 +67,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [tabs](/en/components/tabs) — Contains
-- [badge](/en/components/badge) — Contains
-- [avatar](/en/components/avatar) — Contains
-- [infinite-scroll](/en/patterns/infinite-scroll) — Uses pattern
-- [empty-state](/en/patterns/empty-state) — Uses pattern
+- [tabs](/en/components/tabs/) — Contains
+- [badge](/en/components/badge/) — Contains
+- [avatar](/en/components/avatar/) — Contains
+- [infinite-scroll](/en/patterns/infinite-scroll/) — Uses pattern
+- [empty-state](/en/patterns/empty-state/) — Uses pattern
 
 ## Sources
 
@@ -80,4 +80,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/notification-center.json` · Site: /en/pages/notification-center
+JSON: `/api/concept/pages/notification-center.json` · Site: /en/pages/notification-center/

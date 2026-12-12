@@ -61,9 +61,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [alert](/en/components/alert) — Alternative
-- [toast](/en/components/toast) — Similar
-- [form-validation](/en/patterns/form-validation) — Used with
+- [alert](/en/components/alert/) — Alternative
+- [toast](/en/components/toast/) — Similar
+- [form-validation](/en/patterns/form-validation/) — Used with
 
 ## Sources
 
@@ -73,4 +73,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/cookie-consent.json` · Site: /en/patterns/cookie-consent
+JSON: `/api/concept/patterns/cookie-consent.json` · Site: /en/patterns/cookie-consent/

@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
+Disallow: /viewport
+Disallow: /style-scenes/
+Disallow: /style-covers/
+Disallow: /en/viewport
+Disallow: /en/style-scenes/
+Disallow: /en/style-covers/
 
 Sitemap: https://atlas.gongfpp.icu/sitemap-index.xml

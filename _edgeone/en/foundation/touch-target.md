@@ -71,10 +71,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [breakpoints](/en/foundation/breakpoints) — Similar
-- [button](/en/components/button) — Used with
-- [fab](/en/components/fab) — Used with
-- [focus-ring](/en/a11y/focus-ring) — Used with
+- [breakpoints](/en/foundation/breakpoints/) — Similar
+- [button](/en/components/button/) — Used with
+- [fab](/en/components/fab/) — Used with
+- [focus-ring](/en/a11y/focus-ring/) — Used with
 
 ## Sources
 
@@ -84,4 +84,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/touch-target.json` · Site: /en/foundation/touch-target
+JSON: `/api/concept/foundation/touch-target.json` · Site: /en/foundation/touch-target/

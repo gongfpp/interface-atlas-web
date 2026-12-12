@@ -63,10 +63,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [hover-lift](/en/motion/hover-lift) — Similar
-- [magnetic-button](/en/motion/magnetic-button) — Similar
-- [ripple](/en/motion/ripple) — Similar
-- [button](/en/components/button) — Alternative
+- [hover-lift](/en/motion/hover-lift/) — Similar
+- [magnetic-button](/en/motion/magnetic-button/) — Similar
+- [ripple](/en/motion/ripple/) — Similar
+- [button](/en/components/button/) — Alternative
 
 ## Applicable styles
 
@@ -78,4 +78,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/press-feedback.json` · Site: /en/motion/press-feedback
+JSON: `/api/concept/motion/press-feedback.json` · Site: /en/motion/press-feedback/

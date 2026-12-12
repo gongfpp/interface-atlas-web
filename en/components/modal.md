@@ -84,17 +84,17 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [drawer](/interface-atlas-web/en/components/drawer) — Alternative
-- [popover](/interface-atlas-web/en/components/popover) — Alternative
-- [toast](/interface-atlas-web/en/components/toast) — Similar
-- [alert](/interface-atlas-web/en/components/alert) — Similar
+- [drawer](/interface-atlas-web/en/components/drawer/) — Alternative
+- [popover](/interface-atlas-web/en/components/popover/) — Alternative
+- [toast](/interface-atlas-web/en/components/toast/) — Similar
+- [alert](/interface-atlas-web/en/components/alert/) — Similar
 
 ## Confusable
 
-- [drawer](/interface-atlas-web/en/components/drawer) — A drawer slides from an edge with more room; a modal is centered and more interrupting.
-- [popover](/interface-atlas-web/en/components/popover) — A popover is non-modal and anchored; a modal dims the page and blocks.
-- [alert](/interface-atlas-web/en/components/alert) — Alert is in-page messaging; a modal is a blocking overlay.
-- [lightbox](/interface-atlas-web/en/components/lightbox) — Lightbox is media zoom; a modal hosts general tasks.
+- [drawer](/interface-atlas-web/en/components/drawer/) — A drawer slides from an edge with more room; a modal is centered and more interrupting.
+- [popover](/interface-atlas-web/en/components/popover/) — A popover is non-modal and anchored; a modal dims the page and blocks.
+- [alert](/interface-atlas-web/en/components/alert/) — Alert is in-page messaging; a modal is a blocking overlay.
+- [lightbox](/interface-atlas-web/en/components/lightbox/) — Lightbox is media zoom; a modal hosts general tasks.
 
 ## Applicable styles
 
@@ -107,4 +107,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/modal.json` · Site: /interface-atlas-web/en/components/modal
+JSON: `/interface-atlas-web/api/concept/components/modal.json` · Site: /interface-atlas-web/en/components/modal/

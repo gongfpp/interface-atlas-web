@@ -59,11 +59,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [accordion](/en/components/accordion) — Used with
-- [form-validation](/en/patterns/form-validation) — Similar
-- [onboarding-tour](/en/patterns/onboarding-tour) — Similar
-- [drawer](/en/components/drawer) — Used with
-- [tooltip](/en/components/tooltip) — Used with
+- [accordion](/en/components/accordion/) — Used with
+- [form-validation](/en/patterns/form-validation/) — Similar
+- [onboarding-tour](/en/patterns/onboarding-tour/) — Similar
+- [drawer](/en/components/drawer/) — Used with
+- [tooltip](/en/components/tooltip/) — Used with
 
 ## Sources
 
@@ -72,4 +72,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/progressive-disclosure.json` · Site: /en/patterns/progressive-disclosure
+JSON: `/api/concept/patterns/progressive-disclosure.json` · Site: /en/patterns/progressive-disclosure/

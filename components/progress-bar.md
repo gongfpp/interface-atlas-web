@@ -80,10 +80,10 @@
 
 ## 相关概念
 
-- [loading-spinner](/interface-atlas-web/motion/loading-spinner) — 替代方案
-- [skeleton-loading](/interface-atlas-web/patterns/skeleton-loading) — 替代方案
-- [number-counter](/interface-atlas-web/motion/number-counter) — 搭配使用
-- [optimistic-ui](/interface-atlas-web/patterns/optimistic-ui) — 搭配使用
+- [loading-spinner](/interface-atlas-web/motion/loading-spinner/) — 替代方案
+- [skeleton-loading](/interface-atlas-web/patterns/skeleton-loading/) — 替代方案
+- [number-counter](/interface-atlas-web/motion/number-counter/) — 搭配使用
+- [optimistic-ui](/interface-atlas-web/patterns/optimistic-ui/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -96,4 +96,4 @@
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/progress-bar.json` · 站点: /interface-atlas-web/components/progress-bar
+JSON: `/interface-atlas-web/api/concept/components/progress-bar.json` · 站点: /interface-atlas-web/components/progress-bar/

@@ -62,10 +62,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [progress-bar](/en/components/progress-bar) — Similar
-- [input](/en/components/input) — Similar
-- [number-counter](/en/motion/number-counter) — Used with
-- [form-validation](/en/patterns/form-validation) — Used with
+- [progress-bar](/en/components/progress-bar/) — Similar
+- [input](/en/components/input/) — Similar
+- [number-counter](/en/motion/number-counter/) — Used with
+- [form-validation](/en/patterns/form-validation/) — Used with
 
 ## Applicable styles
 
@@ -78,4 +78,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/slider.json` · Site: /en/components/slider
+JSON: `/api/concept/components/slider.json` · Site: /en/components/slider/

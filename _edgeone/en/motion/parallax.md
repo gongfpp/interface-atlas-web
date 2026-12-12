@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [scroll-reveal](/en/motion/scroll-reveal) — Similar
-- [landing-page](/en/pages/landing-page) — Used with
-- [editorial](/en/styles/editorial) — Used with
-- [aurora](/en/styles/aurora) — Used with
+- [scroll-reveal](/en/motion/scroll-reveal/) — Similar
+- [landing-page](/en/pages/landing-page/) — Used with
+- [editorial](/en/styles/editorial/) — Used with
+- [aurora](/en/styles/aurora/) — Used with
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/parallax.json` · Site: /en/motion/parallax
+JSON: `/api/concept/motion/parallax.json` · Site: /en/motion/parallax/

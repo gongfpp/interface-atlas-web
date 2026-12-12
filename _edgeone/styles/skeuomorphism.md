@@ -68,11 +68,11 @@
 
 ## 相关概念
 
-- [glassmorphism](/styles/glassmorphism) — 相似概念
-- [flat-design](/styles/flat-design) — 相似概念
-- [retro-futurism](/styles/retro-futurism) — 相似概念
-- [button](/components/button) — 影响组件
-- [switch](/components/switch) — 影响组件
+- [glassmorphism](/styles/glassmorphism/) — 相似概念
+- [flat-design](/styles/flat-design/) — 相似概念
+- [retro-futurism](/styles/retro-futurism/) — 相似概念
+- [button](/components/button/) — 影响组件
+- [switch](/components/switch/) — 影响组件
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/styles/skeuomorphism.json` · 站点: /styles/skeuomorphism
+JSON: `/api/concept/styles/skeuomorphism.json` · 站点: /styles/skeuomorphism/

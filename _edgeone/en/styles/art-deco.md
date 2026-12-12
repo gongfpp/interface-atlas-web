@@ -86,10 +86,10 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ## Related
 
-- [bauhaus](/en/styles/bauhaus) — Similar
-- [editorial](/en/styles/editorial) — Similar
-- [retro-futurism](/en/styles/retro-futurism) — Similar
-- [button](/en/components/button) — Affects
+- [bauhaus](/en/styles/bauhaus/) — Similar
+- [editorial](/en/styles/editorial/) — Similar
+- [retro-futurism](/en/styles/retro-futurism/) — Similar
+- [button](/en/components/button/) — Affects
 
 ## Sources
 
@@ -97,4 +97,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/api/concept/styles/art-deco.json` · Site: /en/styles/art-deco
+JSON: `/api/concept/styles/art-deco.json` · Site: /en/styles/art-deco/

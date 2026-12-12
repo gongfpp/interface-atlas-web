@@ -83,14 +83,14 @@ Alert 是页内持续显示的状态消息；Toast 是短暂浮层反馈；Modal
 
 ## 相关概念
 
-- [toast](/components/toast) — 替代方案
-- [form-validation](/patterns/form-validation) — 替代方案
-- [modal](/components/modal) — 相似概念
+- [toast](/components/toast/) — 替代方案
+- [form-validation](/patterns/form-validation/) — 替代方案
+- [modal](/components/modal/) — 相似概念
 
 ## 容易混淆
 
-- [toast](/components/toast) — Toast 短暂自动消失，Alert 常驻直到状态消除。
-- [modal](/components/modal) — Modal 阻断并要求操作，Alert 只告知不打断。
+- [toast](/components/toast/) — Toast 短暂自动消失，Alert 常驻直到状态消除。
+- [modal](/components/modal/) — Modal 阻断并要求操作，Alert 只告知不打断。
 
 ## 可搭配的风格
 
@@ -103,4 +103,4 @@ Alert 是页内持续显示的状态消息；Toast 是短暂浮层反馈；Modal
 
 ---
 
-JSON: `/api/concept/components/alert.json` · 站点: /components/alert
+JSON: `/api/concept/components/alert.json` · 站点: /components/alert/

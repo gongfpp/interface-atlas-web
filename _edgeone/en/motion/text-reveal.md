@@ -57,11 +57,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [scroll-reveal](/en/motion/scroll-reveal) — Similar
-- [stagger-reveal](/en/motion/stagger-reveal) — Similar
-- [number-counter](/en/motion/number-counter) — Similar
-- [editorial](/en/styles/editorial) — Used with
-- [landing-page](/en/pages/landing-page) — Used with
+- [scroll-reveal](/en/motion/scroll-reveal/) — Similar
+- [stagger-reveal](/en/motion/stagger-reveal/) — Similar
+- [number-counter](/en/motion/number-counter/) — Similar
+- [editorial](/en/styles/editorial/) — Used with
+- [landing-page](/en/pages/landing-page/) — Used with
 
 ## Sources
 
@@ -69,4 +69,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/text-reveal.json` · Site: /en/motion/text-reveal
+JSON: `/api/concept/motion/text-reveal.json` · Site: /en/motion/text-reveal/

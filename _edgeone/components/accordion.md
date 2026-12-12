@@ -71,10 +71,10 @@
 
 ## 相关概念
 
-- [accordion-expand](/motion/accordion-expand) — 搭配使用
-- [progressive-disclosure](/patterns/progressive-disclosure) — 搭配使用
-- [tabs](/components/tabs) — 相似概念
-- [dropdown](/components/dropdown) — 相似概念
+- [accordion-expand](/motion/accordion-expand/) — 搭配使用
+- [progressive-disclosure](/patterns/progressive-disclosure/) — 搭配使用
+- [tabs](/components/tabs/) — 相似概念
+- [dropdown](/components/dropdown/) — 相似概念
 
 ## 可搭配的风格
 
@@ -87,4 +87,4 @@
 
 ---
 
-JSON: `/api/concept/components/accordion.json` · 站点: /components/accordion
+JSON: `/api/concept/components/accordion.json` · 站点: /components/accordion/

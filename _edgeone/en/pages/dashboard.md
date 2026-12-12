@@ -68,11 +68,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [sidebar](/en/components/sidebar) — Contains
-- [card](/en/components/card) — Contains
-- [table](/en/components/table) — Contains
-- [filter-panel](/en/components/filter-panel) — Contains
-- [skeleton-loading](/en/patterns/skeleton-loading) — Uses pattern
+- [sidebar](/en/components/sidebar/) — Contains
+- [card](/en/components/card/) — Contains
+- [table](/en/components/table/) — Contains
+- [filter-panel](/en/components/filter-panel/) — Contains
+- [skeleton-loading](/en/patterns/skeleton-loading/) — Uses pattern
 
 ## Sources
 
@@ -81,4 +81,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/dashboard.json` · Site: /en/pages/dashboard
+JSON: `/api/concept/pages/dashboard.json` · Site: /en/pages/dashboard/

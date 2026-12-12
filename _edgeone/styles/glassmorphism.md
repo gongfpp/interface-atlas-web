@@ -68,11 +68,11 @@
 
 ## 相关概念
 
-- [skeuomorphism](/styles/skeuomorphism) — 相似概念
-- [aurora](/styles/aurora) — 相似概念
-- [minimalism](/styles/minimalism) — 相似概念
-- [card](/components/card) — 影响组件
-- [modal](/components/modal) — 影响组件
+- [skeuomorphism](/styles/skeuomorphism/) — 相似概念
+- [aurora](/styles/aurora/) — 相似概念
+- [minimalism](/styles/minimalism/) — 相似概念
+- [card](/components/card/) — 影响组件
+- [modal](/components/modal/) — 影响组件
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/styles/glassmorphism.json` · 站点: /styles/glassmorphism
+JSON: `/api/concept/styles/glassmorphism.json` · 站点: /styles/glassmorphism/

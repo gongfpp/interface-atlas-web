@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [accordion](/en/components/accordion) — Applies to
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Used with
-- [filter-panel](/en/components/filter-panel) — Applies to
-- [settings](/en/pages/settings) — Used with
+- [accordion](/en/components/accordion/) — Applies to
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Used with
+- [filter-panel](/en/components/filter-panel/) — Applies to
+- [settings](/en/pages/settings/) — Used with
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/accordion-expand.json` · Site: /en/motion/accordion-expand
+JSON: `/api/concept/motion/accordion-expand.json` · Site: /en/motion/accordion-expand/

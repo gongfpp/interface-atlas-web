@@ -64,11 +64,11 @@
 
 ## 相关概念
 
-- [onboarding-tour](/patterns/onboarding-tour) — 使用模式
-- [wizard](/patterns/wizard) — 使用模式
-- [stepper](/components/stepper) — 包含组件
-- [progress-bar](/components/progress-bar) — 包含组件
-- [button](/components/button) — 包含组件
+- [onboarding-tour](/patterns/onboarding-tour/) — 使用模式
+- [wizard](/patterns/wizard/) — 使用模式
+- [stepper](/components/stepper/) — 包含组件
+- [progress-bar](/components/progress-bar/) — 包含组件
+- [button](/components/button/) — 包含组件
 
 ## Sources
 
@@ -77,4 +77,4 @@
 
 ---
 
-JSON: `/api/concept/pages/onboarding.json` · 站点: /pages/onboarding
+JSON: `/api/concept/pages/onboarding.json` · 站点: /pages/onboarding/

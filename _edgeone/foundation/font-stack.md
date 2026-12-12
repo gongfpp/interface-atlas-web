@@ -71,9 +71,9 @@
 
 ## 相关概念
 
-- [type-scale](/foundation/type-scale) — 搭配使用
-- [line-height](/foundation/line-height) — 搭配使用
-- [minimalism](/styles/minimalism) — 搭配使用
+- [type-scale](/foundation/type-scale/) — 搭配使用
+- [line-height](/foundation/line-height/) — 搭配使用
+- [minimalism](/styles/minimalism/) — 搭配使用
 
 ## Sources
 
@@ -83,4 +83,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/font-stack.json` · 站点: /foundation/font-stack
+JSON: `/api/concept/foundation/font-stack.json` · 站点: /foundation/font-stack/

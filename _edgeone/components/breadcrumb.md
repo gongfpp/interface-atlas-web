@@ -63,11 +63,11 @@
 
 ## 相关概念
 
-- [navbar](/components/navbar) — 相似概念
-- [sidebar](/components/sidebar) — 相似概念
-- [tabs](/components/tabs) — 相似概念
-- [pagination](/components/pagination) — 相似概念
-- [menu](/components/menu) — 相似概念
+- [navbar](/components/navbar/) — 相似概念
+- [sidebar](/components/sidebar/) — 相似概念
+- [tabs](/components/tabs/) — 相似概念
+- [pagination](/components/pagination/) — 相似概念
+- [menu](/components/menu/) — 相似概念
 
 ## 可搭配的风格
 
@@ -80,4 +80,4 @@
 
 ---
 
-JSON: `/api/concept/components/breadcrumb.json` · 站点: /components/breadcrumb
+JSON: `/api/concept/components/breadcrumb.json` · 站点: /components/breadcrumb/

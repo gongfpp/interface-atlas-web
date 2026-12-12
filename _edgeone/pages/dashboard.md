@@ -68,11 +68,11 @@
 
 ## 相关概念
 
-- [sidebar](/components/sidebar) — 包含组件
-- [card](/components/card) — 包含组件
-- [table](/components/table) — 包含组件
-- [filter-panel](/components/filter-panel) — 包含组件
-- [skeleton-loading](/patterns/skeleton-loading) — 使用模式
+- [sidebar](/components/sidebar/) — 包含组件
+- [card](/components/card/) — 包含组件
+- [table](/components/table/) — 包含组件
+- [filter-panel](/components/filter-panel/) — 包含组件
+- [skeleton-loading](/patterns/skeleton-loading/) — 使用模式
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/pages/dashboard.json` · 站点: /pages/dashboard
+JSON: `/api/concept/pages/dashboard.json` · 站点: /pages/dashboard/

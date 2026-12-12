@@ -62,9 +62,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [page-transition](/en/motion/page-transition) — Alternative
-- [shared-element-transition](/en/motion/shared-element-transition) — Similar
-- [morphing-icon](/en/motion/morphing-icon) — Used with
+- [page-transition](/en/motion/page-transition/) — Alternative
+- [shared-element-transition](/en/motion/shared-element-transition/) — Similar
+- [morphing-icon](/en/motion/morphing-icon/) — Used with
 
 ## Sources
 
@@ -74,4 +74,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/motion/view-transition.json` · Site: /en/motion/view-transition
+JSON: `/api/concept/motion/view-transition.json` · Site: /en/motion/view-transition/

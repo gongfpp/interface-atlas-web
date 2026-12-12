@@ -69,11 +69,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [infinite-scroll](/en/patterns/infinite-scroll) — Alternative
-- [pull-to-refresh](/en/patterns/pull-to-refresh) — Alternative
-- [table](/en/components/table) — Similar
-- [tabs](/en/components/tabs) — Similar
-- [search-filtering](/en/patterns/search-filtering) — Used with
+- [infinite-scroll](/en/patterns/infinite-scroll/) — Alternative
+- [pull-to-refresh](/en/patterns/pull-to-refresh/) — Alternative
+- [table](/en/components/table/) — Similar
+- [tabs](/en/components/tabs/) — Similar
+- [search-filtering](/en/patterns/search-filtering/) — Used with
 
 ## Applicable styles
 
@@ -86,4 +86,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/pagination.json` · Site: /en/components/pagination
+JSON: `/api/concept/components/pagination.json` · Site: /en/components/pagination/

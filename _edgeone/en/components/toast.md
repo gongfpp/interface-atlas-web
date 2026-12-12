@@ -83,15 +83,15 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [alert](/en/components/alert) — Alternative
-- [modal](/en/components/modal) — Similar
-- [toast-slide-in](/en/motion/toast-slide-in) — Used with
-- [undo-action](/en/patterns/undo-action) — Used with
+- [alert](/en/components/alert/) — Alternative
+- [modal](/en/components/modal/) — Similar
+- [toast-slide-in](/en/motion/toast-slide-in/) — Used with
+- [undo-action](/en/patterns/undo-action/) — Used with
 
 ## Confusable
 
-- [alert](/en/components/alert) — Alert persists and may carry actions; a toast is brief at a corner.
-- [tooltip](/en/components/tooltip) — A tooltip explains a control; a toast reports a system event.
+- [alert](/en/components/alert/) — Alert persists and may carry actions; a toast is brief at a corner.
+- [tooltip](/en/components/tooltip/) — A tooltip explains a control; a toast reports a system event.
 
 ## Applicable styles
 
@@ -104,4 +104,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/toast.json` · Site: /en/components/toast
+JSON: `/api/concept/components/toast.json` · Site: /en/components/toast/

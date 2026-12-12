@@ -68,11 +68,11 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [swiss-style](/en/styles/swiss-style) — Similar
-- [memphis](/en/styles/memphis) — Similar
-- [flat-design](/en/styles/flat-design) — Similar
-- [button](/en/components/button) — Affects
-- [card](/en/components/card) — Affects
+- [swiss-style](/en/styles/swiss-style/) — Similar
+- [memphis](/en/styles/memphis/) — Similar
+- [flat-design](/en/styles/flat-design/) — Similar
+- [button](/en/components/button/) — Affects
+- [card](/en/components/card/) — Affects
 
 ## Sources
 
@@ -81,4 +81,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/bauhaus.json` · Site: /en/styles/bauhaus
+JSON: `/api/concept/styles/bauhaus.json` · Site: /en/styles/bauhaus/

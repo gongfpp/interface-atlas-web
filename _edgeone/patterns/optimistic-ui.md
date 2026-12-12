@@ -59,11 +59,11 @@
 
 ## 相关概念
 
-- [toast](/components/toast) — 搭配使用
-- [undo-action](/patterns/undo-action) — 相似概念
-- [skeleton-loading](/patterns/skeleton-loading) — 相似概念
-- [loading-spinner](/motion/loading-spinner) — 搭配使用
-- [button](/components/button) — 搭配使用
+- [toast](/components/toast/) — 搭配使用
+- [undo-action](/patterns/undo-action/) — 相似概念
+- [skeleton-loading](/patterns/skeleton-loading/) — 相似概念
+- [loading-spinner](/motion/loading-spinner/) — 搭配使用
+- [button](/components/button/) — 搭配使用
 
 ## Sources
 
@@ -72,4 +72,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/optimistic-ui.json` · 站点: /patterns/optimistic-ui
+JSON: `/api/concept/patterns/optimistic-ui.json` · 站点: /patterns/optimistic-ui/

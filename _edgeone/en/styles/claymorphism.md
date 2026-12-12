@@ -68,11 +68,11 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [glassmorphism](/en/styles/glassmorphism) — Similar
-- [neobrutalism](/en/styles/neobrutalism) — Similar
-- [button](/en/components/button) — Affects
-- [card](/en/components/card) — Affects
-- [badge](/en/components/badge) — Affects
+- [glassmorphism](/en/styles/glassmorphism/) — Similar
+- [neobrutalism](/en/styles/neobrutalism/) — Similar
+- [button](/en/components/button/) — Affects
+- [card](/en/components/card/) — Affects
+- [badge](/en/components/badge/) — Affects
 
 ## Sources
 
@@ -81,4 +81,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/claymorphism.json` · Site: /en/styles/claymorphism
+JSON: `/api/concept/styles/claymorphism.json` · Site: /en/styles/claymorphism/

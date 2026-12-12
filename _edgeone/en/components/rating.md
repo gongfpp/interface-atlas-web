@@ -52,9 +52,9 @@ Run existing checks and list changed files and validation results.
 
 ## Related
 
-- [radio](/en/components/radio) — Similar
-- [slider](/en/components/slider) — Similar
-- [button](/en/components/button) — Similar
+- [radio](/en/components/radio/) — Similar
+- [slider](/en/components/slider/) — Similar
+- [button](/en/components/button/) — Similar
 
 ## Applicable styles
 
@@ -66,4 +66,4 @@ Run existing checks and list changed files and validation results.
 
 ---
 
-JSON: `/api/concept/components/rating.json` · Site: /en/components/rating
+JSON: `/api/concept/components/rating.json` · Site: /en/components/rating/

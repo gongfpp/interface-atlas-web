@@ -52,9 +52,9 @@
 
 ## 相关概念
 
-- [input](/components/input) — 相似概念
-- [progress-bar](/components/progress-bar) — 相似概念
-- [alert](/components/alert) — 相似概念
+- [input](/components/input/) — 相似概念
+- [progress-bar](/components/progress-bar/) — 相似概念
+- [alert](/components/alert/) — 相似概念
 
 ## 可搭配的风格
 
@@ -66,4 +66,4 @@
 
 ---
 
-JSON: `/api/concept/components/file-upload.json` · 站点: /components/file-upload
+JSON: `/api/concept/components/file-upload.json` · 站点: /components/file-upload/

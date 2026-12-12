@@ -52,9 +52,9 @@
 
 ## 相关概念
 
-- [accordion](/components/accordion) — 相似概念
-- [card](/components/card) — 相似概念
-- [badge](/components/badge) — 相似概念
+- [accordion](/components/accordion/) — 相似概念
+- [card](/components/card/) — 相似概念
+- [badge](/components/badge/) — 相似概念
 
 ## 可搭配的风格
 
@@ -66,4 +66,4 @@
 
 ---
 
-JSON: `/api/concept/components/timeline.json` · 站点: /components/timeline
+JSON: `/api/concept/components/timeline.json` · 站点: /components/timeline/

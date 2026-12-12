@@ -72,10 +72,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [checkbox](/en/components/checkbox) — Similar
-- [switch](/en/components/switch) — Similar
-- [select](/en/components/select) — Similar
-- [form-validation](/en/patterns/form-validation) — Used with
+- [checkbox](/en/components/checkbox/) — Similar
+- [switch](/en/components/switch/) — Similar
+- [select](/en/components/select/) — Similar
+- [form-validation](/en/patterns/form-validation/) — Used with
 
 ## Applicable styles
 
@@ -88,4 +88,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/radio.json` · Site: /en/components/radio
+JSON: `/api/concept/components/radio.json` · Site: /en/components/radio/

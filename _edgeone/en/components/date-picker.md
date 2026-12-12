@@ -63,10 +63,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [input](/en/components/input) — Similar
-- [popover](/en/components/popover) — Similar
-- [dropdown](/en/components/dropdown) — Similar
-- [form-validation](/en/patterns/form-validation) — Used with
+- [input](/en/components/input/) — Similar
+- [popover](/en/components/popover/) — Similar
+- [dropdown](/en/components/dropdown/) — Similar
+- [form-validation](/en/patterns/form-validation/) — Used with
 
 ## Applicable styles
 
@@ -79,4 +79,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/date-picker.json` · Site: /en/components/date-picker
+JSON: `/api/concept/components/date-picker.json` · Site: /en/components/date-picker/

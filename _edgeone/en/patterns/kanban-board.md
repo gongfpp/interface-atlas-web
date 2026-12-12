@@ -57,10 +57,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [drag-and-drop-sorting](/en/patterns/drag-and-drop-sorting) — Similar
-- [optimistic-ui](/en/patterns/optimistic-ui) — Similar
-- [dashboard](/en/pages/dashboard) — Used with
-- [master-detail](/en/patterns/master-detail) — Similar
+- [drag-and-drop-sorting](/en/patterns/drag-and-drop-sorting/) — Similar
+- [optimistic-ui](/en/patterns/optimistic-ui/) — Similar
+- [dashboard](/en/pages/dashboard/) — Used with
+- [master-detail](/en/patterns/master-detail/) — Similar
 
 ## Applicable styles
 
@@ -73,4 +73,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/kanban-board.json` · Site: /en/patterns/kanban-board
+JSON: `/api/concept/patterns/kanban-board.json` · Site: /en/patterns/kanban-board/

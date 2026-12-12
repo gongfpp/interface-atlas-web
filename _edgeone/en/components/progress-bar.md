@@ -81,10 +81,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [loading-spinner](/en/motion/loading-spinner) — Alternative
-- [skeleton-loading](/en/patterns/skeleton-loading) — Alternative
-- [number-counter](/en/motion/number-counter) — Used with
-- [optimistic-ui](/en/patterns/optimistic-ui) — Used with
+- [loading-spinner](/en/motion/loading-spinner/) — Alternative
+- [skeleton-loading](/en/patterns/skeleton-loading/) — Alternative
+- [number-counter](/en/motion/number-counter/) — Used with
+- [optimistic-ui](/en/patterns/optimistic-ui/) — Used with
 
 ## Applicable styles
 
@@ -97,4 +97,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/progress-bar.json` · Site: /en/components/progress-bar
+JSON: `/api/concept/components/progress-bar.json` · Site: /en/components/progress-bar/

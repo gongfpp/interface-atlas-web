@@ -79,11 +79,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [press-feedback](/en/motion/press-feedback) — Alternative
-- [ripple](/en/motion/ripple) — Used with
-- [magnetic-button](/en/motion/magnetic-button) — Used with
-- [hover-lift](/en/motion/hover-lift) — Used with
-- [loading-spinner](/en/motion/loading-spinner) — Used with
+- [press-feedback](/en/motion/press-feedback/) — Alternative
+- [ripple](/en/motion/ripple/) — Used with
+- [magnetic-button](/en/motion/magnetic-button/) — Used with
+- [hover-lift](/en/motion/hover-lift/) — Used with
+- [loading-spinner](/en/motion/loading-spinner/) — Used with
 
 ## Applicable styles
 
@@ -96,4 +96,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/button.json` · Site: /en/components/button
+JSON: `/api/concept/components/button.json` · Site: /en/components/button/

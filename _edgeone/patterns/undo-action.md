@@ -57,11 +57,11 @@
 
 ## 相关概念
 
-- [toast](/components/toast) — 搭配使用
-- [optimistic-ui](/patterns/optimistic-ui) — 相似概念
-- [modal](/components/modal) — 搭配使用
-- [empty-state](/patterns/empty-state) — 相似概念
-- [progressive-disclosure](/patterns/progressive-disclosure) — 相似概念
+- [toast](/components/toast/) — 搭配使用
+- [optimistic-ui](/patterns/optimistic-ui/) — 相似概念
+- [modal](/components/modal/) — 搭配使用
+- [empty-state](/patterns/empty-state/) — 相似概念
+- [progressive-disclosure](/patterns/progressive-disclosure/) — 相似概念
 
 ## 可搭配的风格
 
@@ -74,4 +74,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/undo-action.json` · 站点: /patterns/undo-action
+JSON: `/api/concept/patterns/undo-action.json` · 站点: /patterns/undo-action/

@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [accordion](/en/components/accordion) — Contains
-- [input](/en/components/input) — Contains
-- [filter-panel](/en/components/filter-panel) — Contains
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Uses pattern
-- [documentation](/en/pages/documentation) — Similar
+- [accordion](/en/components/accordion/) — Contains
+- [input](/en/components/input/) — Contains
+- [filter-panel](/en/components/filter-panel/) — Contains
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Uses pattern
+- [documentation](/en/pages/documentation/) — Similar
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/faq.json` · Site: /en/pages/faq
+JSON: `/api/concept/pages/faq.json` · Site: /en/pages/faq/

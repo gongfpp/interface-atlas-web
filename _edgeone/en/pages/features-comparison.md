@@ -67,11 +67,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [table](/en/components/table) — Contains
-- [segmented-control](/en/components/segmented-control) — Contains
-- [badge](/en/components/badge) — Contains
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Uses pattern
-- [pricing](/en/pages/pricing) — Similar
+- [table](/en/components/table/) — Contains
+- [segmented-control](/en/components/segmented-control/) — Contains
+- [badge](/en/components/badge/) — Contains
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Uses pattern
+- [pricing](/en/pages/pricing/) — Similar
 
 ## Sources
 
@@ -81,4 +81,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/features-comparison.json` · Site: /en/pages/features-comparison
+JSON: `/api/concept/pages/features-comparison.json` · Site: /en/pages/features-comparison/

@@ -67,11 +67,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [navbar](/en/components/navbar) — Contains
-- [card](/en/components/card) — Contains
-- [scroll-reveal](/en/motion/scroll-reveal) — Used with
-- [text-reveal](/en/motion/text-reveal) — Used with
-- [hover-lift](/en/motion/hover-lift) — Used with
+- [navbar](/en/components/navbar/) — Contains
+- [card](/en/components/card/) — Contains
+- [scroll-reveal](/en/motion/scroll-reveal/) — Used with
+- [text-reveal](/en/motion/text-reveal/) — Used with
+- [hover-lift](/en/motion/hover-lift/) — Used with
 
 ## Sources
 
@@ -80,4 +80,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/landing-page.json` · Site: /en/pages/landing-page
+JSON: `/api/concept/pages/landing-page.json` · Site: /en/pages/landing-page/

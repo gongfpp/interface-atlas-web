@@ -57,11 +57,11 @@
 
 ## 相关概念
 
-- [tooltip](/components/tooltip) — 搭配使用
-- [popover](/components/popover) — 搭配使用
-- [modal](/components/modal) — 搭配使用
-- [progressive-disclosure](/patterns/progressive-disclosure) — 相似概念
-- [empty-state](/patterns/empty-state) — 相似概念
+- [tooltip](/components/tooltip/) — 搭配使用
+- [popover](/components/popover/) — 搭配使用
+- [modal](/components/modal/) — 搭配使用
+- [progressive-disclosure](/patterns/progressive-disclosure/) — 相似概念
+- [empty-state](/patterns/empty-state/) — 相似概念
 
 ## 可搭配的风格
 
@@ -74,4 +74,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/onboarding-tour.json` · 站点: /patterns/onboarding-tour
+JSON: `/api/concept/patterns/onboarding-tour.json` · 站点: /patterns/onboarding-tour/

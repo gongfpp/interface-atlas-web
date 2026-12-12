@@ -71,14 +71,14 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [navbar](/en/components/navbar) — Alternative
-- [menu](/en/components/menu) — Used with
-- [button](/en/components/button) — Used with
+- [navbar](/en/components/navbar/) — Alternative
+- [menu](/en/components/menu/) — Used with
+- [button](/en/components/button/) — Used with
 
 ## Confusable
 
-- [navbar](/en/components/navbar) — A navbar navigates to destinations; a toolbar runs actions in the current context.
-- [menu](/en/components/menu) — A menu opens a list to choose from; a toolbar button acts on click.
+- [navbar](/en/components/navbar/) — A navbar navigates to destinations; a toolbar runs actions in the current context.
+- [menu](/en/components/menu/) — A menu opens a list to choose from; a toolbar button acts on click.
 
 ## Applicable styles
 
@@ -92,4 +92,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/toolbar.json` · Site: /en/components/toolbar
+JSON: `/api/concept/components/toolbar.json` · Site: /en/components/toolbar/

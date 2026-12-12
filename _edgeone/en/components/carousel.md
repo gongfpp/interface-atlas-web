@@ -66,9 +66,9 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [tabs](/en/components/tabs) — Alternative
-- [marquee](/en/motion/marquee) — Alternative
-- [card](/en/components/card) — Used with
+- [tabs](/en/components/tabs/) — Alternative
+- [marquee](/en/motion/marquee/) — Alternative
+- [card](/en/components/card/) — Used with
 
 ## Applicable styles
 
@@ -81,4 +81,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/carousel.json` · Site: /en/components/carousel
+JSON: `/api/concept/components/carousel.json` · Site: /en/components/carousel/

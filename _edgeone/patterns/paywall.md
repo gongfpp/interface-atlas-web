@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [progressive-disclosure](/patterns/progressive-disclosure) — 搭配使用
-- [pricing](/pages/pricing) — 搭配使用
-- [signup](/pages/signup) — 搭配使用
-- [empty-state](/patterns/empty-state) — 相似概念
+- [progressive-disclosure](/patterns/progressive-disclosure/) — 搭配使用
+- [pricing](/pages/pricing/) — 搭配使用
+- [signup](/pages/signup/) — 搭配使用
+- [empty-state](/patterns/empty-state/) — 相似概念
 
 ## Sources
 
@@ -70,4 +70,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/paywall.json` · 站点: /patterns/paywall
+JSON: `/api/concept/patterns/paywall.json` · 站点: /patterns/paywall/

@@ -72,10 +72,10 @@
 
 ## 相关概念
 
-- [checkbox](/components/checkbox) — 相似概念
-- [switch](/components/switch) — 相似概念
-- [select](/components/select) — 相似概念
-- [form-validation](/patterns/form-validation) — 搭配使用
+- [checkbox](/components/checkbox/) — 相似概念
+- [switch](/components/switch/) — 相似概念
+- [select](/components/select/) — 相似概念
+- [form-validation](/patterns/form-validation/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -88,4 +88,4 @@
 
 ---
 
-JSON: `/api/concept/components/radio.json` · 站点: /components/radio
+JSON: `/api/concept/components/radio.json` · 站点: /components/radio/

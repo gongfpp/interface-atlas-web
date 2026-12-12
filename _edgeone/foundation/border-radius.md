@@ -71,10 +71,10 @@
 
 ## 相关概念
 
-- [spacing-scale](/foundation/spacing-scale) — 相似概念
-- [elevation](/foundation/elevation) — 搭配使用
-- [button](/components/button) — 搭配使用
-- [card](/components/card) — 搭配使用
+- [spacing-scale](/foundation/spacing-scale/) — 相似概念
+- [elevation](/foundation/elevation/) — 搭配使用
+- [button](/components/button/) — 搭配使用
+- [card](/components/card/) — 搭配使用
 
 ## Sources
 
@@ -84,4 +84,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/border-radius.json` · 站点: /foundation/border-radius
+JSON: `/api/concept/foundation/border-radius.json` · 站点: /foundation/border-radius/

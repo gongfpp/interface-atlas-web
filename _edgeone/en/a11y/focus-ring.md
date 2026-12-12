@@ -74,13 +74,13 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [keyboard-navigation](/en/a11y/keyboard-navigation) — Used with
-- [skip-link](/en/a11y/skip-link) — Used with
-- [contrast-ratio](/en/foundation/contrast-ratio) — Used with
+- [keyboard-navigation](/en/a11y/keyboard-navigation/) — Used with
+- [skip-link](/en/a11y/skip-link/) — Used with
+- [contrast-ratio](/en/foundation/contrast-ratio/) — Used with
 
 ## Confusable
 
-- [hover-glow](/en/motion/hover-glow) — hover-glow is decorative pointer feedback; a focus ring is required keyboard affordance.
+- [hover-glow](/en/motion/hover-glow/) — hover-glow is decorative pointer feedback; a focus ring is required keyboard affordance.
 
 ## Sources
 
@@ -89,4 +89,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/a11y/focus-ring.json` · Site: /en/a11y/focus-ring
+JSON: `/api/concept/a11y/focus-ring.json` · Site: /en/a11y/focus-ring/

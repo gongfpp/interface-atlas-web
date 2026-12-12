@@ -83,16 +83,16 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [tooltip](/en/components/tooltip) — Similar
-- [modal](/en/components/modal) — Alternative
-- [drawer](/en/components/drawer) — Alternative
-- [dropdown](/en/components/dropdown) — Similar
+- [tooltip](/en/components/tooltip/) — Similar
+- [modal](/en/components/modal/) — Alternative
+- [drawer](/en/components/drawer/) — Alternative
+- [dropdown](/en/components/dropdown/) — Similar
 
 ## Confusable
 
-- [tooltip](/en/components/tooltip) — A tooltip is brief read-only on hover; a popover is interactive on click.
-- [dropdown](/en/components/dropdown) — A dropdown list is commands; popover content is free-form.
-- [modal](/en/components/modal) — A modal dims the page; a popover does not, and dismisses on outside click.
+- [tooltip](/en/components/tooltip/) — A tooltip is brief read-only on hover; a popover is interactive on click.
+- [dropdown](/en/components/dropdown/) — A dropdown list is commands; popover content is free-form.
+- [modal](/en/components/modal/) — A modal dims the page; a popover does not, and dismisses on outside click.
 
 ## Applicable styles
 
@@ -105,4 +105,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/popover.json` · Site: /en/components/popover
+JSON: `/api/concept/components/popover.json` · Site: /en/components/popover/

@@ -72,9 +72,9 @@ position: fixed（或 absolute 于滚动容器外）锚定角落，圆形用 bor
 
 ## 相关概念
 
-- [button](/components/button) — 替代方案
-- [press-feedback](/motion/press-feedback) — 搭配使用
-- [ripple](/motion/ripple) — 搭配使用
+- [button](/components/button/) — 替代方案
+- [press-feedback](/motion/press-feedback/) — 搭配使用
+- [ripple](/motion/ripple/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -87,4 +87,4 @@ position: fixed（或 absolute 于滚动容器外）锚定角落，圆形用 bor
 
 ---
 
-JSON: `/api/concept/components/fab.json` · 站点: /components/fab
+JSON: `/api/concept/components/fab.json` · 站点: /components/fab/

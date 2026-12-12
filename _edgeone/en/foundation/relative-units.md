@@ -72,10 +72,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [type-scale](/en/foundation/type-scale) — Used with
-- [pixel-density](/en/foundation/pixel-density) — Similar
-- [spacing-scale](/en/foundation/spacing-scale) — Similar
-- [measure](/en/foundation/measure) — Used with
+- [type-scale](/en/foundation/type-scale/) — Used with
+- [pixel-density](/en/foundation/pixel-density/) — Similar
+- [spacing-scale](/en/foundation/spacing-scale/) — Similar
+- [measure](/en/foundation/measure/) — Used with
 
 ## Sources
 
@@ -85,4 +85,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/relative-units.json` · Site: /en/foundation/relative-units
+JSON: `/api/concept/foundation/relative-units.json` · Site: /en/foundation/relative-units/

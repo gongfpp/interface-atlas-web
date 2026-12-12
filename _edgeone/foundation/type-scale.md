@@ -77,10 +77,10 @@
 
 ## 相关概念
 
-- [font-stack](/foundation/font-stack) — 搭配使用
-- [line-height](/foundation/line-height) — 搭配使用
-- [measure](/foundation/measure) — 搭配使用
-- [editorial](/styles/editorial) — 搭配使用
+- [font-stack](/foundation/font-stack/) — 搭配使用
+- [line-height](/foundation/line-height/) — 搭配使用
+- [measure](/foundation/measure/) — 搭配使用
+- [editorial](/styles/editorial/) — 搭配使用
 
 ## Sources
 
@@ -90,4 +90,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/type-scale.json` · 站点: /foundation/type-scale
+JSON: `/api/concept/foundation/type-scale.json` · 站点: /foundation/type-scale/

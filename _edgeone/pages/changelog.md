@@ -65,11 +65,11 @@
 
 ## 相关概念
 
-- [timeline](/components/timeline) — 包含组件
-- [accordion](/components/accordion) — 包含组件
-- [badge](/components/badge) — 包含组件
-- [search-filtering](/patterns/search-filtering) — 使用模式
-- [documentation](/pages/documentation) — 相似概念
+- [timeline](/components/timeline/) — 包含组件
+- [accordion](/components/accordion/) — 包含组件
+- [badge](/components/badge/) — 包含组件
+- [search-filtering](/patterns/search-filtering/) — 使用模式
+- [documentation](/pages/documentation/) — 相似概念
 
 ## Sources
 
@@ -78,4 +78,4 @@
 
 ---
 
-JSON: `/api/concept/pages/changelog.json` · 站点: /pages/changelog
+JSON: `/api/concept/pages/changelog.json` · 站点: /pages/changelog/

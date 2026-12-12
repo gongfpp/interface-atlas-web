@@ -71,14 +71,14 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [navbar](/interface-atlas-web/en/components/navbar) — Alternative
-- [menu](/interface-atlas-web/en/components/menu) — Used with
-- [button](/interface-atlas-web/en/components/button) — Used with
+- [navbar](/interface-atlas-web/en/components/navbar/) — Alternative
+- [menu](/interface-atlas-web/en/components/menu/) — Used with
+- [button](/interface-atlas-web/en/components/button/) — Used with
 
 ## Confusable
 
-- [navbar](/interface-atlas-web/en/components/navbar) — A navbar navigates to destinations; a toolbar runs actions in the current context.
-- [menu](/interface-atlas-web/en/components/menu) — A menu opens a list to choose from; a toolbar button acts on click.
+- [navbar](/interface-atlas-web/en/components/navbar/) — A navbar navigates to destinations; a toolbar runs actions in the current context.
+- [menu](/interface-atlas-web/en/components/menu/) — A menu opens a list to choose from; a toolbar button acts on click.
 
 ## Applicable styles
 
@@ -92,4 +92,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/toolbar.json` · Site: /interface-atlas-web/en/components/toolbar
+JSON: `/interface-atlas-web/api/concept/components/toolbar.json` · Site: /interface-atlas-web/en/components/toolbar/

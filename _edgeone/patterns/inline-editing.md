@@ -59,11 +59,11 @@
 
 ## 相关概念
 
-- [input](/components/input) — 搭配使用
-- [textarea](/components/textarea) — 搭配使用
-- [form-validation](/patterns/form-validation) — 相似概念
-- [optimistic-ui](/patterns/optimistic-ui) — 相似概念
-- [button](/components/button) — 搭配使用
+- [input](/components/input/) — 搭配使用
+- [textarea](/components/textarea/) — 搭配使用
+- [form-validation](/patterns/form-validation/) — 相似概念
+- [optimistic-ui](/patterns/optimistic-ui/) — 相似概念
+- [button](/components/button/) — 搭配使用
 
 ## Sources
 
@@ -72,4 +72,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/inline-editing.json` · 站点: /patterns/inline-editing
+JSON: `/api/concept/patterns/inline-editing.json` · 站点: /patterns/inline-editing/

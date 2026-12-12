@@ -63,9 +63,9 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [avatar](/en/components/avatar) — Similar
-- [button](/en/components/button) — Similar
-- [card](/en/components/card) — Similar
+- [avatar](/en/components/avatar/) — Similar
+- [button](/en/components/button/) — Similar
+- [card](/en/components/card/) — Similar
 
 ## Applicable styles
 
@@ -78,4 +78,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/badge.json` · Site: /en/components/badge
+JSON: `/api/concept/components/badge.json` · Site: /en/components/badge/

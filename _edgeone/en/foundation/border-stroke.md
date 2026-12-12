@@ -72,11 +72,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [focus-ring](/en/a11y/focus-ring) — Used with
-- [input](/en/components/input) — Used with
-- [card](/en/components/card) — Used with
-- [elevation](/en/foundation/elevation) — Similar
-- [neobrutalism](/en/styles/neobrutalism) — Used with
+- [focus-ring](/en/a11y/focus-ring/) — Used with
+- [input](/en/components/input/) — Used with
+- [card](/en/components/card/) — Used with
+- [elevation](/en/foundation/elevation/) — Similar
+- [neobrutalism](/en/styles/neobrutalism/) — Used with
 
 ## Sources
 
@@ -87,4 +87,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/border-stroke.json` · Site: /en/foundation/border-stroke
+JSON: `/api/concept/foundation/border-stroke.json` · Site: /en/foundation/border-stroke/

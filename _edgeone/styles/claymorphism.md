@@ -68,11 +68,11 @@
 
 ## 相关概念
 
-- [glassmorphism](/styles/glassmorphism) — 相似概念
-- [neobrutalism](/styles/neobrutalism) — 相似概念
-- [button](/components/button) — 影响组件
-- [card](/components/card) — 影响组件
-- [badge](/components/badge) — 影响组件
+- [glassmorphism](/styles/glassmorphism/) — 相似概念
+- [neobrutalism](/styles/neobrutalism/) — 相似概念
+- [button](/components/button/) — 影响组件
+- [card](/components/card/) — 影响组件
+- [badge](/components/badge/) — 影响组件
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/styles/claymorphism.json` · 站点: /styles/claymorphism
+JSON: `/api/concept/styles/claymorphism.json` · 站点: /styles/claymorphism/

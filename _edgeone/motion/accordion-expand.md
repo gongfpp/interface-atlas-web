@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [accordion](/components/accordion) — 应用于
-- [progressive-disclosure](/patterns/progressive-disclosure) — 搭配使用
-- [filter-panel](/components/filter-panel) — 应用于
-- [settings](/pages/settings) — 搭配使用
+- [accordion](/components/accordion/) — 应用于
+- [progressive-disclosure](/patterns/progressive-disclosure/) — 搭配使用
+- [filter-panel](/components/filter-panel/) — 应用于
+- [settings](/pages/settings/) — 搭配使用
 
 ## Sources
 
@@ -68,4 +68,4 @@
 
 ---
 
-JSON: `/api/concept/motion/accordion-expand.json` · 站点: /motion/accordion-expand
+JSON: `/api/concept/motion/accordion-expand.json` · 站点: /motion/accordion-expand/

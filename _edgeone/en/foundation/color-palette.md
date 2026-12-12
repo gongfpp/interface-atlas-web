@@ -70,9 +70,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [semantic-color](/en/foundation/semantic-color) — Used with
-- [contrast-ratio](/en/foundation/contrast-ratio) — Used with
-- [minimalism](/en/styles/minimalism) — Used with
+- [semantic-color](/en/foundation/semantic-color/) — Used with
+- [contrast-ratio](/en/foundation/contrast-ratio/) — Used with
+- [minimalism](/en/styles/minimalism/) — Used with
 
 ## Sources
 
@@ -82,4 +82,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/color-palette.json` · Site: /en/foundation/color-palette
+JSON: `/api/concept/foundation/color-palette.json` · Site: /en/foundation/color-palette/

@@ -57,10 +57,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Used with
-- [pricing](/en/pages/pricing) — Used with
-- [signup](/en/pages/signup) — Used with
-- [empty-state](/en/patterns/empty-state) — Similar
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Used with
+- [pricing](/en/pages/pricing/) — Used with
+- [signup](/en/pages/signup/) — Used with
+- [empty-state](/en/patterns/empty-state/) — Similar
 
 ## Sources
 
@@ -70,4 +70,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/paywall.json` · Site: /en/patterns/paywall
+JSON: `/api/concept/patterns/paywall.json` · Site: /en/patterns/paywall/

@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [avatar](/en/components/avatar) — Contains
-- [breadcrumb](/en/components/breadcrumb) — Contains
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Uses pattern
-- [scroll-reveal](/en/motion/scroll-reveal) — Used with
-- [blog-index](/en/pages/blog-index) — Similar
+- [avatar](/en/components/avatar/) — Contains
+- [breadcrumb](/en/components/breadcrumb/) — Contains
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Uses pattern
+- [scroll-reveal](/en/motion/scroll-reveal/) — Used with
+- [blog-index](/en/pages/blog-index/) — Similar
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/blog-post.json` · Site: /en/pages/blog-post
+JSON: `/api/concept/pages/blog-post.json` · Site: /en/pages/blog-post/

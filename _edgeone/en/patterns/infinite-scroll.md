@@ -65,11 +65,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [pagination](/en/components/pagination) — Alternative
-- [pull-to-refresh](/en/patterns/pull-to-refresh) — Alternative
-- [skeleton-loading](/en/patterns/skeleton-loading) — Similar
-- [lazy-loading](/en/patterns/lazy-loading) — Similar
-- [search-filtering](/en/patterns/search-filtering) — Similar
+- [pagination](/en/components/pagination/) — Alternative
+- [pull-to-refresh](/en/patterns/pull-to-refresh/) — Alternative
+- [skeleton-loading](/en/patterns/skeleton-loading/) — Similar
+- [lazy-loading](/en/patterns/lazy-loading/) — Similar
+- [search-filtering](/en/patterns/search-filtering/) — Similar
 
 ## Sources
 
@@ -78,4 +78,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/infinite-scroll.json` · Site: /en/patterns/infinite-scroll
+JSON: `/api/concept/patterns/infinite-scroll.json` · Site: /en/patterns/infinite-scroll/

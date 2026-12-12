@@ -84,14 +84,14 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [toast](/en/components/toast) — Alternative
-- [form-validation](/en/patterns/form-validation) — Alternative
-- [modal](/en/components/modal) — Similar
+- [toast](/en/components/toast/) — Alternative
+- [form-validation](/en/patterns/form-validation/) — Alternative
+- [modal](/en/components/modal/) — Similar
 
 ## Confusable
 
-- [toast](/en/components/toast) — A toast auto-dismisses; an alert stays until the condition clears.
-- [modal](/en/components/modal) — A modal blocks and demands action; an alert only informs.
+- [toast](/en/components/toast/) — A toast auto-dismisses; an alert stays until the condition clears.
+- [modal](/en/components/modal/) — A modal blocks and demands action; an alert only informs.
 
 ## Applicable styles
 
@@ -104,4 +104,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/alert.json` · Site: /en/components/alert
+JSON: `/api/concept/components/alert.json` · Site: /en/components/alert/

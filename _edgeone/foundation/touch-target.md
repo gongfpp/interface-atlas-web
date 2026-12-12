@@ -71,10 +71,10 @@
 
 ## 相关概念
 
-- [breakpoints](/foundation/breakpoints) — 相似概念
-- [button](/components/button) — 搭配使用
-- [fab](/components/fab) — 搭配使用
-- [focus-ring](/a11y/focus-ring) — 搭配使用
+- [breakpoints](/foundation/breakpoints/) — 相似概念
+- [button](/components/button/) — 搭配使用
+- [fab](/components/fab/) — 搭配使用
+- [focus-ring](/a11y/focus-ring/) — 搭配使用
 
 ## Sources
 
@@ -84,4 +84,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/touch-target.json` · 站点: /foundation/touch-target
+JSON: `/api/concept/foundation/touch-target.json` · 站点: /foundation/touch-target/

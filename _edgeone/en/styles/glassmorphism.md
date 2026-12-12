@@ -68,11 +68,11 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [skeuomorphism](/en/styles/skeuomorphism) — Similar
-- [aurora](/en/styles/aurora) — Similar
-- [minimalism](/en/styles/minimalism) — Similar
-- [card](/en/components/card) — Affects
-- [modal](/en/components/modal) — Affects
+- [skeuomorphism](/en/styles/skeuomorphism/) — Similar
+- [aurora](/en/styles/aurora/) — Similar
+- [minimalism](/en/styles/minimalism/) — Similar
+- [card](/en/components/card/) — Affects
+- [modal](/en/components/modal/) — Affects
 
 ## Sources
 
@@ -81,4 +81,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/glassmorphism.json` · Site: /en/styles/glassmorphism
+JSON: `/api/concept/styles/glassmorphism.json` · Site: /en/styles/glassmorphism/

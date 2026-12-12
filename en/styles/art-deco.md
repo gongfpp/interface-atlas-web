@@ -86,10 +86,10 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ## Related
 
-- [bauhaus](/interface-atlas-web/en/styles/bauhaus) — Similar
-- [editorial](/interface-atlas-web/en/styles/editorial) — Similar
-- [retro-futurism](/interface-atlas-web/en/styles/retro-futurism) — Similar
-- [button](/interface-atlas-web/en/components/button) — Affects
+- [bauhaus](/interface-atlas-web/en/styles/bauhaus/) — Similar
+- [editorial](/interface-atlas-web/en/styles/editorial/) — Similar
+- [retro-futurism](/interface-atlas-web/en/styles/retro-futurism/) — Similar
+- [button](/interface-atlas-web/en/components/button/) — Affects
 
 ## Sources
 
@@ -97,4 +97,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/art-deco.json` · Site: /interface-atlas-web/en/styles/art-deco
+JSON: `/interface-atlas-web/api/concept/styles/art-deco.json` · Site: /interface-atlas-web/en/styles/art-deco/

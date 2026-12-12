@@ -72,10 +72,10 @@
 
 ## 相关概念
 
-- [reduced-motion](/a11y/reduced-motion) — 搭配使用
-- [hover-lift](/motion/hover-lift) — 搭配使用
-- [page-transition](/motion/page-transition) — 搭配使用
-- [press-feedback](/motion/press-feedback) — 搭配使用
+- [reduced-motion](/a11y/reduced-motion/) — 搭配使用
+- [hover-lift](/motion/hover-lift/) — 搭配使用
+- [page-transition](/motion/page-transition/) — 搭配使用
+- [press-feedback](/motion/press-feedback/) — 搭配使用
 
 ## Sources
 
@@ -86,4 +86,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/motion-duration.json` · 站点: /foundation/motion-duration
+JSON: `/api/concept/foundation/motion-duration.json` · 站点: /foundation/motion-duration/

@@ -67,11 +67,11 @@
 
 ## 相关概念
 
-- [tabs](/components/tabs) — 包含组件
-- [badge](/components/badge) — 包含组件
-- [avatar](/components/avatar) — 包含组件
-- [infinite-scroll](/patterns/infinite-scroll) — 使用模式
-- [empty-state](/patterns/empty-state) — 使用模式
+- [tabs](/components/tabs/) — 包含组件
+- [badge](/components/badge/) — 包含组件
+- [avatar](/components/avatar/) — 包含组件
+- [infinite-scroll](/patterns/infinite-scroll/) — 使用模式
+- [empty-state](/patterns/empty-state/) — 使用模式
 
 ## Sources
 
@@ -80,4 +80,4 @@
 
 ---
 
-JSON: `/api/concept/pages/notification-center.json` · 站点: /pages/notification-center
+JSON: `/api/concept/pages/notification-center.json` · 站点: /pages/notification-center/

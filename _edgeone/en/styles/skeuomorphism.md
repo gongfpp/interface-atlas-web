@@ -68,11 +68,11 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [glassmorphism](/en/styles/glassmorphism) — Similar
-- [flat-design](/en/styles/flat-design) — Similar
-- [retro-futurism](/en/styles/retro-futurism) — Similar
-- [button](/en/components/button) — Affects
-- [switch](/en/components/switch) — Affects
+- [glassmorphism](/en/styles/glassmorphism/) — Similar
+- [flat-design](/en/styles/flat-design/) — Similar
+- [retro-futurism](/en/styles/retro-futurism/) — Similar
+- [button](/en/components/button/) — Affects
+- [switch](/en/components/switch/) — Affects
 
 ## Sources
 
@@ -81,4 +81,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/skeuomorphism.json` · Site: /en/styles/skeuomorphism
+JSON: `/api/concept/styles/skeuomorphism.json` · Site: /en/styles/skeuomorphism/

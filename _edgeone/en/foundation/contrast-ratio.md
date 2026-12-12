@@ -70,9 +70,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [semantic-color](/en/foundation/semantic-color) — Used with
-- [color-palette](/en/foundation/color-palette) — Used with
-- [elevation](/en/foundation/elevation) — Used with
+- [semantic-color](/en/foundation/semantic-color/) — Used with
+- [color-palette](/en/foundation/color-palette/) — Used with
+- [elevation](/en/foundation/elevation/) — Used with
 
 ## Sources
 
@@ -82,4 +82,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/contrast-ratio.json` · Site: /en/foundation/contrast-ratio
+JSON: `/api/concept/foundation/contrast-ratio.json` · Site: /en/foundation/contrast-ratio/

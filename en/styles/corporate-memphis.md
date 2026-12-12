@@ -45,24 +45,13 @@ Build illustrations from SVG or solid blocks: circle heads, rounded-rectangle to
 ## Agent task prompt
 
 ```text
-Build a complete alegria page in this style, extending the original hero into content, concrete operations and return paths rather than isolated controls or a partial demo. Preserve brand, hero copy, assets, composition, tokens and all variants. The current YAML preview is authoritative for the brand, original navigation and CTAs; never substitute a generic marketing template.
+Build the full /en/styles/corporate-memphis/ page. Display direction: BUILD IT TOGETHER; Good interfaces are built together.. Follow the latest whole-page image proposal for layout, typography, artwork, materials and components. Desktop grid areas: "title title title" "notes art prompt" "notes controls prompt" "notes variants variants". Do not just recolour a template.
 
-Preserve alegria’s original .gs-tasko-grid: intro/avatars, real calendar/task entry, green focus statistics, and notes/motivation, not a replacement figure illustration occupying 40–60% of the hero. Keep #FFF8F0, #7B61FF actions, white cards, #E8DFF5 rims, the 24px token radius and Poppins/Nunito fallback stack; retain the existing stats/motivation gradients. The calendar uses a fixed six-week grid and violet selected day; existing container rules pair columns below 1020px and stack below 600px. Continue real task/note lists rather than substituting abstract figures.
+Keep an icon plus Home link fixed at the top left, at least 44×44px, visible on mobile without opening a menu. Variants: Memphis people, Abstract shapes, Gradient flat. Update the design and prompt without overwriting manual edits. Native dialogs support Escape, focus return and browser Back/Forward. Preserve saves, locale switching, style guide and editable prompts; select text for manual copy when clipboard access fails. Base transition: 180ms, disabled with reduced motion. Reflow at desktop, 390px and 320px.
 
-Reuse current preview.tokens: background #FFF8F0; foreground #2B2140; accent #7B61FF / #FFFFFF; card #FFFFFF; border #E8DFF5; radius 24px; font Poppins, Nunito, Helvetica Neue, PingFang SC, sans-serif; card shadow none.
+Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Keep the legacy /style-scenes/ examples separate; do not embed them into the detail page.
 
-Use generic-style-pages.css’s existing workspace dark/variants selectors rather than redrawing the hero from generic historical variants; retain each rendered visual panel’s local highlights, gradients and shadows.
-
-Full-page operations:
-Try it free opens the collaboration workspace. Operate the original hero calendar’s previous/next month and date controls, including year boundaries and date selection; the fixed initial date is 2024-01-17. The original Tasks 5 and Notes 12 entries open five actual seeded tasks and twelve readable notes. Create an owner-assigned task for the selected date; complete/uncomplete tasks to update pending counts, progress and the selected-date summary. Add, read and delete notes with synchronized hero note totals. In-page reset or reload restores 2024-01-17, five pending tasks and twelve notes. Product, Customers, Pricing, Careers and Log in reveal content without real accounts or team invitations.
-
-Share one renderer between static covers, the detail experience and /style-scenes/corporate-memphis/ (English /en/style-scenes/corporate-memphis/). Static covers contain no nested live buttons; the detail experience enables the same page’s semantic controls and brand continuation in an independent document. Original navigation and CTAs reach actual content or workflows, not placeholder links, color-only changes or one-line toasts.
-
-Interaction state lives only in this page’s memory. Reload, toolbar reset and mode changes restore initial state; do not use localStorage or sessionStorage. In-page clear/reset undoes this visit’s operations without implying cross-page or persistent saves.
-
-Provide return, cancel or clear/reset paths and disclose the page-memory state boundary; never fake real payments, email, login, AI or cloud sync. Reflow desktop, 390px and 320px layouts with readable text and usable targets rather than shrinking the desktop page. Give controls accessible names, keyboard access and visible focus; overlays close and return focus, validation/results are announced; respect prefers-reduced-motion.
-
-Add no dependencies. Check both languages, original navigation/CTAs, concrete results, return/reset and narrow reflow; report checks actually run and pending items, never requirements as passed results.
+Compare composition, proportions, typography, artwork and interactions before changing code. Never treat a generated image as a functional page or runtime screenshot. Verify Home visibility, dialog history, preserved edits, clipboard failure, keyboard, narrow layouts and reduced motion. Capture actual screenshots and outcomes with tests/atlas-pages.spec.mjs and report remaining gaps.
 ```
 
 ### Other prompt layers
@@ -71,34 +60,24 @@ Add no dependencies. Check both languages, original navigation/CTAs, concrete re
 
 **Design:** "Corporate Memphis spec: primary purple #7B61FF, yellow #FAD141, peach #F48196, teal accent #14C88C, non-realistic skin like #86CCCA; illustrations strictly flat with no strokes or shadows; geometric sans (Poppins/Nunito family) at medium weight; full-pill buttons and borderless cards separated by fill; airy whitespace with illustration taking 40–60% of the hero; dark mode on deep purple-black with saturation kept."
 
-**Implementation:** Build a complete alegria page in this style, extending the original hero into content, concrete operations and return paths rather than isolated controls or a partial demo. Preserve brand, hero copy, assets, composition, tokens and all variants. The current YAML preview is authoritative for the brand, original navigation and CTAs; never substitute a generic marketing template.
+**Implementation:** Build the full /en/styles/corporate-memphis/ page. Display direction: BUILD IT TOGETHER; Good interfaces are built together.. Follow the latest whole-page image proposal for layout, typography, artwork, materials and components. Desktop grid areas: "title title title" "notes art prompt" "notes controls prompt" "notes variants variants". Do not just recolour a template.
 
-Preserve alegria’s original .gs-tasko-grid: intro/avatars, real calendar/task entry, green focus statistics, and notes/motivation, not a replacement figure illustration occupying 40–60% of the hero. Keep #FFF8F0, #7B61FF actions, white cards, #E8DFF5 rims, the 24px token radius and Poppins/Nunito fallback stack; retain the existing stats/motivation gradients. The calendar uses a fixed six-week grid and violet selected day; existing container rules pair columns below 1020px and stack below 600px. Continue real task/note lists rather than substituting abstract figures.
+Keep an icon plus Home link fixed at the top left, at least 44×44px, visible on mobile without opening a menu. Variants: Memphis people, Abstract shapes, Gradient flat. Update the design and prompt without overwriting manual edits. Native dialogs support Escape, focus return and browser Back/Forward. Preserve saves, locale switching, style guide and editable prompts; select text for manual copy when clipboard access fails. Base transition: 180ms, disabled with reduced motion. Reflow at desktop, 390px and 320px.
 
-Reuse current preview.tokens: background #FFF8F0; foreground #2B2140; accent #7B61FF / #FFFFFF; card #FFFFFF; border #E8DFF5; radius 24px; font Poppins, Nunito, Helvetica Neue, PingFang SC, sans-serif; card shadow none.
-
-Use generic-style-pages.css’s existing workspace dark/variants selectors rather than redrawing the hero from generic historical variants; retain each rendered visual panel’s local highlights, gradients and shadows.
-
-Try it free opens the collaboration workspace. Operate the original hero calendar’s previous/next month and date controls, including year boundaries and date selection; the fixed initial date is 2024-01-17. The original Tasks 5 and Notes 12 entries open five actual seeded tasks and twelve readable notes. Create an owner-assigned task for the selected date; complete/uncomplete tasks to update pending counts, progress and the selected-date summary. Add, read and delete notes with synchronized hero note totals. In-page reset or reload restores 2024-01-17, five pending tasks and twelve notes. Product, Customers, Pricing, Careers and Log in reveal content without real accounts or team invitations.
-
-Share one renderer between static covers, the detail experience and /style-scenes/corporate-memphis/ (English /en/style-scenes/corporate-memphis/). Static covers contain no nested live buttons; the detail experience enables the same page’s semantic controls and brand continuation in an independent document. Original navigation and CTAs reach actual content or workflows, not placeholder links, color-only changes or one-line toasts.
-
-Interaction state lives only in this page’s memory. Reload, toolbar reset and mode changes restore initial state; do not use localStorage or sessionStorage. In-page clear/reset undoes this visit’s operations without implying cross-page or persistent saves.
-
-Provide return, cancel or clear/reset paths and disclose the page-memory state boundary; never fake real payments, email, login, AI or cloud sync. Reflow desktop, 390px and 320px layouts with readable text and usable targets rather than shrinking the desktop page. Give controls accessible names, keyboard access and visible focus; overlays close and return focus, validation/results are announced; respect prefers-reduced-motion.
+Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Keep the legacy /style-scenes/ examples separate; do not embed them into the detail page.
 
 ## Related
 
-- [flat-design](/interface-atlas-web/en/styles/flat-design) — Similar
-- [memphis](/interface-atlas-web/en/styles/memphis) — Alternative
-- [organic](/interface-atlas-web/en/styles/organic) — Alternative
-- [empty-state](/interface-atlas-web/en/patterns/empty-state) — Used with
-- [onboarding-tour](/interface-atlas-web/en/patterns/onboarding-tour) — Used with
-- [card](/interface-atlas-web/en/components/card) — Affects
+- [flat-design](/interface-atlas-web/en/styles/flat-design/) — Similar
+- [memphis](/interface-atlas-web/en/styles/memphis/) — Alternative
+- [organic](/interface-atlas-web/en/styles/organic/) — Alternative
+- [empty-state](/interface-atlas-web/en/patterns/empty-state/) — Used with
+- [onboarding-tour](/interface-atlas-web/en/patterns/onboarding-tour/) — Used with
+- [card](/interface-atlas-web/en/components/card/) — Affects
 
 ## Confusable
 
-- [memphis](/interface-atlas-web/en/styles/memphis) — Corporate Memphis is post-2017 flat figure illustration; Memphis is the 1980s Milano dots-and-squiggles movement.
+- [memphis](/interface-atlas-web/en/styles/memphis/) — Corporate Memphis is post-2017 flat figure illustration; Memphis is the 1980s Milano dots-and-squiggles movement.
 
 ## Sources
 
@@ -107,4 +86,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/corporate-memphis.json` · Site: /interface-atlas-web/en/styles/corporate-memphis
+JSON: `/interface-atlas-web/api/concept/styles/corporate-memphis.json` · Site: /interface-atlas-web/en/styles/corporate-memphis/

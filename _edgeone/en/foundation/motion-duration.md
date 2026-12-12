@@ -72,10 +72,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [reduced-motion](/en/a11y/reduced-motion) — Used with
-- [hover-lift](/en/motion/hover-lift) — Used with
-- [page-transition](/en/motion/page-transition) — Used with
-- [press-feedback](/en/motion/press-feedback) — Used with
+- [reduced-motion](/en/a11y/reduced-motion/) — Used with
+- [hover-lift](/en/motion/hover-lift/) — Used with
+- [page-transition](/en/motion/page-transition/) — Used with
+- [press-feedback](/en/motion/press-feedback/) — Used with
 
 ## Sources
 
@@ -86,4 +86,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/motion-duration.json` · Site: /en/foundation/motion-duration
+JSON: `/api/concept/foundation/motion-duration.json` · Site: /en/foundation/motion-duration/

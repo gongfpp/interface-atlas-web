@@ -63,11 +63,11 @@
 
 ## 相关概念
 
-- [input](/components/input) — 搭配使用
-- [toast](/components/toast) — 替代方案
-- [alert](/components/alert) — 替代方案
-- [inline-editing](/patterns/inline-editing) — 相似概念
-- [empty-state](/patterns/empty-state) — 相似概念
+- [input](/components/input/) — 搭配使用
+- [toast](/components/toast/) — 替代方案
+- [alert](/components/alert/) — 替代方案
+- [inline-editing](/patterns/inline-editing/) — 相似概念
+- [empty-state](/patterns/empty-state/) — 相似概念
 
 ## 可搭配的风格
 
@@ -80,4 +80,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/form-validation.json` · 站点: /patterns/form-validation
+JSON: `/api/concept/patterns/form-validation.json` · 站点: /patterns/form-validation/

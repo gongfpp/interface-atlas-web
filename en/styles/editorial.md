@@ -45,20 +45,13 @@ Type carries it: high-contrast serif display (Playfair/Georgia), serif or humani
 ## Agent task prompt
 
 ```text
-Build a complete The Paper Room page in this style, extending the original hero into content, concrete operations and return paths rather than isolated controls or a partial demo. Preserve brand, hero copy, assets, composition, tokens and all variants. Keep preview.brand aligned with shared REFERENCE_BRANDS; ReferenceStyleScene defines the hero structure, actual navigation and assets.
+Build the full /en/styles/editorial/ page. Display direction: THE INTERFACE REVIEW; Interfaces can be a kind of literature.. Follow the latest whole-page image proposal for layout, typography, artwork, materials and components. Desktop grid areas: "title title title" "notes art variants" "controls prompt prompt". Do not just recolour a template.
 
-Continue .paper-body’s 34% / 36% / 26% columns with 2% gaps: Georgia italic display, the morning-life photograph and three sidebar stories. Retain #fdfdf9 warm paper, hairline separators and existing image colors/local filters rather than forcing every photograph into monochrome. Keep the reading dialog’s Georgia 18px/1.9 and italic lede, with the existing four-story category data; stack copy, photograph and stories below 600px. Continue the existing photos into dated index rows and the reading sheet; use a restrained drop cap, hairline bookmark state and 380ms sheet entrance. Preserve the four stories and their actions.
+Keep an icon plus Home link fixed at the top left, at least 44×44px, visible on mobile without opening a menu. Variants: Broadsheet, Glossy Magazine, Digital Editorial. Update the design and prompt without overwriting manual edits. Native dialogs support Escape, focus return and browser Back/Forward. Preserve saves, locale switching, style guide and editable prompts; select text for manual copy when clipboard access fails. Base transition: 180ms, disabled with reduced motion. Reflow at desktop, 390px and 320px.
 
-Full-page operations:
-Read the journal opens the index. Read Morning in the mountains, The art of wandering, A slower weekend and An afternoon with a potter, save/unsave and return. Search filters four stories and reports counts; clear a no-match query to restore them. Journal, Living, Travel, People and About reveal content.
+Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Keep the legacy /style-scenes/ examples separate; do not embed them into the detail page.
 
-Share one renderer between static covers, the detail experience and /style-scenes/editorial/ (English /en/style-scenes/editorial/). Static covers contain no nested live buttons; the detail experience enables the same page’s semantic controls and brand continuation in an independent document. Original navigation and CTAs reach actual content or workflows, not placeholder links, color-only changes or one-line toasts.
-
-Interaction state lives only in this page’s memory. Reload, toolbar reset and mode changes restore initial state; do not use localStorage or sessionStorage. In-page clear/reset undoes this visit’s operations without implying cross-page or persistent saves.
-
-Provide return, cancel or clear/reset paths and disclose the page-memory state boundary; never fake real payments, email, login, AI or cloud sync. Reflow desktop, 390px and 320px layouts with readable text and usable targets rather than shrinking the desktop page. Give controls accessible names, keyboard access and visible focus; overlays close and return focus, validation/results are announced; respect prefers-reduced-motion.
-
-Add no dependencies. Check both languages, original navigation/CTAs, concrete results, return/reset and narrow reflow; report checks actually run and pending items, never requirements as passed results.
+Compare composition, proportions, typography, artwork and interactions before changing code. Never treat a generated image as a functional page or runtime screenshot. Verify Home visibility, dialog history, preserved edits, clipboard failure, keyboard, narrow layouts and reduced motion. Capture actual screenshots and outcomes with tests/atlas-pages.spec.mjs and report remaining gaps.
 ```
 
 ### Other prompt layers
@@ -67,25 +60,19 @@ Add no dependencies. Check both languages, original navigation/CTAs, concrete re
 
 **Design:** "Editorial spec: paper white #FAF8F4 ground, near-black #1A1816 text; high-contrast serif headings 36px+, small-caps eyebrows with wide tracking; serif body 17px/1.75 at 60–75 characters; 3-line drop caps; 1px hairlines with Roman or oldstyle numerals; B&W or duotone imagery. Dark mode: warm black #17150F with cream text."
 
-**Implementation:** Build a complete The Paper Room page in this style, extending the original hero into content, concrete operations and return paths rather than isolated controls or a partial demo. Preserve brand, hero copy, assets, composition, tokens and all variants. Keep preview.brand aligned with shared REFERENCE_BRANDS; ReferenceStyleScene defines the hero structure, actual navigation and assets.
+**Implementation:** Build the full /en/styles/editorial/ page. Display direction: THE INTERFACE REVIEW; Interfaces can be a kind of literature.. Follow the latest whole-page image proposal for layout, typography, artwork, materials and components. Desktop grid areas: "title title title" "notes art variants" "controls prompt prompt". Do not just recolour a template.
 
-Continue .paper-body’s 34% / 36% / 26% columns with 2% gaps: Georgia italic display, the morning-life photograph and three sidebar stories. Retain #fdfdf9 warm paper, hairline separators and existing image colors/local filters rather than forcing every photograph into monochrome. Keep the reading dialog’s Georgia 18px/1.9 and italic lede, with the existing four-story category data; stack copy, photograph and stories below 600px. Continue the existing photos into dated index rows and the reading sheet; use a restrained drop cap, hairline bookmark state and 380ms sheet entrance. Preserve the four stories and their actions.
+Keep an icon plus Home link fixed at the top left, at least 44×44px, visible on mobile without opening a menu. Variants: Broadsheet, Glossy Magazine, Digital Editorial. Update the design and prompt without overwriting manual edits. Native dialogs support Escape, focus return and browser Back/Forward. Preserve saves, locale switching, style guide and editable prompts; select text for manual copy when clipboard access fails. Base transition: 180ms, disabled with reduced motion. Reflow at desktop, 390px and 320px.
 
-Read the journal opens the index. Read Morning in the mountains, The art of wandering, A slower weekend and An afternoon with a potter, save/unsave and return. Search filters four stories and reports counts; clear a no-match query to restore them. Journal, Living, Travel, People and About reveal content.
-
-Share one renderer between static covers, the detail experience and /style-scenes/editorial/ (English /en/style-scenes/editorial/). Static covers contain no nested live buttons; the detail experience enables the same page’s semantic controls and brand continuation in an independent document. Original navigation and CTAs reach actual content or workflows, not placeholder links, color-only changes or one-line toasts.
-
-Interaction state lives only in this page’s memory. Reload, toolbar reset and mode changes restore initial state; do not use localStorage or sessionStorage. In-page clear/reset undoes this visit’s operations without implying cross-page or persistent saves.
-
-Provide return, cancel or clear/reset paths and disclose the page-memory state boundary; never fake real payments, email, login, AI or cloud sync. Reflow desktop, 390px and 320px layouts with readable text and usable targets rather than shrinking the desktop page. Give controls accessible names, keyboard access and visible focus; overlays close and return focus, validation/results are announced; respect prefers-reduced-motion.
+Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Keep the legacy /style-scenes/ examples separate; do not embed them into the detail page.
 
 ## Related
 
-- [swiss-style](/interface-atlas-web/en/styles/swiss-style) — Similar
-- [minimalism](/interface-atlas-web/en/styles/minimalism) — Similar
-- [documentation](/interface-atlas-web/en/pages/documentation) — Used with
-- [card](/interface-atlas-web/en/components/card) — Affects
-- [navbar](/interface-atlas-web/en/components/navbar) — Affects
+- [swiss-style](/interface-atlas-web/en/styles/swiss-style/) — Similar
+- [minimalism](/interface-atlas-web/en/styles/minimalism/) — Similar
+- [documentation](/interface-atlas-web/en/pages/documentation/) — Used with
+- [card](/interface-atlas-web/en/components/card/) — Affects
+- [navbar](/interface-atlas-web/en/components/navbar/) — Affects
 
 ## Sources
 
@@ -94,4 +81,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/editorial.json` · Site: /interface-atlas-web/en/styles/editorial
+JSON: `/interface-atlas-web/api/concept/styles/editorial.json` · Site: /interface-atlas-web/en/styles/editorial/

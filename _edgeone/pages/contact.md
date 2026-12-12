@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [input](/components/input) — 包含组件
-- [textarea](/components/textarea) — 包含组件
-- [button](/components/button) — 包含组件
-- [form-validation](/patterns/form-validation) — 使用模式
-- [about](/pages/about) — 相似概念
+- [input](/components/input/) — 包含组件
+- [textarea](/components/textarea/) — 包含组件
+- [button](/components/button/) — 包含组件
+- [form-validation](/patterns/form-validation/) — 使用模式
+- [about](/pages/about/) — 相似概念
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/contact.json` · 站点: /pages/contact
+JSON: `/api/concept/pages/contact.json` · 站点: /pages/contact/

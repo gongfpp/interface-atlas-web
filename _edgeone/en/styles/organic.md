@@ -86,10 +86,10 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ## Related
 
-- [minimalism](/en/styles/minimalism) — Similar
-- [editorial](/en/styles/editorial) — Similar
-- [claymorphism](/en/styles/claymorphism) — Similar
-- [button](/en/components/button) — Affects
+- [minimalism](/en/styles/minimalism/) — Similar
+- [editorial](/en/styles/editorial/) — Similar
+- [claymorphism](/en/styles/claymorphism/) — Similar
+- [button](/en/components/button/) — Affects
 
 ## Sources
 
@@ -97,4 +97,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/api/concept/styles/organic.json` · Site: /en/styles/organic
+JSON: `/api/concept/styles/organic.json` · Site: /en/styles/organic/

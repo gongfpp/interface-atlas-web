@@ -69,11 +69,11 @@
 
 ## 相关概念
 
-- [sidebar](/components/sidebar) — 替代方案
-- [menu](/components/menu) — 替代方案
-- [breadcrumb](/components/breadcrumb) — 相似概念
-- [tabs](/components/tabs) — 相似概念
-- [landing-page](/pages/landing-page) — 搭配使用
+- [sidebar](/components/sidebar/) — 替代方案
+- [menu](/components/menu/) — 替代方案
+- [breadcrumb](/components/breadcrumb/) — 相似概念
+- [tabs](/components/tabs/) — 相似概念
+- [landing-page](/pages/landing-page/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -86,4 +86,4 @@
 
 ---
 
-JSON: `/api/concept/components/navbar.json` · 站点: /components/navbar
+JSON: `/api/concept/components/navbar.json` · 站点: /components/navbar/

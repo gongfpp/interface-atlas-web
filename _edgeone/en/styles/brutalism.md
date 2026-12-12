@@ -68,16 +68,16 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [neobrutalism](/en/styles/neobrutalism) — Similar
-- [minimalism](/en/styles/minimalism) — Alternative
-- [swiss-style](/en/styles/swiss-style) — Similar
-- [button](/en/components/button) — Affects
-- [card](/en/components/card) — Affects
-- [navbar](/en/components/navbar) — Affects
+- [neobrutalism](/en/styles/neobrutalism/) — Similar
+- [minimalism](/en/styles/minimalism/) — Alternative
+- [swiss-style](/en/styles/swiss-style/) — Similar
+- [button](/en/components/button/) — Affects
+- [card](/en/components/card/) — Affects
+- [navbar](/en/components/navbar/) — Affects
 
 ## Confusable
 
-- [neobrutalism](/en/styles/neobrutalism) — Brutalism is raw, unstyled web in monochrome; neobrutalism is candy stickers with thick borders and hard shadows.
+- [neobrutalism](/en/styles/neobrutalism/) — Brutalism is raw, unstyled web in monochrome; neobrutalism is candy stickers with thick borders and hard shadows.
 
 ## Sources
 
@@ -86,4 +86,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/brutalism.json` · Site: /en/styles/brutalism
+JSON: `/api/concept/styles/brutalism.json` · Site: /en/styles/brutalism/

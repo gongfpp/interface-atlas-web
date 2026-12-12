@@ -65,11 +65,11 @@
 
 ## 相关概念
 
-- [pagination](/components/pagination) — 替代方案
-- [pull-to-refresh](/patterns/pull-to-refresh) — 替代方案
-- [skeleton-loading](/patterns/skeleton-loading) — 相似概念
-- [lazy-loading](/patterns/lazy-loading) — 相似概念
-- [search-filtering](/patterns/search-filtering) — 相似概念
+- [pagination](/components/pagination/) — 替代方案
+- [pull-to-refresh](/patterns/pull-to-refresh/) — 替代方案
+- [skeleton-loading](/patterns/skeleton-loading/) — 相似概念
+- [lazy-loading](/patterns/lazy-loading/) — 相似概念
+- [search-filtering](/patterns/search-filtering/) — 相似概念
 
 ## Sources
 
@@ -78,4 +78,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/infinite-scroll.json` · 站点: /patterns/infinite-scroll
+JSON: `/api/concept/patterns/infinite-scroll.json` · 站点: /patterns/infinite-scroll/

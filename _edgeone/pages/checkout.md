@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [input](/components/input) — 包含组件
-- [form-validation](/patterns/form-validation) — 使用模式
-- [progress-bar](/components/progress-bar) — 包含组件
-- [toast](/components/toast) — 包含组件
-- [button](/components/button) — 包含组件
+- [input](/components/input/) — 包含组件
+- [form-validation](/patterns/form-validation/) — 使用模式
+- [progress-bar](/components/progress-bar/) — 包含组件
+- [toast](/components/toast/) — 包含组件
+- [button](/components/button/) — 包含组件
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/checkout.json` · 站点: /pages/checkout
+JSON: `/api/concept/pages/checkout.json` · 站点: /pages/checkout/

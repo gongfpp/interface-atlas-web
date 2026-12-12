@@ -63,9 +63,9 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [badge](/interface-atlas-web/en/components/badge) — Similar
-- [dropdown](/interface-atlas-web/en/components/dropdown) — Similar
-- [profile](/interface-atlas-web/en/pages/profile) — Used with
+- [badge](/interface-atlas-web/en/components/badge/) — Similar
+- [dropdown](/interface-atlas-web/en/components/dropdown/) — Similar
+- [profile](/interface-atlas-web/en/pages/profile/) — Used with
 
 ## Applicable styles
 
@@ -78,4 +78,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/avatar.json` · Site: /interface-atlas-web/en/components/avatar
+JSON: `/interface-atlas-web/api/concept/components/avatar.json` · Site: /interface-atlas-web/en/components/avatar/

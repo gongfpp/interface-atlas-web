@@ -63,11 +63,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [input](/en/components/input) — Used with
-- [toast](/en/components/toast) — Alternative
-- [alert](/en/components/alert) — Alternative
-- [inline-editing](/en/patterns/inline-editing) — Similar
-- [empty-state](/en/patterns/empty-state) — Similar
+- [input](/en/components/input/) — Used with
+- [toast](/en/components/toast/) — Alternative
+- [alert](/en/components/alert/) — Alternative
+- [inline-editing](/en/patterns/inline-editing/) — Similar
+- [empty-state](/en/patterns/empty-state/) — Similar
 
 ## Applicable styles
 
@@ -80,4 +80,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/form-validation.json` · Site: /en/patterns/form-validation
+JSON: `/api/concept/patterns/form-validation.json` · Site: /en/patterns/form-validation/

@@ -86,10 +86,10 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 
 ## 相关概念
 
-- [bauhaus](/interface-atlas-web/styles/bauhaus) — 相似概念
-- [editorial](/interface-atlas-web/styles/editorial) — 相似概念
-- [retro-futurism](/interface-atlas-web/styles/retro-futurism) — 相似概念
-- [button](/interface-atlas-web/components/button) — 影响组件
+- [bauhaus](/interface-atlas-web/styles/bauhaus/) — 相似概念
+- [editorial](/interface-atlas-web/styles/editorial/) — 相似概念
+- [retro-futurism](/interface-atlas-web/styles/retro-futurism/) — 相似概念
+- [button](/interface-atlas-web/components/button/) — 影响组件
 
 ## Sources
 
@@ -97,4 +97,4 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/art-deco.json` · 站点: /interface-atlas-web/styles/art-deco
+JSON: `/interface-atlas-web/api/concept/styles/art-deco.json` · 站点: /interface-atlas-web/styles/art-deco/

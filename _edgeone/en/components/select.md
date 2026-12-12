@@ -72,11 +72,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [dropdown](/en/components/dropdown) — Similar
-- [menu](/en/components/menu) — Similar
-- [radio](/en/components/radio) — Similar
-- [form-validation](/en/patterns/form-validation) — Used with
-- [command-palette](/en/components/command-palette) — Similar
+- [dropdown](/en/components/dropdown/) — Similar
+- [menu](/en/components/menu/) — Similar
+- [radio](/en/components/radio/) — Similar
+- [form-validation](/en/patterns/form-validation/) — Used with
+- [command-palette](/en/components/command-palette/) — Similar
 
 ## Applicable styles
 
@@ -89,4 +89,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/select.json` · Site: /en/components/select
+JSON: `/api/concept/components/select.json` · Site: /en/components/select/

@@ -70,9 +70,9 @@
 
 ## 相关概念
 
-- [semantic-color](/foundation/semantic-color) — 搭配使用
-- [glassmorphism](/styles/glassmorphism) — 搭配使用
-- [hover-lift](/motion/hover-lift) — 搭配使用
+- [semantic-color](/foundation/semantic-color/) — 搭配使用
+- [glassmorphism](/styles/glassmorphism/) — 搭配使用
+- [hover-lift](/motion/hover-lift/) — 搭配使用
 
 ## Sources
 
@@ -82,4 +82,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/elevation.json` · 站点: /foundation/elevation
+JSON: `/api/concept/foundation/elevation.json` · 站点: /foundation/elevation/

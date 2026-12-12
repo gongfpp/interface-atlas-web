@@ -79,11 +79,11 @@
 
 ## 相关概念
 
-- [press-feedback](/motion/press-feedback) — 替代方案
-- [ripple](/motion/ripple) — 搭配使用
-- [magnetic-button](/motion/magnetic-button) — 搭配使用
-- [hover-lift](/motion/hover-lift) — 搭配使用
-- [loading-spinner](/motion/loading-spinner) — 搭配使用
+- [press-feedback](/motion/press-feedback/) — 替代方案
+- [ripple](/motion/ripple/) — 搭配使用
+- [magnetic-button](/motion/magnetic-button/) — 搭配使用
+- [hover-lift](/motion/hover-lift/) — 搭配使用
+- [loading-spinner](/motion/loading-spinner/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -96,4 +96,4 @@
 
 ---
 
-JSON: `/api/concept/components/button.json` · 站点: /components/button
+JSON: `/api/concept/components/button.json` · 站点: /components/button/

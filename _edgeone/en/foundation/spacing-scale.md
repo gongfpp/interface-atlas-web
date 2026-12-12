@@ -72,10 +72,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [relative-units](/en/foundation/relative-units) — Similar
-- [border-radius](/en/foundation/border-radius) — Similar
-- [type-scale](/en/foundation/type-scale) — Used with
-- [button](/en/components/button) — Used with
+- [relative-units](/en/foundation/relative-units/) — Similar
+- [border-radius](/en/foundation/border-radius/) — Similar
+- [type-scale](/en/foundation/type-scale/) — Used with
+- [button](/en/components/button/) — Used with
 
 ## Sources
 
@@ -85,4 +85,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/spacing-scale.json` · Site: /en/foundation/spacing-scale
+JSON: `/api/concept/foundation/spacing-scale.json` · Site: /en/foundation/spacing-scale/

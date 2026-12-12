@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [input](/en/components/input) — Contains
-- [textarea](/en/components/textarea) — Contains
-- [button](/en/components/button) — Contains
-- [form-validation](/en/patterns/form-validation) — Uses pattern
-- [about](/en/pages/about) — Similar
+- [input](/en/components/input/) — Contains
+- [textarea](/en/components/textarea/) — Contains
+- [button](/en/components/button/) — Contains
+- [form-validation](/en/patterns/form-validation/) — Uses pattern
+- [about](/en/pages/about/) — Similar
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/contact.json` · Site: /en/pages/contact
+JSON: `/api/concept/pages/contact.json` · Site: /en/pages/contact/

@@ -72,10 +72,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [dashboard](/en/pages/dashboard) — Used with
-- [landing-page](/en/pages/landing-page) — Used with
-- [card](/en/components/card) — Used with
-- [bento-grid](/en/styles/bento-grid) — Used with
+- [dashboard](/en/pages/dashboard/) — Used with
+- [landing-page](/en/pages/landing-page/) — Used with
+- [card](/en/components/card/) — Used with
+- [bento-grid](/en/styles/bento-grid/) — Used with
 
 ## Sources
 
@@ -86,4 +86,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/grid-system.json` · Site: /en/foundation/grid-system
+JSON: `/api/concept/foundation/grid-system.json` · Site: /en/foundation/grid-system/

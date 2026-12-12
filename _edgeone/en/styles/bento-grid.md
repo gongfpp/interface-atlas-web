@@ -68,11 +68,11 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [card](/en/components/card) — Affects
-- [minimalism](/en/styles/minimalism) — Similar
-- [glassmorphism](/en/styles/glassmorphism) — Similar
-- [dashboard](/en/pages/dashboard) — Used with
-- [aurora](/en/styles/aurora) — Similar
+- [card](/en/components/card/) — Affects
+- [minimalism](/en/styles/minimalism/) — Similar
+- [glassmorphism](/en/styles/glassmorphism/) — Similar
+- [dashboard](/en/pages/dashboard/) — Used with
+- [aurora](/en/styles/aurora/) — Similar
 
 ## Sources
 
@@ -81,4 +81,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/bento-grid.json` · Site: /en/styles/bento-grid
+JSON: `/api/concept/styles/bento-grid.json` · Site: /en/styles/bento-grid/

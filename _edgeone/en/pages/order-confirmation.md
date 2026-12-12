@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [timeline](/en/components/timeline) — Contains
-- [card](/en/components/card) — Contains
-- [button](/en/components/button) — Contains
-- [confetti](/en/motion/confetti) — Used with
-- [checkout](/en/pages/checkout) — Similar
+- [timeline](/en/components/timeline/) — Contains
+- [card](/en/components/card/) — Contains
+- [button](/en/components/button/) — Contains
+- [confetti](/en/motion/confetti/) — Used with
+- [checkout](/en/pages/checkout/) — Similar
 
 ## Sources
 
@@ -80,4 +80,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/order-confirmation.json` · Site: /en/pages/order-confirmation
+JSON: `/api/concept/pages/order-confirmation.json` · Site: /en/pages/order-confirmation/

@@ -86,10 +86,10 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 
 ## 相关概念
 
-- [minimalism](/interface-atlas-web/styles/minimalism) — 相似概念
-- [editorial](/interface-atlas-web/styles/editorial) — 相似概念
-- [claymorphism](/interface-atlas-web/styles/claymorphism) — 相似概念
-- [button](/interface-atlas-web/components/button) — 影响组件
+- [minimalism](/interface-atlas-web/styles/minimalism/) — 相似概念
+- [editorial](/interface-atlas-web/styles/editorial/) — 相似概念
+- [claymorphism](/interface-atlas-web/styles/claymorphism/) — 相似概念
+- [button](/interface-atlas-web/components/button/) — 影响组件
 
 ## Sources
 
@@ -97,4 +97,4 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/organic.json` · 站点: /interface-atlas-web/styles/organic
+JSON: `/interface-atlas-web/api/concept/styles/organic.json` · 站点: /interface-atlas-web/styles/organic/

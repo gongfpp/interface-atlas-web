@@ -62,10 +62,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [progress-bar](/interface-atlas-web/en/components/progress-bar) — Similar
-- [input](/interface-atlas-web/en/components/input) — Similar
-- [number-counter](/interface-atlas-web/en/motion/number-counter) — Used with
-- [form-validation](/interface-atlas-web/en/patterns/form-validation) — Used with
+- [progress-bar](/interface-atlas-web/en/components/progress-bar/) — Similar
+- [input](/interface-atlas-web/en/components/input/) — Similar
+- [number-counter](/interface-atlas-web/en/motion/number-counter/) — Used with
+- [form-validation](/interface-atlas-web/en/patterns/form-validation/) — Used with
 
 ## Applicable styles
 
@@ -78,4 +78,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/slider.json` · Site: /interface-atlas-web/en/components/slider
+JSON: `/interface-atlas-web/api/concept/components/slider.json` · Site: /interface-atlas-web/en/components/slider/

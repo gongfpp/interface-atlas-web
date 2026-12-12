@@ -67,11 +67,11 @@
 
 ## 相关概念
 
-- [command-palette](/components/command-palette) — 包含组件
-- [filter-panel](/components/filter-panel) — 包含组件
-- [search-filtering](/patterns/search-filtering) — 使用模式
-- [pagination](/components/pagination) — 包含组件
-- [empty-state](/patterns/empty-state) — 使用模式
+- [command-palette](/components/command-palette/) — 包含组件
+- [filter-panel](/components/filter-panel/) — 包含组件
+- [search-filtering](/patterns/search-filtering/) — 使用模式
+- [pagination](/components/pagination/) — 包含组件
+- [empty-state](/patterns/empty-state/) — 使用模式
 
 ## Sources
 
@@ -80,4 +80,4 @@
 
 ---
 
-JSON: `/api/concept/pages/search.json` · 站点: /pages/search
+JSON: `/api/concept/pages/search.json` · 站点: /pages/search/

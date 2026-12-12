@@ -52,9 +52,9 @@ Run existing checks and list changed files and validation results.
 
 ## Related
 
-- [input](/en/components/input) — Similar
-- [select](/en/components/select) — Similar
-- [command-palette](/en/components/command-palette) — Similar
+- [input](/en/components/input/) — Similar
+- [select](/en/components/select/) — Similar
+- [command-palette](/en/components/command-palette/) — Similar
 
 ## Applicable styles
 
@@ -66,4 +66,4 @@ Run existing checks and list changed files and validation results.
 
 ---
 
-JSON: `/api/concept/components/combobox.json` · Site: /en/components/combobox
+JSON: `/api/concept/components/combobox.json` · Site: /en/components/combobox/

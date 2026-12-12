@@ -52,9 +52,9 @@ Run existing checks and list changed files and validation results.
 
 ## Related
 
-- [input](/en/components/input) — Similar
-- [progress-bar](/en/components/progress-bar) — Similar
-- [alert](/en/components/alert) — Similar
+- [input](/en/components/input/) — Similar
+- [progress-bar](/en/components/progress-bar/) — Similar
+- [alert](/en/components/alert/) — Similar
 
 ## Applicable styles
 
@@ -66,4 +66,4 @@ Run existing checks and list changed files and validation results.
 
 ---
 
-JSON: `/api/concept/components/file-upload.json` · Site: /en/components/file-upload
+JSON: `/api/concept/components/file-upload.json` · Site: /en/components/file-upload/

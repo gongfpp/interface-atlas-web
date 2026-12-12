@@ -72,10 +72,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [modal](/en/components/modal) — Used with
-- [dropdown](/en/components/dropdown) — Used with
-- [tooltip](/en/components/tooltip) — Used with
-- [elevation](/en/foundation/elevation) — Similar
+- [modal](/en/components/modal/) — Used with
+- [dropdown](/en/components/dropdown/) — Used with
+- [tooltip](/en/components/tooltip/) — Used with
+- [elevation](/en/foundation/elevation/) — Similar
 
 ## Sources
 
@@ -85,4 +85,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/z-index.json` · Site: /en/foundation/z-index
+JSON: `/api/concept/foundation/z-index.json` · Site: /en/foundation/z-index/

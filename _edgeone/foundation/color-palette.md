@@ -70,9 +70,9 @@
 
 ## 相关概念
 
-- [semantic-color](/foundation/semantic-color) — 搭配使用
-- [contrast-ratio](/foundation/contrast-ratio) — 搭配使用
-- [minimalism](/styles/minimalism) — 搭配使用
+- [semantic-color](/foundation/semantic-color/) — 搭配使用
+- [contrast-ratio](/foundation/contrast-ratio/) — 搭配使用
+- [minimalism](/styles/minimalism/) — 搭配使用
 
 ## Sources
 
@@ -82,4 +82,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/color-palette.json` · 站点: /foundation/color-palette
+JSON: `/api/concept/foundation/color-palette.json` · 站点: /foundation/color-palette/

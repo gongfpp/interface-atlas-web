@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [elastic-bounce](/en/motion/elastic-bounce) — Similar
-- [empty-state](/en/patterns/empty-state) — Used with
-- [button](/en/components/button) — Applies to
-- [optimistic-ui](/en/patterns/optimistic-ui) — Used with
+- [elastic-bounce](/en/motion/elastic-bounce/) — Similar
+- [empty-state](/en/patterns/empty-state/) — Used with
+- [button](/en/components/button/) — Applies to
+- [optimistic-ui](/en/patterns/optimistic-ui/) — Used with
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/confetti.json` · Site: /en/motion/confetti
+JSON: `/api/concept/motion/confetti.json` · Site: /en/motion/confetti/

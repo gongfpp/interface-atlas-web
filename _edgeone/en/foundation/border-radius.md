@@ -71,10 +71,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [spacing-scale](/en/foundation/spacing-scale) — Similar
-- [elevation](/en/foundation/elevation) — Used with
-- [button](/en/components/button) — Used with
-- [card](/en/components/card) — Used with
+- [spacing-scale](/en/foundation/spacing-scale/) — Similar
+- [elevation](/en/foundation/elevation/) — Used with
+- [button](/en/components/button/) — Used with
+- [card](/en/components/card/) — Used with
 
 ## Sources
 
@@ -84,4 +84,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/border-radius.json` · Site: /en/foundation/border-radius
+JSON: `/api/concept/foundation/border-radius.json` · Site: /en/foundation/border-radius/

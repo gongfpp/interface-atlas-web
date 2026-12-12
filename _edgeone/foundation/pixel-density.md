@@ -71,10 +71,10 @@
 
 ## 相关概念
 
-- [relative-units](/foundation/relative-units) — 相似概念
-- [type-scale](/foundation/type-scale) — 搭配使用
-- [alt-text](/a11y/alt-text) — 搭配使用
-- [pixel-art](/styles/pixel-art) — 搭配使用
+- [relative-units](/foundation/relative-units/) — 相似概念
+- [type-scale](/foundation/type-scale/) — 搭配使用
+- [alt-text](/a11y/alt-text/) — 搭配使用
+- [pixel-art](/styles/pixel-art/) — 搭配使用
 
 ## Sources
 
@@ -84,4 +84,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/pixel-density.json` · 站点: /foundation/pixel-density
+JSON: `/api/concept/foundation/pixel-density.json` · 站点: /foundation/pixel-density/

@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [lazy-loading](/en/patterns/lazy-loading) — Used with
-- [infinite-scroll](/en/patterns/infinite-scroll) — Used with
-- [text-reveal](/en/motion/text-reveal) — Similar
-- [stagger-reveal](/en/motion/stagger-reveal) — Similar
+- [lazy-loading](/en/patterns/lazy-loading/) — Used with
+- [infinite-scroll](/en/patterns/infinite-scroll/) — Used with
+- [text-reveal](/en/motion/text-reveal/) — Similar
+- [stagger-reveal](/en/motion/stagger-reveal/) — Similar
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/scroll-reveal.json` · Site: /en/motion/scroll-reveal
+JSON: `/api/concept/motion/scroll-reveal.json` · Site: /en/motion/scroll-reveal/

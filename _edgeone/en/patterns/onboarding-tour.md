@@ -57,11 +57,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [tooltip](/en/components/tooltip) — Used with
-- [popover](/en/components/popover) — Used with
-- [modal](/en/components/modal) — Used with
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Similar
-- [empty-state](/en/patterns/empty-state) — Similar
+- [tooltip](/en/components/tooltip/) — Used with
+- [popover](/en/components/popover/) — Used with
+- [modal](/en/components/modal/) — Used with
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Similar
+- [empty-state](/en/patterns/empty-state/) — Similar
 
 ## Applicable styles
 
@@ -74,4 +74,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/onboarding-tour.json` · Site: /en/patterns/onboarding-tour
+JSON: `/api/concept/patterns/onboarding-tour.json` · Site: /en/patterns/onboarding-tour/

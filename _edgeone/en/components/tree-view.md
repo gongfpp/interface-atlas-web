@@ -75,14 +75,14 @@ Run the existing project checks when done and list the modified files.
 
 ## Related
 
-- [accordion](/en/components/accordion) — Alternative
-- [sidebar](/en/components/sidebar) — Used with
-- [menu](/en/components/menu) — Similar
+- [accordion](/en/components/accordion/) — Alternative
+- [sidebar](/en/components/sidebar/) — Used with
+- [menu](/en/components/menu/) — Similar
 
 ## Confusable
 
-- [accordion](/en/components/accordion) — Accordion opens sibling sections; tree-view expresses parent-child nesting at any depth
-- [menu](/en/components/menu) — Menu issues commands and navigation; tree-view browses and selects hierarchical data
+- [accordion](/en/components/accordion/) — Accordion opens sibling sections; tree-view expresses parent-child nesting at any depth
+- [menu](/en/components/menu/) — Menu issues commands and navigation; tree-view browses and selects hierarchical data
 
 ## Applicable styles
 
@@ -96,4 +96,4 @@ Run the existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/tree-view.json` · Site: /en/components/tree-view
+JSON: `/api/concept/components/tree-view.json` · Site: /en/components/tree-view/

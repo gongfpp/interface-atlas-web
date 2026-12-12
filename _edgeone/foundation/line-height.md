@@ -74,9 +74,9 @@
 
 ## 相关概念
 
-- [type-scale](/foundation/type-scale) — 搭配使用
-- [measure](/foundation/measure) — 搭配使用
-- [font-stack](/foundation/font-stack) — 搭配使用
+- [type-scale](/foundation/type-scale/) — 搭配使用
+- [measure](/foundation/measure/) — 搭配使用
+- [font-stack](/foundation/font-stack/) — 搭配使用
 
 ## Sources
 
@@ -85,4 +85,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/line-height.json` · 站点: /foundation/line-height
+JSON: `/api/concept/foundation/line-height.json` · 站点: /foundation/line-height/

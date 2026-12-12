@@ -78,10 +78,10 @@
 
 ## 相关概念
 
-- [skeuomorphism](/styles/skeuomorphism) — 相似概念
-- [claymorphism](/styles/claymorphism) — 相似概念
-- [minimalism](/styles/minimalism) — 相似概念
-- [button](/components/button) — 影响组件
+- [skeuomorphism](/styles/skeuomorphism/) — 相似概念
+- [claymorphism](/styles/claymorphism/) — 相似概念
+- [minimalism](/styles/minimalism/) — 相似概念
+- [button](/components/button/) — 影响组件
 
 ## Sources
 
@@ -89,4 +89,4 @@
 
 ---
 
-JSON: `/api/concept/styles/neumorphism.json` · 站点: /styles/neumorphism
+JSON: `/api/concept/styles/neumorphism.json` · 站点: /styles/neumorphism/

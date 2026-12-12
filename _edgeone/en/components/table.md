@@ -71,10 +71,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [card](/en/components/card) — Alternative
-- [pagination](/en/components/pagination) — Similar
-- [filter-panel](/en/components/filter-panel) — Similar
-- [master-detail](/en/patterns/master-detail) — Used with
+- [card](/en/components/card/) — Alternative
+- [pagination](/en/components/pagination/) — Similar
+- [filter-panel](/en/components/filter-panel/) — Similar
+- [master-detail](/en/patterns/master-detail/) — Used with
 
 ## Applicable styles
 
@@ -87,4 +87,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/table.json` · Site: /en/components/table
+JSON: `/api/concept/components/table.json` · Site: /en/components/table/

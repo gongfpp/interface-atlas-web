@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [table](/components/table) — 搭配使用
-- [checkbox](/components/checkbox) — 搭配使用
-- [undo-action](/patterns/undo-action) — 搭配使用
-- [filter-panel](/components/filter-panel) — 搭配使用
+- [table](/components/table/) — 搭配使用
+- [checkbox](/components/checkbox/) — 搭配使用
+- [undo-action](/patterns/undo-action/) — 搭配使用
+- [filter-panel](/components/filter-panel/) — 搭配使用
 
 ## Sources
 
@@ -70,4 +70,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/bulk-actions.json` · 站点: /patterns/bulk-actions
+JSON: `/api/concept/patterns/bulk-actions.json` · 站点: /patterns/bulk-actions/

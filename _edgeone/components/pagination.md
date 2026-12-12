@@ -69,11 +69,11 @@
 
 ## 相关概念
 
-- [infinite-scroll](/patterns/infinite-scroll) — 替代方案
-- [pull-to-refresh](/patterns/pull-to-refresh) — 替代方案
-- [table](/components/table) — 相似概念
-- [tabs](/components/tabs) — 相似概念
-- [search-filtering](/patterns/search-filtering) — 搭配使用
+- [infinite-scroll](/patterns/infinite-scroll/) — 替代方案
+- [pull-to-refresh](/patterns/pull-to-refresh/) — 替代方案
+- [table](/components/table/) — 相似概念
+- [tabs](/components/tabs/) — 相似概念
+- [search-filtering](/patterns/search-filtering/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -86,4 +86,4 @@
 
 ---
 
-JSON: `/api/concept/components/pagination.json` · 站点: /components/pagination
+JSON: `/api/concept/components/pagination.json` · 站点: /components/pagination/

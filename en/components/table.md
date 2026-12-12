@@ -71,10 +71,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [card](/interface-atlas-web/en/components/card) — Alternative
-- [pagination](/interface-atlas-web/en/components/pagination) — Similar
-- [filter-panel](/interface-atlas-web/en/components/filter-panel) — Similar
-- [master-detail](/interface-atlas-web/en/patterns/master-detail) — Used with
+- [card](/interface-atlas-web/en/components/card/) — Alternative
+- [pagination](/interface-atlas-web/en/components/pagination/) — Similar
+- [filter-panel](/interface-atlas-web/en/components/filter-panel/) — Similar
+- [master-detail](/interface-atlas-web/en/patterns/master-detail/) — Used with
 
 ## Applicable styles
 
@@ -87,4 +87,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/table.json` · Site: /interface-atlas-web/en/components/table
+JSON: `/interface-atlas-web/api/concept/components/table.json` · Site: /interface-atlas-web/en/components/table/

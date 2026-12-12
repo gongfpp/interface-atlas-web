@@ -69,11 +69,11 @@
 
 ## 相关概念
 
-- [sidebar](/interface-atlas-web/components/sidebar) — 替代方案
-- [menu](/interface-atlas-web/components/menu) — 替代方案
-- [breadcrumb](/interface-atlas-web/components/breadcrumb) — 相似概念
-- [tabs](/interface-atlas-web/components/tabs) — 相似概念
-- [landing-page](/interface-atlas-web/pages/landing-page) — 搭配使用
+- [sidebar](/interface-atlas-web/components/sidebar/) — 替代方案
+- [menu](/interface-atlas-web/components/menu/) — 替代方案
+- [breadcrumb](/interface-atlas-web/components/breadcrumb/) — 相似概念
+- [tabs](/interface-atlas-web/components/tabs/) — 相似概念
+- [landing-page](/interface-atlas-web/pages/landing-page/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -86,4 +86,4 @@
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/navbar.json` · 站点: /interface-atlas-web/components/navbar
+JSON: `/interface-atlas-web/api/concept/components/navbar.json` · 站点: /interface-atlas-web/components/navbar/

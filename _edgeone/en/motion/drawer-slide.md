@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [drawer](/en/components/drawer) — Applies to
-- [modal](/en/components/modal) — Applies to
-- [sidebar](/en/components/sidebar) — Applies to
-- [popover](/en/components/popover) — Applies to
+- [drawer](/en/components/drawer/) — Applies to
+- [modal](/en/components/modal/) — Applies to
+- [sidebar](/en/components/sidebar/) — Applies to
+- [popover](/en/components/popover/) — Applies to
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/drawer-slide.json` · Site: /en/motion/drawer-slide
+JSON: `/api/concept/motion/drawer-slide.json` · Site: /en/motion/drawer-slide/

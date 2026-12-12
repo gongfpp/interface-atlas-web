@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [avatar](/components/avatar) — 包含组件
-- [timeline](/components/timeline) — 包含组件
-- [card](/components/card) — 包含组件
-- [scroll-reveal](/motion/scroll-reveal) — 搭配使用
-- [contact](/pages/contact) — 相似概念
+- [avatar](/components/avatar/) — 包含组件
+- [timeline](/components/timeline/) — 包含组件
+- [card](/components/card/) — 包含组件
+- [scroll-reveal](/motion/scroll-reveal/) — 搭配使用
+- [contact](/pages/contact/) — 相似概念
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/about.json` · 站点: /pages/about
+JSON: `/api/concept/pages/about.json` · 站点: /pages/about/

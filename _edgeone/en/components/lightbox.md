@@ -75,14 +75,14 @@ Run the existing project checks when done and list the modified files.
 
 ## Related
 
-- [modal](/en/components/modal) — Alternative
-- [carousel](/en/components/carousel) — Used with
-- [drawer](/en/components/drawer) — Similar
+- [modal](/en/components/modal/) — Alternative
+- [carousel](/en/components/carousel/) — Used with
+- [drawer](/en/components/drawer/) — Similar
 
 ## Confusable
 
-- [modal](/en/components/modal) — Modal hosts generic tasks and copy; lightbox exists to view media enlarged
-- [carousel](/en/components/carousel) — Carousel rotates in-page; lightbox presents full-screen over a dimmed page
+- [modal](/en/components/modal/) — Modal hosts generic tasks and copy; lightbox exists to view media enlarged
+- [carousel](/en/components/carousel/) — Carousel rotates in-page; lightbox presents full-screen over a dimmed page
 
 ## Applicable styles
 
@@ -96,4 +96,4 @@ Run the existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/lightbox.json` · Site: /en/components/lightbox
+JSON: `/api/concept/components/lightbox.json` · Site: /en/components/lightbox/

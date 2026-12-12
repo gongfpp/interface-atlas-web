@@ -62,10 +62,10 @@
 
 ## 相关概念
 
-- [progress-bar](/components/progress-bar) — 相似概念
-- [input](/components/input) — 相似概念
-- [number-counter](/motion/number-counter) — 搭配使用
-- [form-validation](/patterns/form-validation) — 搭配使用
+- [progress-bar](/components/progress-bar/) — 相似概念
+- [input](/components/input/) — 相似概念
+- [number-counter](/motion/number-counter/) — 搭配使用
+- [form-validation](/patterns/form-validation/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -78,4 +78,4 @@
 
 ---
 
-JSON: `/api/concept/components/slider.json` · 站点: /components/slider
+JSON: `/api/concept/components/slider.json` · 站点: /components/slider/

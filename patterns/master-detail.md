@@ -58,11 +58,11 @@
 
 ## 相关概念
 
-- [sidebar](/interface-atlas-web/components/sidebar) — 搭配使用
-- [table](/interface-atlas-web/components/table) — 搭配使用
-- [card](/interface-atlas-web/components/card) — 搭配使用
-- [drawer](/interface-atlas-web/components/drawer) — 搭配使用
-- [tabs](/interface-atlas-web/components/tabs) — 搭配使用
+- [sidebar](/interface-atlas-web/components/sidebar/) — 搭配使用
+- [table](/interface-atlas-web/components/table/) — 搭配使用
+- [card](/interface-atlas-web/components/card/) — 搭配使用
+- [drawer](/interface-atlas-web/components/drawer/) — 搭配使用
+- [tabs](/interface-atlas-web/components/tabs/) — 搭配使用
 
 ## Sources
 
@@ -71,4 +71,4 @@
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/patterns/master-detail.json` · 站点: /interface-atlas-web/patterns/master-detail
+JSON: `/interface-atlas-web/api/concept/patterns/master-detail.json` · 站点: /interface-atlas-web/patterns/master-detail/

@@ -63,10 +63,10 @@
 
 ## 相关概念
 
-- [command-palette](/components/command-palette) — 搭配使用
-- [tooltip](/components/tooltip) — 搭配使用
-- [focus-ring](/a11y/focus-ring) — 搭配使用
-- [keyboard-navigation](/a11y/keyboard-navigation) — 搭配使用
+- [command-palette](/components/command-palette/) — 搭配使用
+- [tooltip](/components/tooltip/) — 搭配使用
+- [focus-ring](/a11y/focus-ring/) — 搭配使用
+- [keyboard-navigation](/a11y/keyboard-navigation/) — 搭配使用
 
 ## Sources
 
@@ -76,4 +76,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/keyboard-shortcuts.json` · 站点: /patterns/keyboard-shortcuts
+JSON: `/api/concept/patterns/keyboard-shortcuts.json` · 站点: /patterns/keyboard-shortcuts/

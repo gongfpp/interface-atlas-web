@@ -63,9 +63,9 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [badge](/en/components/badge) — Similar
-- [dropdown](/en/components/dropdown) — Similar
-- [profile](/en/pages/profile) — Used with
+- [badge](/en/components/badge/) — Similar
+- [dropdown](/en/components/dropdown/) — Similar
+- [profile](/en/pages/profile/) — Used with
 
 ## Applicable styles
 
@@ -78,4 +78,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/avatar.json` · Site: /en/components/avatar
+JSON: `/api/concept/components/avatar.json` · Site: /en/components/avatar/

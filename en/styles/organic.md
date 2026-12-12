@@ -86,10 +86,10 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ## Related
 
-- [minimalism](/interface-atlas-web/en/styles/minimalism) — Similar
-- [editorial](/interface-atlas-web/en/styles/editorial) — Similar
-- [claymorphism](/interface-atlas-web/en/styles/claymorphism) — Similar
-- [button](/interface-atlas-web/en/components/button) — Affects
+- [minimalism](/interface-atlas-web/en/styles/minimalism/) — Similar
+- [editorial](/interface-atlas-web/en/styles/editorial/) — Similar
+- [claymorphism](/interface-atlas-web/en/styles/claymorphism/) — Similar
+- [button](/interface-atlas-web/en/components/button/) — Affects
 
 ## Sources
 
@@ -97,4 +97,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/organic.json` · Site: /interface-atlas-web/en/styles/organic
+JSON: `/interface-atlas-web/api/concept/styles/organic.json` · Site: /interface-atlas-web/en/styles/organic/

@@ -65,11 +65,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [timeline](/en/components/timeline) — Contains
-- [accordion](/en/components/accordion) — Contains
-- [badge](/en/components/badge) — Contains
-- [search-filtering](/en/patterns/search-filtering) — Uses pattern
-- [documentation](/en/pages/documentation) — Similar
+- [timeline](/en/components/timeline/) — Contains
+- [accordion](/en/components/accordion/) — Contains
+- [badge](/en/components/badge/) — Contains
+- [search-filtering](/en/patterns/search-filtering/) — Uses pattern
+- [documentation](/en/pages/documentation/) — Similar
 
 ## Sources
 
@@ -78,4 +78,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/changelog.json` · Site: /en/pages/changelog
+JSON: `/api/concept/pages/changelog.json` · Site: /en/pages/changelog/

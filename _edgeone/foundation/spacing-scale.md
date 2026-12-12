@@ -72,10 +72,10 @@
 
 ## 相关概念
 
-- [relative-units](/foundation/relative-units) — 相似概念
-- [border-radius](/foundation/border-radius) — 相似概念
-- [type-scale](/foundation/type-scale) — 搭配使用
-- [button](/components/button) — 搭配使用
+- [relative-units](/foundation/relative-units/) — 相似概念
+- [border-radius](/foundation/border-radius/) — 相似概念
+- [type-scale](/foundation/type-scale/) — 搭配使用
+- [button](/components/button/) — 搭配使用
 
 ## Sources
 
@@ -85,4 +85,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/spacing-scale.json` · 站点: /foundation/spacing-scale
+JSON: `/api/concept/foundation/spacing-scale.json` · 站点: /foundation/spacing-scale/

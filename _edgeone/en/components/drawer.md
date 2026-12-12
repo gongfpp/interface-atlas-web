@@ -71,10 +71,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [modal](/en/components/modal) — Alternative
-- [sidebar](/en/components/sidebar) — Similar
-- [popover](/en/components/popover) — Alternative
-- [drawer-slide](/en/motion/drawer-slide) — Used with
+- [modal](/en/components/modal/) — Alternative
+- [sidebar](/en/components/sidebar/) — Similar
+- [popover](/en/components/popover/) — Alternative
+- [drawer-slide](/en/motion/drawer-slide/) — Used with
 
 ## Applicable styles
 
@@ -87,4 +87,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/drawer.json` · Site: /en/components/drawer
+JSON: `/api/concept/components/drawer.json` · Site: /en/components/drawer/

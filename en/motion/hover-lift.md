@@ -62,10 +62,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [press-feedback](/interface-atlas-web/en/motion/press-feedback) — Similar
-- [hover-glow](/interface-atlas-web/en/motion/hover-glow) — Alternative
-- [card](/interface-atlas-web/en/components/card) — Applies to
-- [magnetic-button](/interface-atlas-web/en/motion/magnetic-button) — Similar
+- [press-feedback](/interface-atlas-web/en/motion/press-feedback/) — Similar
+- [hover-glow](/interface-atlas-web/en/motion/hover-glow/) — Alternative
+- [card](/interface-atlas-web/en/components/card/) — Applies to
+- [magnetic-button](/interface-atlas-web/en/motion/magnetic-button/) — Similar
 
 ## Applicable styles
 
@@ -77,4 +77,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/motion/hover-lift.json` · Site: /interface-atlas-web/en/motion/hover-lift
+JSON: `/interface-atlas-web/api/concept/motion/hover-lift.json` · Site: /interface-atlas-web/en/motion/hover-lift/

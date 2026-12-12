@@ -56,10 +56,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [toast](/en/components/toast) — Applies to
-- [alert](/en/components/alert) — Applies to
-- [undo-action](/en/patterns/undo-action) — Used with
-- [optimistic-ui](/en/patterns/optimistic-ui) — Used with
+- [toast](/en/components/toast/) — Applies to
+- [alert](/en/components/alert/) — Applies to
+- [undo-action](/en/patterns/undo-action/) — Used with
+- [optimistic-ui](/en/patterns/optimistic-ui/) — Used with
 
 ## Sources
 
@@ -67,4 +67,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/toast-slide-in.json` · Site: /en/motion/toast-slide-in
+JSON: `/api/concept/motion/toast-slide-in.json` · Site: /en/motion/toast-slide-in/

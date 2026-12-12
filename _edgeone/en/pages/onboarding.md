@@ -64,11 +64,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [onboarding-tour](/en/patterns/onboarding-tour) — Uses pattern
-- [wizard](/en/patterns/wizard) — Uses pattern
-- [stepper](/en/components/stepper) — Contains
-- [progress-bar](/en/components/progress-bar) — Contains
-- [button](/en/components/button) — Contains
+- [onboarding-tour](/en/patterns/onboarding-tour/) — Uses pattern
+- [wizard](/en/patterns/wizard/) — Uses pattern
+- [stepper](/en/components/stepper/) — Contains
+- [progress-bar](/en/components/progress-bar/) — Contains
+- [button](/en/components/button/) — Contains
 
 ## Sources
 
@@ -77,4 +77,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/onboarding.json` · Site: /en/pages/onboarding
+JSON: `/api/concept/pages/onboarding.json` · Site: /en/pages/onboarding/

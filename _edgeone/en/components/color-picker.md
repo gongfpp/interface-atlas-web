@@ -75,14 +75,14 @@ Run the existing project checks when done and list the modified files.
 
 ## Related
 
-- [input](/en/components/input) — Similar
-- [slider](/en/components/slider) — Used with
-- [switch](/en/components/switch) — Used with
+- [input](/en/components/input/) — Similar
+- [slider](/en/components/slider/) — Used with
+- [switch](/en/components/switch/) — Used with
 
 ## Confusable
 
-- [slider](/en/components/slider) — Slider tunes one numeric axis; color-picker locates a point in colour space
-- [input](/en/components/input) — Input accepts any text; color-picker guarantees a valid colour value
+- [slider](/en/components/slider/) — Slider tunes one numeric axis; color-picker locates a point in colour space
+- [input](/en/components/input/) — Input accepts any text; color-picker guarantees a valid colour value
 
 ## Applicable styles
 
@@ -96,4 +96,4 @@ Run the existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/color-picker.json` · Site: /en/components/color-picker
+JSON: `/api/concept/components/color-picker.json` · Site: /en/components/color-picker/

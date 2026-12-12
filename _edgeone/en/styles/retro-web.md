@@ -78,14 +78,14 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ## Related
 
-- [pixel-art](/en/styles/pixel-art) — Similar
-- [skeuomorphism](/en/styles/skeuomorphism) — Similar
-- [y2k](/en/styles/y2k) — Similar
-- [tabs](/en/components/tabs) — Used with
+- [pixel-art](/en/styles/pixel-art/) — Similar
+- [skeuomorphism](/en/styles/skeuomorphism/) — Similar
+- [y2k](/en/styles/y2k/) — Similar
+- [tabs](/en/components/tabs/) — Used with
 
 ## Confusable
 
-- [pixel-art](/en/styles/pixel-art) — Pixel art is defined by bitmap edges and limited palettes; Retro Web is defined by page structure, hyperlinks and browser-era conventions, and can include photos and ordinary type.
+- [pixel-art](/en/styles/pixel-art/) — Pixel art is defined by bitmap edges and limited palettes; Retro Web is defined by page structure, hyperlinks and browser-era conventions, and can include photos and ordinary type.
 
 ## Sources
 
@@ -94,4 +94,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/api/concept/styles/retro-web.json` · Site: /en/styles/retro-web
+JSON: `/api/concept/styles/retro-web.json` · Site: /en/styles/retro-web/

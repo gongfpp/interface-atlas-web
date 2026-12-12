@@ -68,11 +68,11 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [bauhaus](/en/styles/bauhaus) — Similar
-- [memphis](/en/styles/memphis) — Similar
-- [y2k](/en/styles/y2k) — Similar
-- [button](/en/components/button) — Affects
-- [card](/en/components/card) — Affects
+- [bauhaus](/en/styles/bauhaus/) — Similar
+- [memphis](/en/styles/memphis/) — Similar
+- [y2k](/en/styles/y2k/) — Similar
+- [button](/en/components/button/) — Affects
+- [card](/en/components/card/) — Affects
 
 ## Sources
 
@@ -81,4 +81,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/neobrutalism.json` · Site: /en/styles/neobrutalism
+JSON: `/api/concept/styles/neobrutalism.json` · Site: /en/styles/neobrutalism/

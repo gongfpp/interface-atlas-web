@@ -59,11 +59,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [input](/en/components/input) — Used with
-- [textarea](/en/components/textarea) — Used with
-- [form-validation](/en/patterns/form-validation) — Similar
-- [optimistic-ui](/en/patterns/optimistic-ui) — Similar
-- [button](/en/components/button) — Used with
+- [input](/en/components/input/) — Used with
+- [textarea](/en/components/textarea/) — Used with
+- [form-validation](/en/patterns/form-validation/) — Similar
+- [optimistic-ui](/en/patterns/optimistic-ui/) — Similar
+- [button](/en/components/button/) — Used with
 
 ## Sources
 
@@ -72,4 +72,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/inline-editing.json` · Site: /en/patterns/inline-editing
+JSON: `/api/concept/patterns/inline-editing.json` · Site: /en/patterns/inline-editing/

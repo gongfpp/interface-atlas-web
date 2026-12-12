@@ -63,9 +63,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [drag-and-drop-sorting](/en/patterns/drag-and-drop-sorting) — Similar
-- [inline-editing](/en/patterns/inline-editing) — Used with
-- [kanban-board](/en/patterns/kanban-board) — Used with
+- [drag-and-drop-sorting](/en/patterns/drag-and-drop-sorting/) — Similar
+- [inline-editing](/en/patterns/inline-editing/) — Used with
+- [kanban-board](/en/patterns/kanban-board/) — Used with
 
 ## Sources
 
@@ -75,4 +75,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/drag-and-drop.json` · Site: /en/patterns/drag-and-drop
+JSON: `/api/concept/patterns/drag-and-drop.json` · Site: /en/patterns/drag-and-drop/

@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [avatar](/en/components/avatar) — Contains
-- [tabs](/en/components/tabs) — Contains
-- [card](/en/components/card) — Contains
-- [button](/en/components/button) — Contains
-- [badge](/en/components/badge) — Contains
+- [avatar](/en/components/avatar/) — Contains
+- [tabs](/en/components/tabs/) — Contains
+- [card](/en/components/card/) — Contains
+- [button](/en/components/button/) — Contains
+- [badge](/en/components/badge/) — Contains
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/profile.json` · Site: /en/pages/profile
+JSON: `/api/concept/pages/profile.json` · Site: /en/pages/profile/

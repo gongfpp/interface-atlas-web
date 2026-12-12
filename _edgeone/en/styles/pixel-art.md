@@ -68,12 +68,12 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [y2k](/en/styles/y2k) — Similar
-- [retro-futurism](/en/styles/retro-futurism) — Similar
-- [cyberpunk](/en/styles/cyberpunk) — Used with
-- [button](/en/components/button) — Affects
-- [badge](/en/components/badge) — Affects
-- [progress-bar](/en/components/progress-bar) — Affects
+- [y2k](/en/styles/y2k/) — Similar
+- [retro-futurism](/en/styles/retro-futurism/) — Similar
+- [cyberpunk](/en/styles/cyberpunk/) — Used with
+- [button](/en/components/button/) — Affects
+- [badge](/en/components/badge/) — Affects
+- [progress-bar](/en/components/progress-bar/) — Affects
 
 ## Sources
 
@@ -82,4 +82,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/pixel-art.json` · Site: /en/styles/pixel-art
+JSON: `/api/concept/styles/pixel-art.json` · Site: /en/styles/pixel-art/

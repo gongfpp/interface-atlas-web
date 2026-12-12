@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [press-feedback](/en/motion/press-feedback) — Similar
-- [magnetic-button](/en/motion/magnetic-button) — Similar
-- [confetti](/en/motion/confetti) — Similar
-- [card](/en/components/card) — Applies to
+- [press-feedback](/en/motion/press-feedback/) — Similar
+- [magnetic-button](/en/motion/magnetic-button/) — Similar
+- [confetti](/en/motion/confetti/) — Similar
+- [card](/en/components/card/) — Applies to
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/elastic-bounce.json` · Site: /en/motion/elastic-bounce
+JSON: `/api/concept/motion/elastic-bounce.json` · Site: /en/motion/elastic-bounce/

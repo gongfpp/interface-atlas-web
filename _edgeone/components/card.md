@@ -67,10 +67,10 @@
 
 ## 相关概念
 
-- [table](/components/table) — 替代方案
-- [bento-grid](/styles/bento-grid) — 搭配使用
-- [hover-lift](/motion/hover-lift) — 搭配使用
-- [badge](/components/badge) — 相似概念
+- [table](/components/table/) — 替代方案
+- [bento-grid](/styles/bento-grid/) — 搭配使用
+- [hover-lift](/motion/hover-lift/) — 搭配使用
+- [badge](/components/badge/) — 相似概念
 
 ## 可搭配的风格
 
@@ -83,4 +83,4 @@
 
 ---
 
-JSON: `/api/concept/components/card.json` · 站点: /components/card
+JSON: `/api/concept/components/card.json` · 站点: /components/card/

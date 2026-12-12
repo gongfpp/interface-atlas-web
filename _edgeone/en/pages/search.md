@@ -67,11 +67,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [command-palette](/en/components/command-palette) — Contains
-- [filter-panel](/en/components/filter-panel) — Contains
-- [search-filtering](/en/patterns/search-filtering) — Uses pattern
-- [pagination](/en/components/pagination) — Contains
-- [empty-state](/en/patterns/empty-state) — Uses pattern
+- [command-palette](/en/components/command-palette/) — Contains
+- [filter-panel](/en/components/filter-panel/) — Contains
+- [search-filtering](/en/patterns/search-filtering/) — Uses pattern
+- [pagination](/en/components/pagination/) — Contains
+- [empty-state](/en/patterns/empty-state/) — Uses pattern
 
 ## Sources
 
@@ -80,4 +80,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/search.json` · Site: /en/pages/search
+JSON: `/api/concept/pages/search.json` · Site: /en/pages/search/

@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [scroll-reveal](/motion/scroll-reveal) — 相似概念
-- [landing-page](/pages/landing-page) — 搭配使用
-- [editorial](/styles/editorial) — 搭配使用
-- [aurora](/styles/aurora) — 搭配使用
+- [scroll-reveal](/motion/scroll-reveal/) — 相似概念
+- [landing-page](/pages/landing-page/) — 搭配使用
+- [editorial](/styles/editorial/) — 搭配使用
+- [aurora](/styles/aurora/) — 搭配使用
 
 ## Sources
 
@@ -68,4 +68,4 @@
 
 ---
 
-JSON: `/api/concept/motion/parallax.json` · 站点: /motion/parallax
+JSON: `/api/concept/motion/parallax.json` · 站点: /motion/parallax/

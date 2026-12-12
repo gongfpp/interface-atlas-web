@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [button](/components/button) — 应用于
-- [menu](/components/menu) — 应用于
-- [drawer](/components/drawer) — 应用于
-- [press-feedback](/motion/press-feedback) — 相似概念
+- [button](/components/button/) — 应用于
+- [menu](/components/menu/) — 应用于
+- [drawer](/components/drawer/) — 应用于
+- [press-feedback](/motion/press-feedback/) — 相似概念
 
 ## Sources
 
@@ -68,4 +68,4 @@
 
 ---
 
-JSON: `/api/concept/motion/morphing-icon.json` · 站点: /motion/morphing-icon
+JSON: `/api/concept/motion/morphing-icon.json` · 站点: /motion/morphing-icon/

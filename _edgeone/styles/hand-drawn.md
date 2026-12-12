@@ -68,12 +68,12 @@
 
 ## 相关概念
 
-- [organic](/styles/organic) — 相似概念
-- [neobrutalism](/styles/neobrutalism) — 相似概念
-- [minimalism](/styles/minimalism) — 替代方案
-- [empty-state](/patterns/empty-state) — 搭配使用
-- [button](/components/button) — 影响组件
-- [card](/components/card) — 影响组件
+- [organic](/styles/organic/) — 相似概念
+- [neobrutalism](/styles/neobrutalism/) — 相似概念
+- [minimalism](/styles/minimalism/) — 替代方案
+- [empty-state](/patterns/empty-state/) — 搭配使用
+- [button](/components/button/) — 影响组件
+- [card](/components/card/) — 影响组件
 
 ## Sources
 
@@ -82,4 +82,4 @@
 
 ---
 
-JSON: `/api/concept/styles/hand-drawn.json` · 站点: /styles/hand-drawn
+JSON: `/api/concept/styles/hand-drawn.json` · 站点: /styles/hand-drawn/

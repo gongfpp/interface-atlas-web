@@ -74,13 +74,13 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [toast](/en/components/toast) — Used with
-- [alert](/en/components/alert) — Used with
-- [form-validation](/en/patterns/form-validation) — Used with
+- [toast](/en/components/toast/) — Used with
+- [alert](/en/components/alert/) — Used with
+- [form-validation](/en/patterns/form-validation/) — Used with
 
 ## Confusable
 
-- [modal](/en/components/modal) — modal seizes focus to force reading; aria-live voices updates without taking focus away.
+- [modal](/en/components/modal/) — modal seizes focus to force reading; aria-live voices updates without taking focus away.
 
 ## Sources
 
@@ -89,4 +89,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/a11y/aria-live.json` · Site: /en/a11y/aria-live
+JSON: `/api/concept/a11y/aria-live.json` · Site: /en/a11y/aria-live/

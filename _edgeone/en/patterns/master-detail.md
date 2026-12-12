@@ -58,11 +58,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [sidebar](/en/components/sidebar) — Used with
-- [table](/en/components/table) — Used with
-- [card](/en/components/card) — Used with
-- [drawer](/en/components/drawer) — Used with
-- [tabs](/en/components/tabs) — Used with
+- [sidebar](/en/components/sidebar/) — Used with
+- [table](/en/components/table/) — Used with
+- [card](/en/components/card/) — Used with
+- [drawer](/en/components/drawer/) — Used with
+- [tabs](/en/components/tabs/) — Used with
 
 ## Sources
 
@@ -71,4 +71,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/master-detail.json` · Site: /en/patterns/master-detail
+JSON: `/api/concept/patterns/master-detail.json` · Site: /en/patterns/master-detail/

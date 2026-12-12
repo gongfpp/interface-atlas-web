@@ -68,10 +68,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [navbar](/en/components/navbar) — Alternative
-- [drawer](/en/components/drawer) — Similar
-- [command-palette](/en/components/command-palette) — Similar
-- [breadcrumb](/en/components/breadcrumb) — Similar
+- [navbar](/en/components/navbar/) — Alternative
+- [drawer](/en/components/drawer/) — Similar
+- [command-palette](/en/components/command-palette/) — Similar
+- [breadcrumb](/en/components/breadcrumb/) — Similar
 
 ## Applicable styles
 
@@ -84,4 +84,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/sidebar.json` · Site: /en/components/sidebar
+JSON: `/api/concept/components/sidebar.json` · Site: /en/components/sidebar/

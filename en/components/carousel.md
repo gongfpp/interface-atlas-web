@@ -66,9 +66,9 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [tabs](/interface-atlas-web/en/components/tabs) — Alternative
-- [marquee](/interface-atlas-web/en/motion/marquee) — Alternative
-- [card](/interface-atlas-web/en/components/card) — Used with
+- [tabs](/interface-atlas-web/en/components/tabs/) — Alternative
+- [marquee](/interface-atlas-web/en/motion/marquee/) — Alternative
+- [card](/interface-atlas-web/en/components/card/) — Used with
 
 ## Applicable styles
 
@@ -81,4 +81,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/carousel.json` · Site: /interface-atlas-web/en/components/carousel
+JSON: `/interface-atlas-web/api/concept/components/carousel.json` · Site: /interface-atlas-web/en/components/carousel/

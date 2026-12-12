@@ -56,15 +56,15 @@ Run existing checks and list changed files and validation results.
 
 ## Related
 
-- [radio](/en/components/radio) — Similar
-- [tabs](/en/components/tabs) — Similar
-- [switch](/en/components/switch) — Similar
+- [radio](/en/components/radio/) — Similar
+- [tabs](/en/components/tabs/) — Similar
+- [switch](/en/components/switch/) — Similar
 
 ## Confusable
 
-- [tabs](/en/components/tabs) — Tabs map to content panels; segmented control to state or mode.
-- [radio](/en/components/radio) — Radio is a form field; segmented control is a view switch.
-- [switch](/en/components/switch) — A switch is on/off; a segmented control picks one of several.
+- [tabs](/en/components/tabs/) — Tabs map to content panels; segmented control to state or mode.
+- [radio](/en/components/radio/) — Radio is a form field; segmented control is a view switch.
+- [switch](/en/components/switch/) — A switch is on/off; a segmented control picks one of several.
 
 ## Applicable styles
 
@@ -76,4 +76,4 @@ Run existing checks and list changed files and validation results.
 
 ---
 
-JSON: `/api/concept/components/segmented-control.json` · Site: /en/components/segmented-control
+JSON: `/api/concept/components/segmented-control.json` · Site: /en/components/segmented-control/

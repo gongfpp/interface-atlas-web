@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [press-feedback](/motion/press-feedback) — 相似概念
-- [button](/components/button) — 应用于
-- [magnetic-button](/motion/magnetic-button) — 相似概念
-- [hover-lift](/motion/hover-lift) — 相似概念
+- [press-feedback](/motion/press-feedback/) — 相似概念
+- [button](/components/button/) — 应用于
+- [magnetic-button](/motion/magnetic-button/) — 相似概念
+- [hover-lift](/motion/hover-lift/) — 相似概念
 
 ## Sources
 
@@ -68,4 +68,4 @@
 
 ---
 
-JSON: `/api/concept/motion/ripple.json` · 站点: /motion/ripple
+JSON: `/api/concept/motion/ripple.json` · 站点: /motion/ripple/

@@ -67,11 +67,11 @@
 
 ## 相关概念
 
-- [accordion](/components/accordion) — 包含组件
-- [card](/components/card) — 包含组件
-- [search-filtering](/patterns/search-filtering) — 使用模式
-- [progressive-disclosure](/patterns/progressive-disclosure) — 使用模式
-- [empty-state](/patterns/empty-state) — 使用模式
+- [accordion](/components/accordion/) — 包含组件
+- [card](/components/card/) — 包含组件
+- [search-filtering](/patterns/search-filtering/) — 使用模式
+- [progressive-disclosure](/patterns/progressive-disclosure/) — 使用模式
+- [empty-state](/patterns/empty-state/) — 使用模式
 
 ## Sources
 
@@ -80,4 +80,4 @@
 
 ---
 
-JSON: `/api/concept/pages/help-center.json` · 站点: /pages/help-center
+JSON: `/api/concept/pages/help-center.json` · 站点: /pages/help-center/

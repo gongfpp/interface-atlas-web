@@ -70,10 +70,10 @@
 
 ## 相关概念
 
-- [input](/components/input) — 相似概念
-- [form-validation](/patterns/form-validation) — 搭配使用
-- [inline-editing](/patterns/inline-editing) — 搭配使用
-- [toast](/components/toast) — 相似概念
+- [input](/components/input/) — 相似概念
+- [form-validation](/patterns/form-validation/) — 搭配使用
+- [inline-editing](/patterns/inline-editing/) — 搭配使用
+- [toast](/components/toast/) — 相似概念
 
 ## 可搭配的风格
 
@@ -86,4 +86,4 @@
 
 ---
 
-JSON: `/api/concept/components/textarea.json` · 站点: /components/textarea
+JSON: `/api/concept/components/textarea.json` · 站点: /components/textarea/

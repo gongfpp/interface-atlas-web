@@ -73,16 +73,16 @@
 
 ## 相关概念
 
-- [dropdown](/components/dropdown) — 相似概念
-- [navbar](/components/navbar) — 替代方案
-- [command-palette](/components/command-palette) — 相似概念
-- [popover](/components/popover) — 相似概念
+- [dropdown](/components/dropdown/) — 相似概念
+- [navbar](/components/navbar/) — 替代方案
+- [command-palette](/components/command-palette/) — 相似概念
+- [popover](/components/popover/) — 相似概念
 
 ## 容易混淆
 
-- [dropdown](/components/dropdown) — Dropdown 是按钮+菜单的完整控件，Menu 只是弹出的命令列表部分。
-- [navbar](/components/navbar) — Navbar 跳转页面目的地，Menu 执行即时命令。
-- [select](/components/select) — Select 选中一个值回填表单，Menu 触发一个动作。
+- [dropdown](/components/dropdown/) — Dropdown 是按钮+菜单的完整控件，Menu 只是弹出的命令列表部分。
+- [navbar](/components/navbar/) — Navbar 跳转页面目的地，Menu 执行即时命令。
+- [select](/components/select/) — Select 选中一个值回填表单，Menu 触发一个动作。
 
 ## 可搭配的风格
 
@@ -95,4 +95,4 @@
 
 ---
 
-JSON: `/api/concept/components/menu.json` · 站点: /components/menu
+JSON: `/api/concept/components/menu.json` · 站点: /components/menu/

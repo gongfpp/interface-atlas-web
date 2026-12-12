@@ -61,9 +61,9 @@
 
 ## 相关概念
 
-- [alert](/components/alert) — 替代方案
-- [toast](/components/toast) — 相似概念
-- [form-validation](/patterns/form-validation) — 搭配使用
+- [alert](/components/alert/) — 替代方案
+- [toast](/components/toast/) — 相似概念
+- [form-validation](/patterns/form-validation/) — 搭配使用
 
 ## Sources
 
@@ -73,4 +73,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/cookie-consent.json` · 站点: /patterns/cookie-consent
+JSON: `/api/concept/patterns/cookie-consent.json` · 站点: /patterns/cookie-consent/

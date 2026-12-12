@@ -52,9 +52,9 @@
 
 ## 相关概念
 
-- [input](/components/input) — 相似概念
-- [select](/components/select) — 相似概念
-- [command-palette](/components/command-palette) — 相似概念
+- [input](/components/input/) — 相似概念
+- [select](/components/select/) — 相似概念
+- [command-palette](/components/command-palette/) — 相似概念
 
 ## 可搭配的风格
 
@@ -66,4 +66,4 @@
 
 ---
 
-JSON: `/api/concept/components/combobox.json` · 站点: /components/combobox
+JSON: `/api/concept/components/combobox.json` · 站点: /components/combobox/

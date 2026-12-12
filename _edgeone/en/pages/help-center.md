@@ -67,11 +67,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [accordion](/en/components/accordion) — Contains
-- [card](/en/components/card) — Contains
-- [search-filtering](/en/patterns/search-filtering) — Uses pattern
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Uses pattern
-- [empty-state](/en/patterns/empty-state) — Uses pattern
+- [accordion](/en/components/accordion/) — Contains
+- [card](/en/components/card/) — Contains
+- [search-filtering](/en/patterns/search-filtering/) — Uses pattern
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Uses pattern
+- [empty-state](/en/patterns/empty-state/) — Uses pattern
 
 ## Sources
 
@@ -80,4 +80,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/help-center.json` · Site: /en/pages/help-center
+JSON: `/api/concept/pages/help-center.json` · Site: /en/pages/help-center/

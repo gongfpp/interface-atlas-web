@@ -63,9 +63,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [scroll-reveal](/en/motion/scroll-reveal) — Alternative
-- [parallax](/en/motion/parallax) — Alternative
-- [text-reveal](/en/motion/text-reveal) — Used with
+- [scroll-reveal](/en/motion/scroll-reveal/) — Alternative
+- [parallax](/en/motion/parallax/) — Alternative
+- [text-reveal](/en/motion/text-reveal/) — Used with
 
 ## Sources
 
@@ -75,4 +75,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/motion/scroll-driven-animation.json` · Site: /en/motion/scroll-driven-animation
+JSON: `/api/concept/motion/scroll-driven-animation.json` · Site: /en/motion/scroll-driven-animation/

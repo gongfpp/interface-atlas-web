@@ -78,14 +78,14 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ## Related
 
-- [pixel-art](/interface-atlas-web/en/styles/pixel-art) — Similar
-- [skeuomorphism](/interface-atlas-web/en/styles/skeuomorphism) — Similar
-- [y2k](/interface-atlas-web/en/styles/y2k) — Similar
-- [tabs](/interface-atlas-web/en/components/tabs) — Used with
+- [pixel-art](/interface-atlas-web/en/styles/pixel-art/) — Similar
+- [skeuomorphism](/interface-atlas-web/en/styles/skeuomorphism/) — Similar
+- [y2k](/interface-atlas-web/en/styles/y2k/) — Similar
+- [tabs](/interface-atlas-web/en/components/tabs/) — Used with
 
 ## Confusable
 
-- [pixel-art](/interface-atlas-web/en/styles/pixel-art) — Pixel art is defined by bitmap edges and limited palettes; Retro Web is defined by page structure, hyperlinks and browser-era conventions, and can include photos and ordinary type.
+- [pixel-art](/interface-atlas-web/en/styles/pixel-art/) — Pixel art is defined by bitmap edges and limited palettes; Retro Web is defined by page structure, hyperlinks and browser-era conventions, and can include photos and ordinary type.
 
 ## Sources
 
@@ -94,4 +94,4 @@ Provide return, cancel or clear/reset paths and disclose the page-memory state b
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/styles/retro-web.json` · Site: /interface-atlas-web/en/styles/retro-web
+JSON: `/interface-atlas-web/api/concept/styles/retro-web.json` · Site: /interface-atlas-web/en/styles/retro-web/

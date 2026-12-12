@@ -68,11 +68,11 @@
 
 ## 相关概念
 
-- [y2k](/styles/y2k) — 相似概念
-- [cyberpunk](/styles/cyberpunk) — 相似概念
-- [aurora](/styles/aurora) — 相似概念
-- [glassmorphism](/styles/glassmorphism) — 相似概念
-- [card](/components/card) — 影响组件
+- [y2k](/styles/y2k/) — 相似概念
+- [cyberpunk](/styles/cyberpunk/) — 相似概念
+- [aurora](/styles/aurora/) — 相似概念
+- [glassmorphism](/styles/glassmorphism/) — 相似概念
+- [card](/components/card/) — 影响组件
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/styles/retro-futurism.json` · 站点: /styles/retro-futurism
+JSON: `/api/concept/styles/retro-futurism.json` · 站点: /styles/retro-futurism/

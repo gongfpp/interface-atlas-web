@@ -68,12 +68,12 @@
 
 ## 相关概念
 
-- [y2k](/styles/y2k) — 相似概念
-- [cyberpunk](/styles/cyberpunk) — 相似概念
-- [retro-futurism](/styles/retro-futurism) — 相似概念
-- [memphis](/styles/memphis) — 相似概念
-- [card](/components/card) — 影响组件
-- [button](/components/button) — 影响组件
+- [y2k](/styles/y2k/) — 相似概念
+- [cyberpunk](/styles/cyberpunk/) — 相似概念
+- [retro-futurism](/styles/retro-futurism/) — 相似概念
+- [memphis](/styles/memphis/) — 相似概念
+- [card](/components/card/) — 影响组件
+- [button](/components/button/) — 影响组件
 
 ## Sources
 
@@ -82,4 +82,4 @@
 
 ---
 
-JSON: `/api/concept/styles/vaporwave.json` · 站点: /styles/vaporwave
+JSON: `/api/concept/styles/vaporwave.json` · 站点: /styles/vaporwave/

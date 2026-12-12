@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [press-feedback](/en/motion/press-feedback) — Similar
-- [button](/en/components/button) — Applies to
-- [magnetic-button](/en/motion/magnetic-button) — Similar
-- [hover-lift](/en/motion/hover-lift) — Similar
+- [press-feedback](/en/motion/press-feedback/) — Similar
+- [button](/en/components/button/) — Applies to
+- [magnetic-button](/en/motion/magnetic-button/) — Similar
+- [hover-lift](/en/motion/hover-lift/) — Similar
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/ripple.json` · Site: /en/motion/ripple
+JSON: `/api/concept/motion/ripple.json` · Site: /en/motion/ripple/

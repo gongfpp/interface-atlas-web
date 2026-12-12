@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [sidebar](/components/sidebar) — 包含组件
-- [switch](/components/switch) — 包含组件
-- [input](/components/input) — 包含组件
-- [tabs](/components/tabs) — 包含组件
-- [toast](/components/toast) — 包含组件
+- [sidebar](/components/sidebar/) — 包含组件
+- [switch](/components/switch/) — 包含组件
+- [input](/components/input/) — 包含组件
+- [tabs](/components/tabs/) — 包含组件
+- [toast](/components/toast/) — 包含组件
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/settings.json` · 站点: /pages/settings
+JSON: `/api/concept/pages/settings.json` · 站点: /pages/settings/

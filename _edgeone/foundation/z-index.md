@@ -72,10 +72,10 @@
 
 ## 相关概念
 
-- [modal](/components/modal) — 搭配使用
-- [dropdown](/components/dropdown) — 搭配使用
-- [tooltip](/components/tooltip) — 搭配使用
-- [elevation](/foundation/elevation) — 相似概念
+- [modal](/components/modal/) — 搭配使用
+- [dropdown](/components/dropdown/) — 搭配使用
+- [tooltip](/components/tooltip/) — 搭配使用
+- [elevation](/foundation/elevation/) — 相似概念
 
 ## Sources
 
@@ -85,4 +85,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/z-index.json` · 站点: /foundation/z-index
+JSON: `/api/concept/foundation/z-index.json` · 站点: /foundation/z-index/

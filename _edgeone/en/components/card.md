@@ -68,10 +68,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [table](/en/components/table) — Alternative
-- [bento-grid](/en/styles/bento-grid) — Used with
-- [hover-lift](/en/motion/hover-lift) — Used with
-- [badge](/en/components/badge) — Similar
+- [table](/en/components/table/) — Alternative
+- [bento-grid](/en/styles/bento-grid/) — Used with
+- [hover-lift](/en/motion/hover-lift/) — Used with
+- [badge](/en/components/badge/) — Similar
 
 ## Applicable styles
 
@@ -84,4 +84,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/card.json` · Site: /en/components/card
+JSON: `/api/concept/components/card.json` · Site: /en/components/card/

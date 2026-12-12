@@ -73,9 +73,9 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [button](/en/components/button) — Alternative
-- [press-feedback](/en/motion/press-feedback) — Used with
-- [ripple](/en/motion/ripple) — Used with
+- [button](/en/components/button/) — Alternative
+- [press-feedback](/en/motion/press-feedback/) — Used with
+- [ripple](/en/motion/ripple/) — Used with
 
 ## Applicable styles
 
@@ -88,4 +88,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/fab.json` · Site: /en/components/fab
+JSON: `/api/concept/components/fab.json` · Site: /en/components/fab/

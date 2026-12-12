@@ -67,11 +67,11 @@
 
 ## 相关概念
 
-- [card](/components/card) — 包含组件
-- [badge](/components/badge) — 包含组件
-- [switch](/components/switch) — 包含组件
-- [accordion](/components/accordion) — 包含组件
-- [table](/components/table) — 包含组件
+- [card](/components/card/) — 包含组件
+- [badge](/components/badge/) — 包含组件
+- [switch](/components/switch/) — 包含组件
+- [accordion](/components/accordion/) — 包含组件
+- [table](/components/table/) — 包含组件
 
 ## Sources
 
@@ -80,4 +80,4 @@
 
 ---
 
-JSON: `/api/concept/pages/pricing.json` · 站点: /pages/pricing
+JSON: `/api/concept/pages/pricing.json` · 站点: /pages/pricing/

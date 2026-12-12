@@ -59,11 +59,11 @@
 
 ## 相关概念
 
-- [accordion](/components/accordion) — 搭配使用
-- [form-validation](/patterns/form-validation) — 相似概念
-- [onboarding-tour](/patterns/onboarding-tour) — 相似概念
-- [drawer](/components/drawer) — 搭配使用
-- [tooltip](/components/tooltip) — 搭配使用
+- [accordion](/components/accordion/) — 搭配使用
+- [form-validation](/patterns/form-validation/) — 相似概念
+- [onboarding-tour](/patterns/onboarding-tour/) — 相似概念
+- [drawer](/components/drawer/) — 搭配使用
+- [tooltip](/components/tooltip/) — 搭配使用
 
 ## Sources
 
@@ -72,4 +72,4 @@
 
 ---
 
-JSON: `/api/concept/patterns/progressive-disclosure.json` · 站点: /patterns/progressive-disclosure
+JSON: `/api/concept/patterns/progressive-disclosure.json` · 站点: /patterns/progressive-disclosure/

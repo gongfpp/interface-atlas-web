@@ -71,10 +71,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [type-scale](/en/foundation/type-scale) — Similar
-- [touch-target](/en/foundation/touch-target) — Similar
-- [navbar](/en/components/navbar) — Used with
-- [sidebar](/en/components/sidebar) — Used with
+- [type-scale](/en/foundation/type-scale/) — Similar
+- [touch-target](/en/foundation/touch-target/) — Similar
+- [navbar](/en/components/navbar/) — Used with
+- [sidebar](/en/components/sidebar/) — Used with
 
 ## Sources
 
@@ -84,4 +84,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/breakpoints.json` · Site: /en/foundation/breakpoints
+JSON: `/api/concept/foundation/breakpoints.json` · Site: /en/foundation/breakpoints/

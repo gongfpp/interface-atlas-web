@@ -64,9 +64,9 @@
 
 ## 相关概念
 
-- [skeleton-loading](/patterns/skeleton-loading) — 替代方案
-- [progress-bar](/components/progress-bar) — 替代方案
-- [button](/components/button) — 应用于
+- [skeleton-loading](/patterns/skeleton-loading/) — 替代方案
+- [progress-bar](/components/progress-bar/) — 替代方案
+- [button](/components/button/) — 应用于
 
 ## Sources
 
@@ -74,4 +74,4 @@
 
 ---
 
-JSON: `/api/concept/motion/loading-spinner.json` · 站点: /motion/loading-spinner
+JSON: `/api/concept/motion/loading-spinner.json` · 站点: /motion/loading-spinner/

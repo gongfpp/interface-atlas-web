@@ -72,11 +72,11 @@
 
 ## 相关概念
 
-- [dropdown](/components/dropdown) — 相似概念
-- [menu](/components/menu) — 相似概念
-- [radio](/components/radio) — 相似概念
-- [form-validation](/patterns/form-validation) — 搭配使用
-- [command-palette](/components/command-palette) — 相似概念
+- [dropdown](/components/dropdown/) — 相似概念
+- [menu](/components/menu/) — 相似概念
+- [radio](/components/radio/) — 相似概念
+- [form-validation](/patterns/form-validation/) — 搭配使用
+- [command-palette](/components/command-palette/) — 相似概念
 
 ## 可搭配的风格
 
@@ -89,4 +89,4 @@
 
 ---
 
-JSON: `/api/concept/components/select.json` · 站点: /components/select
+JSON: `/api/concept/components/select.json` · 站点: /components/select/

@@ -56,10 +56,10 @@
 
 ## 相关概念
 
-- [toast](/components/toast) — 应用于
-- [alert](/components/alert) — 应用于
-- [undo-action](/patterns/undo-action) — 搭配使用
-- [optimistic-ui](/patterns/optimistic-ui) — 搭配使用
+- [toast](/components/toast/) — 应用于
+- [alert](/components/alert/) — 应用于
+- [undo-action](/patterns/undo-action/) — 搭配使用
+- [optimistic-ui](/patterns/optimistic-ui/) — 搭配使用
 
 ## Sources
 
@@ -67,4 +67,4 @@
 
 ---
 
-JSON: `/api/concept/motion/toast-slide-in.json` · 站点: /motion/toast-slide-in
+JSON: `/api/concept/motion/toast-slide-in.json` · 站点: /motion/toast-slide-in/

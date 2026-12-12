@@ -68,11 +68,11 @@
 
 ## 相关概念
 
-- [swiss-style](/styles/swiss-style) — 相似概念
-- [memphis](/styles/memphis) — 相似概念
-- [flat-design](/styles/flat-design) — 相似概念
-- [button](/components/button) — 影响组件
-- [card](/components/card) — 影响组件
+- [swiss-style](/styles/swiss-style/) — 相似概念
+- [memphis](/styles/memphis/) — 相似概念
+- [flat-design](/styles/flat-design/) — 相似概念
+- [button](/components/button/) — 影响组件
+- [card](/components/card/) — 影响组件
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/styles/bauhaus.json` · 站点: /styles/bauhaus
+JSON: `/api/concept/styles/bauhaus.json` · 站点: /styles/bauhaus/

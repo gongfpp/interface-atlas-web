@@ -1,2 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /interface-atlas-web/viewport
+Disallow: /interface-atlas-web/style-scenes/
+Disallow: /interface-atlas-web/style-covers/
+Disallow: /interface-atlas-web/en/viewport
+Disallow: /interface-atlas-web/en/style-scenes/
+Disallow: /interface-atlas-web/en/style-covers/

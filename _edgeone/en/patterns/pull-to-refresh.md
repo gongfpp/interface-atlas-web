@@ -64,11 +64,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [infinite-scroll](/en/patterns/infinite-scroll) — Alternative
-- [pagination](/en/components/pagination) — Alternative
-- [loading-spinner](/en/motion/loading-spinner) — Used with
-- [skeleton-loading](/en/patterns/skeleton-loading) — Similar
-- [toast](/en/components/toast) — Used with
+- [infinite-scroll](/en/patterns/infinite-scroll/) — Alternative
+- [pagination](/en/components/pagination/) — Alternative
+- [loading-spinner](/en/motion/loading-spinner/) — Used with
+- [skeleton-loading](/en/patterns/skeleton-loading/) — Similar
+- [toast](/en/components/toast/) — Used with
 
 ## Sources
 
@@ -77,4 +77,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/pull-to-refresh.json` · Site: /en/patterns/pull-to-refresh
+JSON: `/api/concept/patterns/pull-to-refresh.json` · Site: /en/patterns/pull-to-refresh/

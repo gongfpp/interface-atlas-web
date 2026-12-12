@@ -57,10 +57,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [drawer-slide](/en/motion/drawer-slide) — Similar
-- [modal](/en/components/modal) — Applies to
-- [tabs](/en/components/tabs) — Applies to
-- [toast-slide-in](/en/motion/toast-slide-in) — Similar
+- [drawer-slide](/en/motion/drawer-slide/) — Similar
+- [modal](/en/components/modal/) — Applies to
+- [tabs](/en/components/tabs/) — Applies to
+- [toast-slide-in](/en/motion/toast-slide-in/) — Similar
 
 ## Sources
 
@@ -68,4 +68,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/page-transition.json` · Site: /en/motion/page-transition
+JSON: `/api/concept/motion/page-transition.json` · Site: /en/motion/page-transition/

@@ -86,10 +86,10 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 
 ## 相关概念
 
-- [minimalism](/styles/minimalism) — 相似概念
-- [editorial](/styles/editorial) — 相似概念
-- [claymorphism](/styles/claymorphism) — 相似概念
-- [button](/components/button) — 影响组件
+- [minimalism](/styles/minimalism/) — 相似概念
+- [editorial](/styles/editorial/) — 相似概念
+- [claymorphism](/styles/claymorphism/) — 相似概念
+- [button](/components/button/) — 影响组件
 
 ## Sources
 
@@ -97,4 +97,4 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 
 ---
 
-JSON: `/api/concept/styles/organic.json` · 站点: /styles/organic
+JSON: `/api/concept/styles/organic.json` · 站点: /styles/organic/

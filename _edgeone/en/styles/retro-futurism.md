@@ -68,11 +68,11 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [y2k](/en/styles/y2k) — Similar
-- [cyberpunk](/en/styles/cyberpunk) — Similar
-- [aurora](/en/styles/aurora) — Similar
-- [glassmorphism](/en/styles/glassmorphism) — Similar
-- [card](/en/components/card) — Affects
+- [y2k](/en/styles/y2k/) — Similar
+- [cyberpunk](/en/styles/cyberpunk/) — Similar
+- [aurora](/en/styles/aurora/) — Similar
+- [glassmorphism](/en/styles/glassmorphism/) — Similar
+- [card](/en/components/card/) — Affects
 
 ## Sources
 
@@ -81,4 +81,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/retro-futurism.json` · Site: /en/styles/retro-futurism
+JSON: `/api/concept/styles/retro-futurism.json` · Site: /en/styles/retro-futurism/

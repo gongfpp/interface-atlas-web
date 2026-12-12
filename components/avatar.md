@@ -62,9 +62,9 @@
 
 ## 相关概念
 
-- [badge](/interface-atlas-web/components/badge) — 相似概念
-- [dropdown](/interface-atlas-web/components/dropdown) — 相似概念
-- [profile](/interface-atlas-web/pages/profile) — 搭配使用
+- [badge](/interface-atlas-web/components/badge/) — 相似概念
+- [dropdown](/interface-atlas-web/components/dropdown/) — 相似概念
+- [profile](/interface-atlas-web/pages/profile/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -77,4 +77,4 @@
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/avatar.json` · 站点: /interface-atlas-web/components/avatar
+JSON: `/interface-atlas-web/api/concept/components/avatar.json` · 站点: /interface-atlas-web/components/avatar/

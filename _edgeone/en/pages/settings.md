@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [sidebar](/en/components/sidebar) — Contains
-- [switch](/en/components/switch) — Contains
-- [input](/en/components/input) — Contains
-- [tabs](/en/components/tabs) — Contains
-- [toast](/en/components/toast) — Contains
+- [sidebar](/en/components/sidebar/) — Contains
+- [switch](/en/components/switch/) — Contains
+- [input](/en/components/input/) — Contains
+- [tabs](/en/components/tabs/) — Contains
+- [toast](/en/components/toast/) — Contains
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/settings.json` · Site: /en/pages/settings
+JSON: `/api/concept/pages/settings.json` · Site: /en/pages/settings/

@@ -68,12 +68,12 @@
 
 ## 相关概念
 
-- [y2k](/styles/y2k) — 相似概念
-- [retro-futurism](/styles/retro-futurism) — 相似概念
-- [cyberpunk](/styles/cyberpunk) — 搭配使用
-- [button](/components/button) — 影响组件
-- [badge](/components/badge) — 影响组件
-- [progress-bar](/components/progress-bar) — 影响组件
+- [y2k](/styles/y2k/) — 相似概念
+- [retro-futurism](/styles/retro-futurism/) — 相似概念
+- [cyberpunk](/styles/cyberpunk/) — 搭配使用
+- [button](/components/button/) — 影响组件
+- [badge](/components/badge/) — 影响组件
+- [progress-bar](/components/progress-bar/) — 影响组件
 
 ## Sources
 
@@ -82,4 +82,4 @@
 
 ---
 
-JSON: `/api/concept/styles/pixel-art.json` · 站点: /styles/pixel-art
+JSON: `/api/concept/styles/pixel-art.json` · 站点: /styles/pixel-art/

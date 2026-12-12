@@ -72,10 +72,10 @@
 
 ## 相关概念
 
-- [type-scale](/foundation/type-scale) — 搭配使用
-- [pixel-density](/foundation/pixel-density) — 相似概念
-- [spacing-scale](/foundation/spacing-scale) — 相似概念
-- [measure](/foundation/measure) — 搭配使用
+- [type-scale](/foundation/type-scale/) — 搭配使用
+- [pixel-density](/foundation/pixel-density/) — 相似概念
+- [spacing-scale](/foundation/spacing-scale/) — 相似概念
+- [measure](/foundation/measure/) — 搭配使用
 
 ## Sources
 
@@ -85,4 +85,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/relative-units.json` · 站点: /foundation/relative-units
+JSON: `/api/concept/foundation/relative-units.json` · 站点: /foundation/relative-units/

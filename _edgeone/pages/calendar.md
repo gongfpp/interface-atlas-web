@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [date-picker](/components/date-picker) — 包含组件
-- [segmented-control](/components/segmented-control) — 包含组件
-- [timeline](/components/timeline) — 包含组件
-- [drag-and-drop](/patterns/drag-and-drop) — 使用模式
-- [empty-state](/patterns/empty-state) — 使用模式
+- [date-picker](/components/date-picker/) — 包含组件
+- [segmented-control](/components/segmented-control/) — 包含组件
+- [timeline](/components/timeline/) — 包含组件
+- [drag-and-drop](/patterns/drag-and-drop/) — 使用模式
+- [empty-state](/patterns/empty-state/) — 使用模式
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/calendar.json` · 站点: /pages/calendar
+JSON: `/api/concept/pages/calendar.json` · 站点: /pages/calendar/

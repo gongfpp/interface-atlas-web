@@ -72,11 +72,11 @@
 
 ## 相关概念
 
-- [focus-ring](/a11y/focus-ring) — 搭配使用
-- [input](/components/input) — 搭配使用
-- [card](/components/card) — 搭配使用
-- [elevation](/foundation/elevation) — 相似概念
-- [neobrutalism](/styles/neobrutalism) — 搭配使用
+- [focus-ring](/a11y/focus-ring/) — 搭配使用
+- [input](/components/input/) — 搭配使用
+- [card](/components/card/) — 搭配使用
+- [elevation](/foundation/elevation/) — 相似概念
+- [neobrutalism](/styles/neobrutalism/) — 搭配使用
 
 ## Sources
 
@@ -87,4 +87,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/border-stroke.json` · 站点: /foundation/border-stroke
+JSON: `/api/concept/foundation/border-stroke.json` · 站点: /foundation/border-stroke/

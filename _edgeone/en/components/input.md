@@ -73,10 +73,10 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [textarea](/en/components/textarea) — Similar
-- [select](/en/components/select) — Similar
-- [form-validation](/en/patterns/form-validation) — Used with
-- [search-filtering](/en/patterns/search-filtering) — Used with
+- [textarea](/en/components/textarea/) — Similar
+- [select](/en/components/select/) — Similar
+- [form-validation](/en/patterns/form-validation/) — Used with
+- [search-filtering](/en/patterns/search-filtering/) — Used with
 
 ## Applicable styles
 
@@ -89,4 +89,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/input.json` · Site: /en/components/input
+JSON: `/api/concept/components/input.json` · Site: /en/components/input/

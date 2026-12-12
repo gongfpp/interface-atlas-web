@@ -68,11 +68,11 @@
 
 ## 相关概念
 
-- [glassmorphism](/styles/glassmorphism) — 相似概念
-- [bento-grid](/styles/bento-grid) — 相似概念
-- [minimalism](/styles/minimalism) — 相似概念
-- [card](/components/card) — 影响组件
-- [landing-page](/pages/landing-page) — 搭配使用
+- [glassmorphism](/styles/glassmorphism/) — 相似概念
+- [bento-grid](/styles/bento-grid/) — 相似概念
+- [minimalism](/styles/minimalism/) — 相似概念
+- [card](/components/card/) — 影响组件
+- [landing-page](/pages/landing-page/) — 搭配使用
 
 ## Sources
 
@@ -81,4 +81,4 @@
 
 ---
 
-JSON: `/api/concept/styles/aurora.json` · 站点: /styles/aurora
+JSON: `/api/concept/styles/aurora.json` · 站点: /styles/aurora/

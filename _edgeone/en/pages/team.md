@@ -65,11 +65,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [card](/en/components/card) — Contains
-- [avatar](/en/components/avatar) — Contains
-- [badge](/en/components/badge) — Contains
-- [profile](/en/pages/profile) — Similar
-- [hover-lift](/en/motion/hover-lift) — Used with
+- [card](/en/components/card/) — Contains
+- [avatar](/en/components/avatar/) — Contains
+- [badge](/en/components/badge/) — Contains
+- [profile](/en/pages/profile/) — Similar
+- [hover-lift](/en/motion/hover-lift/) — Used with
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/team.json` · Site: /en/pages/team
+JSON: `/api/concept/pages/team.json` · Site: /en/pages/team/

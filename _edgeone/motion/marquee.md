@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [editorial](/styles/editorial) — 搭配使用
-- [landing-page](/pages/landing-page) — 搭配使用
-- [scroll-reveal](/motion/scroll-reveal) — 相似概念
-- [text-reveal](/motion/text-reveal) — 相似概念
+- [editorial](/styles/editorial/) — 搭配使用
+- [landing-page](/pages/landing-page/) — 搭配使用
+- [scroll-reveal](/motion/scroll-reveal/) — 相似概念
+- [text-reveal](/motion/text-reveal/) — 相似概念
 
 ## Sources
 
@@ -68,4 +68,4 @@
 
 ---
 
-JSON: `/api/concept/motion/marquee.json` · 站点: /motion/marquee
+JSON: `/api/concept/motion/marquee.json` · 站点: /motion/marquee/

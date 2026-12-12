@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [input](/components/input) — 包含组件
-- [avatar](/components/avatar) — 包含组件
-- [badge](/components/badge) — 包含组件
-- [infinite-scroll](/patterns/infinite-scroll) — 使用模式
-- [optimistic-ui](/patterns/optimistic-ui) — 使用模式
+- [input](/components/input/) — 包含组件
+- [avatar](/components/avatar/) — 包含组件
+- [badge](/components/badge/) — 包含组件
+- [infinite-scroll](/patterns/infinite-scroll/) — 使用模式
+- [optimistic-ui](/patterns/optimistic-ui/) — 使用模式
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/chat.json` · 站点: /pages/chat
+JSON: `/api/concept/pages/chat.json` · 站点: /pages/chat/

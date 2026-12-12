@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [avatar](/components/avatar) — 包含组件
-- [tabs](/components/tabs) — 包含组件
-- [card](/components/card) — 包含组件
-- [button](/components/button) — 包含组件
-- [badge](/components/badge) — 包含组件
+- [avatar](/components/avatar/) — 包含组件
+- [tabs](/components/tabs/) — 包含组件
+- [card](/components/card/) — 包含组件
+- [button](/components/button/) — 包含组件
+- [badge](/components/badge/) — 包含组件
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/profile.json` · 站点: /pages/profile
+JSON: `/api/concept/pages/profile.json` · 站点: /pages/profile/

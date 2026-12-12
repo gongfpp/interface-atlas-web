@@ -73,13 +73,13 @@ alt 文本是图片的文本替代，tooltip 是指针悬停的补充说明—�
 
 ## 相关概念
 
-- [avatar](/components/avatar) — 搭配使用
-- [card](/components/card) — 搭配使用
-- [empty-state](/patterns/empty-state) — 搭配使用
+- [avatar](/components/avatar/) — 搭配使用
+- [card](/components/card/) — 搭配使用
+- [empty-state](/patterns/empty-state/) — 搭配使用
 
 ## 容易混淆
 
-- [tooltip](/components/tooltip) — tooltip 是悬停才出现的补充说明，替代文本是图片本身无障碍必需的文本替身。
+- [tooltip](/components/tooltip/) — tooltip 是悬停才出现的补充说明，替代文本是图片本身无障碍必需的文本替身。
 
 ## Sources
 
@@ -88,4 +88,4 @@ alt 文本是图片的文本替代，tooltip 是指针悬停的补充说明—�
 
 ---
 
-JSON: `/api/concept/a11y/alt-text.json` · 站点: /a11y/alt-text
+JSON: `/api/concept/a11y/alt-text.json` · 站点: /a11y/alt-text/

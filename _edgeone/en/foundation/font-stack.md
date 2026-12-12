@@ -71,9 +71,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [type-scale](/en/foundation/type-scale) — Used with
-- [line-height](/en/foundation/line-height) — Used with
-- [minimalism](/en/styles/minimalism) — Used with
+- [type-scale](/en/foundation/type-scale/) — Used with
+- [line-height](/en/foundation/line-height/) — Used with
+- [minimalism](/en/styles/minimalism/) — Used with
 
 ## Sources
 
@@ -83,4 +83,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/font-stack.json` · Site: /en/foundation/font-stack
+JSON: `/api/concept/foundation/font-stack.json` · Site: /en/foundation/font-stack/

@@ -82,17 +82,17 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [menu](/en/components/menu) — Similar
-- [popover](/en/components/popover) — Similar
-- [command-palette](/en/components/command-palette) — Alternative
-- [select](/en/components/select) — Similar
-- [modal](/en/components/modal) — Similar
+- [menu](/en/components/menu/) — Similar
+- [popover](/en/components/popover/) — Similar
+- [command-palette](/en/components/command-palette/) — Alternative
+- [select](/en/components/select/) — Similar
+- [modal](/en/components/modal/) — Similar
 
 ## Confusable
 
-- [menu](/en/components/menu) — Menu is just the popup list; Dropdown includes trigger and dismiss logic.
-- [select](/en/components/select) — Select collects form values; Dropdown runs commands.
-- [popover](/en/components/popover) — Popover content is free-form; a dropdown list is command items.
+- [menu](/en/components/menu/) — Menu is just the popup list; Dropdown includes trigger and dismiss logic.
+- [select](/en/components/select/) — Select collects form values; Dropdown runs commands.
+- [popover](/en/components/popover/) — Popover content is free-form; a dropdown list is command items.
 
 ## Applicable styles
 
@@ -105,4 +105,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/dropdown.json` · Site: /en/components/dropdown
+JSON: `/api/concept/components/dropdown.json` · Site: /en/components/dropdown/

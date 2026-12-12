@@ -62,9 +62,9 @@
 
 ## 相关概念
 
-- [avatar](/components/avatar) — 相似概念
-- [button](/components/button) — 相似概念
-- [card](/components/card) — 相似概念
+- [avatar](/components/avatar/) — 相似概念
+- [button](/components/button/) — 相似概念
+- [card](/components/card/) — 相似概念
 
 ## 可搭配的风格
 
@@ -77,4 +77,4 @@
 
 ---
 
-JSON: `/api/concept/components/badge.json` · 站点: /components/badge
+JSON: `/api/concept/components/badge.json` · 站点: /components/badge/

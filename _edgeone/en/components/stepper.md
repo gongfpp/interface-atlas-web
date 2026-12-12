@@ -56,15 +56,15 @@ Run existing checks and list changed files and validation results.
 
 ## Related
 
-- [progress-bar](/en/components/progress-bar) — Similar
-- [input](/en/components/input) — Similar
-- [button](/en/components/button) — Similar
+- [progress-bar](/en/components/progress-bar/) — Similar
+- [input](/en/components/input/) — Similar
+- [button](/en/components/button/) — Similar
 
 ## Confusable
 
-- [wizard](/en/patterns/wizard) — A wizard is the multi-step flow itself; a progress stepper is only its indicator.
-- [slider](/en/components/slider) — A slider picks along a continuum; an input stepper steps by a fixed delta.
-- [pagination](/en/components/pagination) — Pagination moves through data pages; a stepper advances task steps.
+- [wizard](/en/patterns/wizard/) — A wizard is the multi-step flow itself; a progress stepper is only its indicator.
+- [slider](/en/components/slider/) — A slider picks along a continuum; an input stepper steps by a fixed delta.
+- [pagination](/en/components/pagination/) — Pagination moves through data pages; a stepper advances task steps.
 
 ## Applicable styles
 
@@ -76,4 +76,4 @@ Run existing checks and list changed files and validation results.
 
 ---
 
-JSON: `/api/concept/components/stepper.json` · Site: /en/components/stepper
+JSON: `/api/concept/components/stepper.json` · Site: /en/components/stepper/

@@ -68,10 +68,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [table](/interface-atlas-web/en/components/table) — Alternative
-- [bento-grid](/interface-atlas-web/en/styles/bento-grid) — Used with
-- [hover-lift](/interface-atlas-web/en/motion/hover-lift) — Used with
-- [badge](/interface-atlas-web/en/components/badge) — Similar
+- [table](/interface-atlas-web/en/components/table/) — Alternative
+- [bento-grid](/interface-atlas-web/en/styles/bento-grid/) — Used with
+- [hover-lift](/interface-atlas-web/en/motion/hover-lift/) — Used with
+- [badge](/interface-atlas-web/en/components/badge/) — Similar
 
 ## Applicable styles
 
@@ -84,4 +84,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/card.json` · Site: /interface-atlas-web/en/components/card
+JSON: `/interface-atlas-web/api/concept/components/card.json` · Site: /interface-atlas-web/en/components/card/

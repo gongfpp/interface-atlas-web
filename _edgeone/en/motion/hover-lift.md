@@ -62,10 +62,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [press-feedback](/en/motion/press-feedback) — Similar
-- [hover-glow](/en/motion/hover-glow) — Alternative
-- [card](/en/components/card) — Applies to
-- [magnetic-button](/en/motion/magnetic-button) — Similar
+- [press-feedback](/en/motion/press-feedback/) — Similar
+- [hover-glow](/en/motion/hover-glow/) — Alternative
+- [card](/en/components/card/) — Applies to
+- [magnetic-button](/en/motion/magnetic-button/) — Similar
 
 ## Applicable styles
 
@@ -77,4 +77,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/hover-lift.json` · Site: /en/motion/hover-lift
+JSON: `/api/concept/motion/hover-lift.json` · Site: /en/motion/hover-lift/

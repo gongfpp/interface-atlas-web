@@ -66,11 +66,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [sidebar](/en/components/sidebar) — Contains
-- [breadcrumb](/en/components/breadcrumb) — Contains
-- [command-palette](/en/components/command-palette) — Contains
-- [tabs](/en/components/tabs) — Contains
-- [alert](/en/components/alert) — Contains
+- [sidebar](/en/components/sidebar/) — Contains
+- [breadcrumb](/en/components/breadcrumb/) — Contains
+- [command-palette](/en/components/command-palette/) — Contains
+- [tabs](/en/components/tabs/) — Contains
+- [alert](/en/components/alert/) — Contains
 
 ## Sources
 
@@ -79,4 +79,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/documentation.json` · Site: /en/pages/documentation
+JSON: `/api/concept/pages/documentation.json` · Site: /en/pages/documentation/

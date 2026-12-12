@@ -68,11 +68,11 @@ NEON://CITY 使用深夜蓝黑、青色实体细线与高对比等宽字。右�
 
 ## 相关概念
 
-- [y2k](/styles/y2k) — 相似概念
-- [retro-futurism](/styles/retro-futurism) — 相似概念
-- [neobrutalism](/styles/neobrutalism) — 相似概念
-- [input](/components/input) — 影响组件
-- [card](/components/card) — 影响组件
+- [y2k](/styles/y2k/) — 相似概念
+- [retro-futurism](/styles/retro-futurism/) — 相似概念
+- [neobrutalism](/styles/neobrutalism/) — 相似概念
+- [input](/components/input/) — 影响组件
+- [card](/components/card/) — 影响组件
 
 ## Sources
 
@@ -81,4 +81,4 @@ NEON://CITY 使用深夜蓝黑、青色实体细线与高对比等宽字。右�
 
 ---
 
-JSON: `/api/concept/styles/cyberpunk.json` · 站点: /styles/cyberpunk
+JSON: `/api/concept/styles/cyberpunk.json` · 站点: /styles/cyberpunk/

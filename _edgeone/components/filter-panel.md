@@ -63,10 +63,10 @@
 
 ## 相关概念
 
-- [search-filtering](/patterns/search-filtering) — 搭配使用
-- [checkbox](/components/checkbox) — 相似概念
-- [drawer](/components/drawer) — 相似概念
-- [search](/pages/search) — 搭配使用
+- [search-filtering](/patterns/search-filtering/) — 搭配使用
+- [checkbox](/components/checkbox/) — 相似概念
+- [drawer](/components/drawer/) — 相似概念
+- [search](/pages/search/) — 搭配使用
 
 ## 可搭配的风格
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/components/filter-panel.json` · 站点: /components/filter-panel
+JSON: `/api/concept/components/filter-panel.json` · 站点: /components/filter-panel/

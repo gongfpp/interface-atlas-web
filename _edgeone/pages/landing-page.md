@@ -67,11 +67,11 @@
 
 ## 相关概念
 
-- [navbar](/components/navbar) — 包含组件
-- [card](/components/card) — 包含组件
-- [scroll-reveal](/motion/scroll-reveal) — 搭配使用
-- [text-reveal](/motion/text-reveal) — 搭配使用
-- [hover-lift](/motion/hover-lift) — 搭配使用
+- [navbar](/components/navbar/) — 包含组件
+- [card](/components/card/) — 包含组件
+- [scroll-reveal](/motion/scroll-reveal/) — 搭配使用
+- [text-reveal](/motion/text-reveal/) — 搭配使用
+- [hover-lift](/motion/hover-lift/) — 搭配使用
 
 ## Sources
 
@@ -80,4 +80,4 @@
 
 ---
 
-JSON: `/api/concept/pages/landing-page.json` · 站点: /pages/landing-page
+JSON: `/api/concept/pages/landing-page.json` · 站点: /pages/landing-page/

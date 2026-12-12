@@ -63,10 +63,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [hover-lift](/en/motion/hover-lift) — Alternative
-- [press-feedback](/en/motion/press-feedback) — Similar
-- [button](/en/components/button) — Applies to
-- [glassmorphism](/en/styles/glassmorphism) — Used with
+- [hover-lift](/en/motion/hover-lift/) — Alternative
+- [press-feedback](/en/motion/press-feedback/) — Similar
+- [button](/en/components/button/) — Applies to
+- [glassmorphism](/en/styles/glassmorphism/) — Used with
 
 ## Sources
 
@@ -74,4 +74,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/motion/hover-glow.json` · Site: /en/motion/hover-glow
+JSON: `/api/concept/motion/hover-glow.json` · Site: /en/motion/hover-glow/

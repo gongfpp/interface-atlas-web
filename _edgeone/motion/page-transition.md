@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [drawer-slide](/motion/drawer-slide) — 相似概念
-- [modal](/components/modal) — 应用于
-- [tabs](/components/tabs) — 应用于
-- [toast-slide-in](/motion/toast-slide-in) — 相似概念
+- [drawer-slide](/motion/drawer-slide/) — 相似概念
+- [modal](/components/modal/) — 应用于
+- [tabs](/components/tabs/) — 应用于
+- [toast-slide-in](/motion/toast-slide-in/) — 相似概念
 
 ## Sources
 
@@ -68,4 +68,4 @@
 
 ---
 
-JSON: `/api/concept/motion/page-transition.json` · 站点: /motion/page-transition
+JSON: `/api/concept/motion/page-transition.json` · 站点: /motion/page-transition/

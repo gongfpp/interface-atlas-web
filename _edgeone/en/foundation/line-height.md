@@ -74,9 +74,9 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [type-scale](/en/foundation/type-scale) — Used with
-- [measure](/en/foundation/measure) — Used with
-- [font-stack](/en/foundation/font-stack) — Used with
+- [type-scale](/en/foundation/type-scale/) — Used with
+- [measure](/en/foundation/measure/) — Used with
+- [font-stack](/en/foundation/font-stack/) — Used with
 
 ## Sources
 
@@ -85,4 +85,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/foundation/line-height.json` · Site: /en/foundation/line-height
+JSON: `/api/concept/foundation/line-height.json` · Site: /en/foundation/line-height/

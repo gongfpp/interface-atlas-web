@@ -75,14 +75,14 @@ Run the existing project checks when done and list the modified files.
 
 ## Related
 
-- [accordion](/interface-atlas-web/en/components/accordion) — Alternative
-- [sidebar](/interface-atlas-web/en/components/sidebar) — Used with
-- [menu](/interface-atlas-web/en/components/menu) — Similar
+- [accordion](/interface-atlas-web/en/components/accordion/) — Alternative
+- [sidebar](/interface-atlas-web/en/components/sidebar/) — Used with
+- [menu](/interface-atlas-web/en/components/menu/) — Similar
 
 ## Confusable
 
-- [accordion](/interface-atlas-web/en/components/accordion) — Accordion opens sibling sections; tree-view expresses parent-child nesting at any depth
-- [menu](/interface-atlas-web/en/components/menu) — Menu issues commands and navigation; tree-view browses and selects hierarchical data
+- [accordion](/interface-atlas-web/en/components/accordion/) — Accordion opens sibling sections; tree-view expresses parent-child nesting at any depth
+- [menu](/interface-atlas-web/en/components/menu/) — Menu issues commands and navigation; tree-view browses and selects hierarchical data
 
 ## Applicable styles
 
@@ -96,4 +96,4 @@ Run the existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/components/tree-view.json` · Site: /interface-atlas-web/en/components/tree-view
+JSON: `/interface-atlas-web/api/concept/components/tree-view.json` · Site: /interface-atlas-web/en/components/tree-view/

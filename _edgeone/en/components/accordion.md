@@ -72,10 +72,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [accordion-expand](/en/motion/accordion-expand) — Used with
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Used with
-- [tabs](/en/components/tabs) — Similar
-- [dropdown](/en/components/dropdown) — Similar
+- [accordion-expand](/en/motion/accordion-expand/) — Used with
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Used with
+- [tabs](/en/components/tabs/) — Similar
+- [dropdown](/en/components/dropdown/) — Similar
 
 ## Applicable styles
 
@@ -88,4 +88,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/components/accordion.json` · Site: /en/components/accordion
+JSON: `/api/concept/components/accordion.json` · Site: /en/components/accordion/

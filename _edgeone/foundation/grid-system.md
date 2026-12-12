@@ -72,10 +72,10 @@
 
 ## 相关概念
 
-- [dashboard](/pages/dashboard) — 搭配使用
-- [landing-page](/pages/landing-page) — 搭配使用
-- [card](/components/card) — 搭配使用
-- [bento-grid](/styles/bento-grid) — 搭配使用
+- [dashboard](/pages/dashboard/) — 搭配使用
+- [landing-page](/pages/landing-page/) — 搭配使用
+- [card](/components/card/) — 搭配使用
+- [bento-grid](/styles/bento-grid/) — 搭配使用
 
 ## Sources
 
@@ -86,4 +86,4 @@
 
 ---
 
-JSON: `/api/concept/foundation/grid-system.json` · 站点: /foundation/grid-system
+JSON: `/api/concept/foundation/grid-system.json` · 站点: /foundation/grid-system/

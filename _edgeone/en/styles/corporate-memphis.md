@@ -68,16 +68,16 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ## Related
 
-- [flat-design](/en/styles/flat-design) — Similar
-- [memphis](/en/styles/memphis) — Alternative
-- [organic](/en/styles/organic) — Alternative
-- [empty-state](/en/patterns/empty-state) — Used with
-- [onboarding-tour](/en/patterns/onboarding-tour) — Used with
-- [card](/en/components/card) — Affects
+- [flat-design](/en/styles/flat-design/) — Similar
+- [memphis](/en/styles/memphis/) — Alternative
+- [organic](/en/styles/organic/) — Alternative
+- [empty-state](/en/patterns/empty-state/) — Used with
+- [onboarding-tour](/en/patterns/onboarding-tour/) — Used with
+- [card](/en/components/card/) — Affects
 
 ## Confusable
 
-- [memphis](/en/styles/memphis) — Corporate Memphis is post-2017 flat figure illustration; Memphis is the 1980s Milano dots-and-squiggles movement.
+- [memphis](/en/styles/memphis/) — Corporate Memphis is post-2017 flat figure illustration; Memphis is the 1980s Milano dots-and-squiggles movement.
 
 ## Sources
 
@@ -86,4 +86,4 @@ Use AtlasPage.astro, atlas-designs.ts, atlas-runtime.ts and atlas-pages.css. Kee
 
 ---
 
-JSON: `/api/concept/styles/corporate-memphis.json` · Site: /en/styles/corporate-memphis
+JSON: `/api/concept/styles/corporate-memphis.json` · Site: /en/styles/corporate-memphis/

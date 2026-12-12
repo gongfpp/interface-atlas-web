@@ -77,14 +77,14 @@ Run the project's existing checks when done and list the modified files.
 
 ## Related
 
-- [drawer](/en/components/drawer) — Alternative
-- [modal](/en/components/modal) — Alternative
-- [pull-to-refresh](/en/patterns/pull-to-refresh) — Used with
+- [drawer](/en/components/drawer/) — Alternative
+- [modal](/en/components/modal/) — Alternative
+- [pull-to-refresh](/en/patterns/pull-to-refresh/) — Used with
 
 ## Confusable
 
-- [drawer](/en/components/drawer) — A drawer slides from a side edge; a bottom sheet only rises from the bottom.
-- [modal](/en/components/modal) — A modal sits centered and demands a decision; a bottom sheet hugs the bottom and swipes away.
+- [drawer](/en/components/drawer/) — A drawer slides from a side edge; a bottom sheet only rises from the bottom.
+- [modal](/en/components/modal/) — A modal sits centered and demands a decision; a bottom sheet hugs the bottom and swipes away.
 
 ## Applicable styles
 
@@ -98,4 +98,4 @@ Run the project's existing checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/components/bottom-sheet.json` · Site: /en/components/bottom-sheet
+JSON: `/api/concept/components/bottom-sheet.json` · Site: /en/components/bottom-sheet/

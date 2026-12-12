@@ -57,11 +57,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [toast](/en/components/toast) — Used with
-- [optimistic-ui](/en/patterns/optimistic-ui) — Similar
-- [modal](/en/components/modal) — Used with
-- [empty-state](/en/patterns/empty-state) — Similar
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Similar
+- [toast](/en/components/toast/) — Used with
+- [optimistic-ui](/en/patterns/optimistic-ui/) — Similar
+- [modal](/en/components/modal/) — Used with
+- [empty-state](/en/patterns/empty-state/) — Similar
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Similar
 
 ## Applicable styles
 
@@ -74,4 +74,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/undo-action.json` · Site: /en/patterns/undo-action
+JSON: `/api/concept/patterns/undo-action.json` · Site: /en/patterns/undo-action/

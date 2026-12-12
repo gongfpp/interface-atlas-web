@@ -67,11 +67,11 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [navbar](/interface-atlas-web/en/components/navbar) — Contains
-- [card](/interface-atlas-web/en/components/card) — Contains
-- [scroll-reveal](/interface-atlas-web/en/motion/scroll-reveal) — Used with
-- [text-reveal](/interface-atlas-web/en/motion/text-reveal) — Used with
-- [hover-lift](/interface-atlas-web/en/motion/hover-lift) — Used with
+- [navbar](/interface-atlas-web/en/components/navbar/) — Contains
+- [card](/interface-atlas-web/en/components/card/) — Contains
+- [scroll-reveal](/interface-atlas-web/en/motion/scroll-reveal/) — Used with
+- [text-reveal](/interface-atlas-web/en/motion/text-reveal/) — Used with
+- [hover-lift](/interface-atlas-web/en/motion/hover-lift/) — Used with
 
 ## Sources
 
@@ -80,4 +80,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/interface-atlas-web/api/concept/pages/landing-page.json` · Site: /interface-atlas-web/en/pages/landing-page
+JSON: `/interface-atlas-web/api/concept/pages/landing-page.json` · Site: /interface-atlas-web/en/pages/landing-page/

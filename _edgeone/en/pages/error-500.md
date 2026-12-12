@@ -65,10 +65,10 @@ Run existing checks when done and list modified files.
 
 ## Related
 
-- [error-404](/en/pages/error-404) — Similar
-- [button](/en/components/button) — Contains
-- [alert](/en/components/alert) — Contains
-- [empty-state](/en/patterns/empty-state) — Uses pattern
+- [error-404](/en/pages/error-404/) — Similar
+- [button](/en/components/button/) — Contains
+- [alert](/en/components/alert/) — Contains
+- [empty-state](/en/patterns/empty-state/) — Uses pattern
 
 ## Sources
 
@@ -77,4 +77,4 @@ Run existing checks when done and list modified files.
 
 ---
 
-JSON: `/api/concept/pages/error-500.json` · Site: /en/pages/error-500
+JSON: `/api/concept/pages/error-500.json` · Site: /en/pages/error-500/

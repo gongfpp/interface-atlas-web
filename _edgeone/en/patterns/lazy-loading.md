@@ -57,11 +57,11 @@ Run existing project checks when done and list the modified files.
 
 ## Related
 
-- [infinite-scroll](/en/patterns/infinite-scroll) — Similar
-- [skeleton-loading](/en/patterns/skeleton-loading) — Similar
-- [progressive-disclosure](/en/patterns/progressive-disclosure) — Similar
-- [empty-state](/en/patterns/empty-state) — Similar
-- [pagination](/en/components/pagination) — Used with
+- [infinite-scroll](/en/patterns/infinite-scroll/) — Similar
+- [skeleton-loading](/en/patterns/skeleton-loading/) — Similar
+- [progressive-disclosure](/en/patterns/progressive-disclosure/) — Similar
+- [empty-state](/en/patterns/empty-state/) — Similar
+- [pagination](/en/components/pagination/) — Used with
 
 ## Applicable styles
 
@@ -74,4 +74,4 @@ Run existing project checks when done and list the modified files.
 
 ---
 
-JSON: `/api/concept/patterns/lazy-loading.json` · Site: /en/patterns/lazy-loading
+JSON: `/api/concept/patterns/lazy-loading.json` · Site: /en/patterns/lazy-loading/

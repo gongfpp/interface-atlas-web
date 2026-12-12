@@ -66,11 +66,11 @@
 
 ## 相关概念
 
-- [sidebar](/components/sidebar) — 包含组件
-- [breadcrumb](/components/breadcrumb) — 包含组件
-- [command-palette](/components/command-palette) — 包含组件
-- [tabs](/components/tabs) — 包含组件
-- [alert](/components/alert) — 包含组件
+- [sidebar](/components/sidebar/) — 包含组件
+- [breadcrumb](/components/breadcrumb/) — 包含组件
+- [command-palette](/components/command-palette/) — 包含组件
+- [tabs](/components/tabs/) — 包含组件
+- [alert](/components/alert/) — 包含组件
 
 ## Sources
 
@@ -79,4 +79,4 @@
 
 ---
 
-JSON: `/api/concept/pages/documentation.json` · 站点: /pages/documentation
+JSON: `/api/concept/pages/documentation.json` · 站点: /pages/documentation/

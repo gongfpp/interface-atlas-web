@@ -57,10 +57,10 @@
 
 ## 相关概念
 
-- [drawer](/components/drawer) — 应用于
-- [modal](/components/modal) — 应用于
-- [sidebar](/components/sidebar) — 应用于
-- [popover](/components/popover) — 应用于
+- [drawer](/components/drawer/) — 应用于
+- [modal](/components/modal/) — 应用于
+- [sidebar](/components/sidebar/) — 应用于
+- [popover](/components/popover/) — 应用于
 
 ## Sources
 
@@ -68,4 +68,4 @@
 
 ---
 
-JSON: `/api/concept/motion/drawer-slide.json` · 站点: /motion/drawer-slide
+JSON: `/api/concept/motion/drawer-slide.json` · 站点: /motion/drawer-slide/
