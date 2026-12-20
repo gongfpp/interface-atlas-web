@@ -2,7 +2,7 @@
 
 > Motion · `id: hover-glow`
 
-On hover, a soft glow blooms around the element's edges — an outer box-shadow or radial gradient tinted with the brand accent. Unlike a shadow's physical lift, glow signals energy and interactivity; common on dark UIs, gaming products and neon-style buttons.
+A hover glow lights up the edges of a button under the pointer. On a dark page, it can highlight the target while keeping the button in place.
 
 **Aliases:** 悬浮发光 · hover 发光 · 按钮发光 · 鼠标放上去发光 · 边缘光晕 · glow effect
 

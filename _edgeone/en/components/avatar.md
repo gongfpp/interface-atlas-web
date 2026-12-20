@@ -2,7 +2,7 @@
 
 > Components · `id: avatar`
 
-A small round or rounded-square image representing a user or organisation: photo, initials or an icon placeholder. Appears with names in navs, comments and member lists; can carry a status dot or stack several people together.
+An avatar is a small image that identifies a person or team. In a member list, initials can replace a missing photo and a dot can show availability.
 
 **Aliases:** 头像 · 用户头像 · 圆形头像 · 人员头像 · 账号图片 · 首字母头像 · 名字前面的小圆图
 

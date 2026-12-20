@@ -2,7 +2,7 @@
 
 > Motion · `id: parallax`
 
-On scroll, layers move at different speeds — background slower, foreground faster — and the velocity gap reads as depth. The cheapest way to fake 3D in 2D; a staple of hero sections and scrollytelling.
+Parallax scrolling creates depth by moving layers at different speeds. In a hero illustration, let the background move more slowly than the foreground.
 
 **Aliases:** 视差滚动 · 背景慢速滚动 · 分层滚动 · 视差效果
 

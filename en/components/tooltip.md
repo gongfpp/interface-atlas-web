@@ -2,7 +2,7 @@
 
 > Components · `id: tooltip`
 
-A small text bubble that appears briefly on hover, explaining icon buttons, abbreviations or truncated text. Purely informational and non-interactive, it disappears on mouse leave; usually shows after a ~300ms delay to avoid flicker while moving across the screen.
+A tooltip labels a control on hover or keyboard focus. Use it for an icon button, and choose a popover if the explanation needs links or buttons.
 
 **Aliases:** 提示气泡 · 悬浮提示 · 气泡提示 · 悬停提示 · 小黑框提示 · title 提示 · 鼠标放上去显示的小提示
 

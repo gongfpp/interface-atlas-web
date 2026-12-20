@@ -2,7 +2,7 @@
 
 > Motion · `id: ripple`
 
-A translucent circle expands from the exact tap point and fades out, visualising where the press landed. Material Design's signature press feedback — it gives clicks a physical sense, like a stone dropped on water.
+A ripple spreads from the point of contact and fades to show where a tap landed. On a wide button or list row, it pinpoints the touch location.
 
 **Aliases:** 水波纹 · 点击涟漪 · 波纹扩散 · material 点击效果 · 涟漪动画
 

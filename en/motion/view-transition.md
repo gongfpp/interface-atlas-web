@@ -2,7 +2,7 @@
 
 > Motion · `id: view-transition`
 
-A browser-native transition between page states via the View Transitions API: the old view fades out, the new one fades in, and key elements can morph as shared targets. It hides the jump inside continuous spatial narrative so "a new screen" reads as "one step over" rather than a hard cut.
+A view transition connects two screen states with a fade or slide. A list can crossfade into a detail view without animating an individual card.
 
 **Aliases:** 视图过渡 · 页面过渡动画 · 切换动画 · 换页过渡 · view transition · view transitions api
 

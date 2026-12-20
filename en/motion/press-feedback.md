@@ -2,7 +2,7 @@
 
 > Motion · `id: press-feedback`
 
-When users press a clickable element it scales down slightly (typically 0.95–0.98) and springs back on release. A few tens of milliseconds that make a UI feel like physical buttons instead of flat web pages.
+Press feedback briefly shrinks or lowers a button until release. On a submit button, show the outcome separately so a press cannot imply success.
 
 **Aliases:** 点击反馈 · 按钮缩一下 · 按下缩放 · 按压缩小 · tap feedback · active scale
 

@@ -2,7 +2,7 @@
 
 > Components · `id: radio`
 
-A set of circular buttons for mutually exclusive options — exactly one selected per group, never unset. The core contrast with checkboxes is single versus multi selection; the dot fills with animation on select, and with 2–5 options a visible radio group beats a dropdown.
+Radio buttons show mutually exclusive choices together. With only a few plans, users can compare prices and features without opening a dropdown.
 
 **Aliases:** 单选框 · 单选按钮 · radio 按钮 · 圆形单选 · 单选项 · 单选选择器
 

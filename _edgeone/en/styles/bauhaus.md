@@ -2,7 +2,7 @@
 
 > Styles · `id: bauhaus`
 
-A visual language of playing composition with geometry: circle, triangle and square in primary red, yellow and blue plus black, asymmetric yet balanced. Decoration obeys function — every plane and line carries structure, and a poster reads as a study in geometric relations.
+Bauhaus design balances circles, triangles and squares in bold primary colors. On an exhibition poster, blocks of color group related details.
 
 **Aliases:** 包豪斯 · 包豪斯风格 · 几何构成主义 · 红黄蓝几何风 · 原色几何设计 · 圆三角方构成 · Bauhaus Design · Geometric Abstraction
 

@@ -2,7 +2,7 @@
 
 > Components · `id: popover`
 
-A non-modal layer that pops up beside its trigger on click, carrying medium-complex content such as text, a mini-form or a date picker. No backdrop and no blocking of the rest of the page; clicking outside or pressing Esc closes it.
+A popover opens beside a control and can hold text and actions. Put one next to a metric so readers can check its formula without leaving the table.
 
 **Aliases:** 气泡卡片 · 弹出卡片 · 浮层 · 气泡框 · 弹出面板 · 点击弹出的小卡片 · 帮助气泡
 

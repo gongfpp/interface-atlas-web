@@ -2,7 +2,7 @@
 
 > Styles · `id: art-deco`
 
-A decorative visual language built from geometry, symmetry, radiating lines and stepped forms. A contemporary web interpretation often pairs dark surfaces with metallic hairlines and display typography. Concentrate decoration in headings, frames and key visuals while keeping body text, forms and navigation straightforward.
+Art Deco pairs symmetry with sunbursts and stepped outlines. On a jazz invitation, fine metallic lines frame the title and leave dates easy to read.
 
 **Aliases:** 盖茨比风格 · 黑金几何风 · 对称奢华风 · deco
 

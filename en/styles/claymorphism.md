@@ -2,7 +2,7 @@
 
 > Styles · `id: claymorphism`
 
-A visual language that molds controls from soft clay: generous radii on pastel grounds, with a double shadow — an inner concave plus an outer inflated drop — so elements feel like air-puffed clay: round, plump, squishable. A tactile middle ground between neumorphism and 3D cartoon.
+Claymorphism uses rounded corners and layered shadows to make buttons look like soft clay. Its plump forms stand out more than neumorphic relief.
 
 **Aliases:** 黏土风 · 黏土拟物 · 软糖质感设计 · 膨胀立体卡片 · 3D黏土按钮 · 橡皮泥风格 · Clay 3D · Puffy UI
 

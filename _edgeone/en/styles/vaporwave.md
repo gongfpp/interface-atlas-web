@@ -2,7 +2,7 @@
 
 > Styles · `id: vaporwave`
 
-Neon pink-cyan-purple, a perspective grid horizon, retro 3D chrome type and palm silhouettes as consumer-nostalgia look. It collages 80s-90s mall culture, early CGI and signal glitch — sweet, hazy, hollowly optimistic.
+Vaporwave combines neon pastels, chrome type and perspective grids to evoke early computer graphics. Palm silhouettes give album art a dreamy retro feel.
 
 **Aliases:** 蒸汽波 · 蒸汽波风格 · 粉紫蓝复古未来 · 霓虹网格地平线 · 80年代商场美学 · vaporwave · synthwave UI · retro mall aesthetic
 

@@ -2,7 +2,7 @@
 
 > Components · `id: accordion`
 
-A vertical list of collapsible sections: clicking a header expands its content and clicking again collapses it, either exclusively (one open at a time) or independently. Packs grouped content into limited space for on-demand expansion.
+An accordion stacks sections under headings that open and close in place. An FAQ can show one answer at a time or keep several open for comparison.
 
 **Aliases:** 手风琴 · 折叠面板 · 折叠菜单 · 展开收起 · 可折叠区块 · FAQ 折叠列表 · 点标题展开的那种列表
 

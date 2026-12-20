@@ -2,7 +2,7 @@
 
 > Styles · `id: memphis`
 
-The postmodern anti-functionalist language: squiggles, dots, zigzags and confetti spots in saturated clashing colors with bold black outlines, deliberately breaking grids and order. It embraces the cheap and the festive — happily ugly against modernist good taste.
+Memphis design mixes dots, squiggles and clashing colors with bold outlines. Unlike Bauhaus geometry, its playful patterns often break the grid.
 
 **Aliases:** 孟菲斯风格 · 孟菲斯设计 · 八十年代波普风 · 波点波浪线装饰风 · 彩色几何涂鸦风 · 水磨石撞色风 · Memphis Milano · Postmodern Pop
 

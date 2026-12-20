@@ -2,7 +2,7 @@
 
 > Motion · `id: drawer-slide`
 
-A panel slides in from a screen edge — usually right or bottom — over a scrim, like pulling out a drawer. Direction carries the spatial metaphor: entering from the edge marks it as a temporary layer, and it exits back the same way, keeping the mental model intact.
+A drawer slides in from a screen edge and retreats the same way. A filter panel can enter from the right or bottom while the page stays visible behind it.
 
 **Aliases:** 抽屉滑入 · 侧滑面板 · 侧边栏滑出 · 底部抽屉 · 滑出层
 

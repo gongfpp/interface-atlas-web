@@ -2,7 +2,7 @@
 
 > Styles · `id: cyberpunk`
 
-"High tech, low life" as a visual language: neon cyan and magenta edges cut through a near-black ground, monospace type and terminal glyphs run throughout, and scanlines plus glitch offsets suggest overloaded systems. Light is sliced out of darkness — the screen feels hijacked.
+Cyberpunk UI pairs neon cyan and magenta with dark, angular panels and scan lines. In a game menu, a glowing edge can mark the selected action.
 
 **Aliases:** 赛博朋克 · 赛博风格 · 霓虹故障风 · 黑底荧光紫青 · 数字废土风 · 黑客终端风 · Cyberpunk UI · Neon Glitch
 

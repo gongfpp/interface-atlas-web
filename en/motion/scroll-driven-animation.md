@@ -2,7 +2,7 @@
 
 > Motion · `id: scroll-driven-animation`
 
-Animation progress is tied to scroll position rather than time: scrub to where you want, even backwards. It powers scroll-linked progress bars, scroll-unfurled storytelling and parallax layers. Unlike scroll reveal it does not play once after a trigger — scroll position scrubs the timeline.
+Scroll-driven animation ties progress to scroll position. A reading bar shrinks as you scroll back up, while a scroll reveal can play on its own.
 
 **Aliases:** 滚动驱动动画 · 滚动动画 · 随滚动动 · 滑到哪动到哪 · scroll animation · scroll-driven · scroll-linked animation
 

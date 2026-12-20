@@ -1,0 +1,1 @@
+import{t as e}from"./gallery-copy.CGJ0qczc.js";e();

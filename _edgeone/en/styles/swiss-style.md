@@ -2,7 +2,7 @@
 
 > Styles · `id: swiss-style`
 
-A visual language of objective grids and typography: strict mathematical grids, sans-serif faces, flush-left setting, black and white plus one accent (classically red). Order comes from whitespace and type scale. Decoration is noise; the goal is information read along the shortest path.
+Swiss design uses grids, left-aligned sans serif type and white space to guide reading. On a schedule, a red accent can highlight key dates.
 
 **Aliases:** 瑞士风格 · 瑞士平面设计 · 国际主义排版风格 · 网格排版风格 · 黑白红海报风 · Helvetica风格 · International Typographic Style · Swiss Design
 

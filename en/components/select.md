@@ -2,7 +2,7 @@
 
 > Components · `id: select`
 
-A collapsed single-line control holding a set of mutually exclusive options; expanding the panel reveals them and the chosen value stays on the trigger. More space-efficient than radios, suited to more than 5 options; the panel can scroll, group or search, and picking one closes it.
+A select shows the current value in a compact field and opens a list of choices. For time zones, it saves space compared with a row of radio buttons.
 
 **Aliases:** 下拉选择 · 下拉框 · 选择器 · 下拉列表 · 下拉选项框 · select 下拉
 

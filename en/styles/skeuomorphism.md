@@ -2,7 +2,7 @@
 
 > Styles · `id: skeuomorphism`
 
-A visual language that borrows real-world materials and physical forms for digital controls: leather stitching, wood grain, brushed metal, glass gloss. Buttons look pressable, switches look like levers — highlights, shadows and bevels make "what it looks like" teach "how it works".
+Skeuomorphism borrows real materials and shapes to suggest how controls work. A beveled button with a glossy rim invites a press like a physical key.
 
 **Aliases:** 拟物化 · 拟物风格 · 仿真质感设计 · 苹果早期那种真皮缝线效果 · 带纹理立体感的老式UI · 皮革木纹质感界面 · Realistic UI · Skeuomorphic Design
 

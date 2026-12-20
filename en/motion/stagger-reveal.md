@@ -2,7 +2,7 @@
 
 > Motion · `id: stagger-reveal`
 
-Instead of appearing at once, a group of items enters one after another at a fixed interval — like roll call. A 40–120ms gap lets a list wake up in order: livelier than a single fade, less impatient than true sequential loading.
+A staggered reveal starts each item a little later than the last. Task cards can fade in one by one even when all the data is already available.
 
 **Aliases:** 逐项浮现 · 列表交错出现 · 依次淡入 · 逐个加载出现 · 瀑布式出现
 

@@ -2,7 +2,7 @@
 
 > Motion · `id: scroll-reveal`
 
-Elements stay hidden until they enter the viewport, then play a fade, rise or slide-in — once. It replaces "dump everything at once" with content revealed at the pace of reading, giving long pages a sense of order. Usually triggered by IntersectionObserver.
+A scroll reveal starts when content enters the viewport. A heading, description and button can fade in one after another even if scrolling stops.
 
 **Aliases:** 滚动显现 · 滚动淡入 · 进入视口动画 · 滑到那里才出现 · 滚动出现 · scroll into view animation
 

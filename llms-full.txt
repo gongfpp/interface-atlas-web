@@ -1,11 +1,17 @@
 # Interface Atlas — Full Catalog
 
-> 165 concepts. Per-concept JSON at /api/concept/<type>/<id>.json · Markdown at /<type>/<id>.md
+> 165 concepts. [JSON catalog](https://gongfpp.github.io/interface-atlas-web/api/terms.json) · [Index](https://gongfpp.github.io/interface-atlas-web/llms.txt)
+
+## Start by intent / 按任务查阅
+
+- 实现玻璃拟态 / Build glassmorphism with a fallback: [HTML](https://gongfpp.github.io/interface-atlas-web/styles/glassmorphism/), [中文 Markdown](https://gongfpp.github.io/interface-atlas-web/styles/glassmorphism.md), [English Markdown](https://gongfpp.github.io/interface-atlas-web/en/styles/glassmorphism.md)
+- 选择模态框、抽屉或弹出层 / Choose a modal, drawer, or popover: [HTML comparison](https://gongfpp.github.io/interface-atlas-web/compare/navigation-overlay/), [English modal Markdown](https://gongfpp.github.io/interface-atlas-web/en/components/modal.md)
+- 试用按钮动效 / Try interactive button effects: [中文 HTML](https://gongfpp.github.io/interface-atlas-web/motion/buttons/), [English HTML](https://gongfpp.github.io/interface-atlas-web/en/motion/buttons/)
 
 ## a11y/alt-text — Alt Text / 替代文本
 
 - Type: a11y · Aliases: 替代文本 · 图片描述 · 图说 · alt 文本 · 图片替代文本 · alt text
-- Page: /interface-atlas-web/a11y/alt-text · JSON: /interface-atlas-web/api/concept/a11y/alt-text.json · MD: /interface-atlas-web/a11y/alt-text.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/a11y/alt-text/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/a11y/alt-text.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/a11y/alt-text.md)
 
 **What / 这是什么:** 给图片写一句文本替代：信息图传达同样的信息，装饰图写空 alt 让读屏跳过，功能图描述动作而非画面。读屏用户、图片加载失败的用户和搜索引擎都靠这句话理解图在说什么。
 
@@ -32,7 +38,7 @@
 ## a11y/aria-live — ARIA Live Region / 实时区域
 
 - Type: a11y · Aliases: 实时区域 · 实时播报 · 播报区域 · 读屏播报 · aria-live · live region
-- Page: /interface-atlas-web/a11y/aria-live · JSON: /interface-atlas-web/api/concept/a11y/aria-live.json · MD: /interface-atlas-web/a11y/aria-live.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/a11y/aria-live/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/a11y/aria-live.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/a11y/aria-live.md)
 
 **What / 这是什么:** 在页面上预留一块播报区，内容动态更新时把消息念给屏幕阅读器，而不移动焦点。保存成功、筛选结果数、异步校验这类「看得见变了但焦点没动」的信息，读屏用户不靠它就会漏掉。
 
@@ -59,7 +65,7 @@
 ## a11y/focus-ring — Focus Ring / 焦点环
 
 - Type: a11y · Aliases: 焦点环 · 键盘焦点框 · 键盘框 · 蓝框 · 聚焦框 · focus outline · focus ring
-- Page: /interface-atlas-web/a11y/focus-ring · JSON: /interface-atlas-web/api/concept/a11y/focus-ring.json · MD: /interface-atlas-web/a11y/focus-ring.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/a11y/focus-ring/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/a11y/focus-ring.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/a11y/focus-ring.md)
 
 **What / 这是什么:** 用可见轮廓标记当前键盘焦点位置，让用户知道下一个按键会落在哪里。鼠标点击往往不需要它，但键盘与辅助技术用户必须始终看见焦点在哪，否则只能盲操作。通常用 :focus-visible 控制——键盘聚焦才显示，鼠标点击不打扰。
 
@@ -86,7 +92,7 @@
 ## a11y/keyboard-navigation — Keyboard Navigation / 键盘导航
 
 - Type: a11y · Aliases: 键盘导航 · 键盘操作 · 键盘可达 · tab 顺序 · 不用鼠标操作 · keyboard nav
-- Page: /interface-atlas-web/a11y/keyboard-navigation · JSON: /interface-atlas-web/api/concept/a11y/keyboard-navigation.json · MD: /interface-atlas-web/a11y/keyboard-navigation.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/a11y/keyboard-navigation/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/a11y/keyboard-navigation.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/a11y/keyboard-navigation.md)
 
 **What / 这是什么:** 让所有功能都能只用键盘完成：Tab/Shift+Tab 按合理顺序移动焦点，复合组件内用方向键漫游并配 roving tabindex，Escape 关闭浮层并归还焦点。这是焦点环之外的一整套焦点秩序，规则写在 ARIA APG 里。
 
@@ -113,7 +119,7 @@
 ## a11y/reduced-motion — Reduced Motion / 减弱动效
 
 - Type: a11y · Aliases: 减弱动效 · 减弱动态效果 · 减少动画 · 动效降级 · 关掉动画 · reduced motion
-- Page: /interface-atlas-web/a11y/reduced-motion · JSON: /interface-atlas-web/api/concept/a11y/reduced-motion.json · MD: /interface-atlas-web/a11y/reduced-motion.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/a11y/reduced-motion/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/a11y/reduced-motion.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/a11y/reduced-motion.md)
 
 **What / 这是什么:** 尊重系统「减弱动态效果」偏好，把大幅位移、缩放、视差动画降级为淡入甚至直接呈现。前庭敏感的用户会被大幅动效诱发眩晕恶心，这不是审美偏好而是健康风险；WCAG 2.3.3 要求非必要动画可被关闭。
 
@@ -140,7 +146,7 @@
 ## a11y/skip-link — Skip Link / 跳过链接
 
 - Type: a11y · Aliases: 跳过导航 · 跳到主内容 · 跳过链接 · 一键跳正文 · skip nav · skip navigation
-- Page: /interface-atlas-web/a11y/skip-link · JSON: /interface-atlas-web/api/concept/a11y/skip-link.json · MD: /interface-atlas-web/a11y/skip-link.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/a11y/skip-link/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/a11y/skip-link.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/a11y/skip-link.md)
 
 **What / 这是什么:** 页面第一个可聚焦元素，通常是视觉上隐藏的链接；键盘用户按下第一个 Tab 就能看见它，激活后直接跳到主内容区，不必逐个穿过顶部导航链接。长导航站点的必备逃生口，WCAG 称之为「跳过区块」。
 
@@ -167,11 +173,11 @@
 ## components/accordion — Accordion / 手风琴
 
 - Type: components · Aliases: 手风琴 · 折叠面板 · 折叠菜单 · 展开收起 · 可折叠区块 · FAQ 折叠列表 · 点标题展开的那种列表
-- Page: /interface-atlas-web/components/accordion · JSON: /interface-atlas-web/api/concept/components/accordion.json · MD: /interface-atlas-web/components/accordion.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/accordion/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/accordion.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/accordion.md)
 
-**What / 这是什么:** 由多个可折叠区块组成的垂直列表：点击标题展开内容、再点收起，可互斥（同时只开一项） 也可多开。用于在有限空间里收纳成组内容，让用户按需展开。
+**What / 这是什么:** 手风琴把一组内容叠成纵向列表，点击每项标题就能在原处展开或收起详情。常见问题页可以只展开当前问题，也可以允许同时打开多条答案，方便读者来回对照。
 
-**What (en):** A vertical list of collapsible sections: clicking a header expands its content and clicking again collapses it, either exclusively (one open at a time) or independently. Packs grouped content into limited space for on-demand expansion.
+**What (en):** An accordion stacks sections under headings that open and close in place. An FAQ can show one answer at a time or keep several open for comparison.
 
 **When to use:** FAQ、帮助中心的分组问题；设置页分组长表单（高级选项默认收起）；移动端长内容分期呈现
 
@@ -195,7 +201,7 @@
 ## components/alert — Alert / 警告提示
 
 - Type: components · Aliases: 警告条 · 提示横幅 · 警告框 · 通知横幅 · 错误提示条 · 页面顶部提示 · 表单提交后的错误提示
-- Page: /interface-atlas-web/components/alert · JSON: /interface-atlas-web/api/concept/components/alert.json · MD: /interface-atlas-web/components/alert.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/alert/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/alert.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/alert.md)
 
 **What / 这是什么:** 嵌在页面流内、带状态色底色的横条，用于必须被看见的消息：错误、警告、重要通知。 它占据文档流而不是覆盖内容，通常常驻直到问题被处理或用户手动关闭。
 
@@ -224,11 +230,11 @@
 ## components/avatar — Avatar / 头像
 
 - Type: components · Aliases: 头像 · 用户头像 · 圆形头像 · 人员头像 · 账号图片 · 首字母头像 · 名字前面的小圆图
-- Page: /interface-atlas-web/components/avatar · JSON: /interface-atlas-web/api/concept/components/avatar.json · MD: /interface-atlas-web/components/avatar.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/avatar/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/avatar.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/avatar.md)
 
-**What / 这是什么:** 以圆形或圆角方形小图代表用户或组织：照片、姓名首字母或图标占位。 常与姓名一起出现在导航、评论与成员列表，可附在线状态点或多人叠加。
+**What / 这是什么:** 头像是代表用户或组织的小图，帮助读者在成员列表或评论里快速认出同一个人。没有照片时可以用姓名首字母占位，旁边的状态点则用来区分在线、忙碌和离线。
 
-**What (en):** A small round or rounded-square image representing a user or organisation: photo, initials or an icon placeholder. Appears with names in navs, comments and member lists; can carry a status dot or stack several people together.
+**What (en):** An avatar is a small image that identifies a person or team. In a member list, initials can replace a missing photo and a dot can show availability.
 
 **When to use:** 用户身份的稳定视觉锚点（导航、评论、成员）；无图时用姓名首字母 + 品牌底色兜底；群组、多负责人场景做叠加展示
 
@@ -253,7 +259,7 @@
 ## components/badge — Badge / 徽标
 
 - Type: components · Aliases: 徽章 · 小红点 · 角标 · 状态标签 · 计数气泡 · 数字角标 · 图标右上角的小圆点
-- Page: /interface-atlas-web/components/badge · JSON: /interface-atlas-web/api/concept/components/badge.json · MD: /interface-atlas-web/components/badge.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/badge/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/badge.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/badge.md)
 
 **What / 这是什么:** 附着在元素角落或行内的小型状态标记：圆点、数字计数或短文字标签。用于表达未读数量、 状态（新、已废弃）或分类；不参与交互，视觉上从属于宿主元素。
 
@@ -282,7 +288,7 @@
 ## components/bottom-sheet — Bottom Sheet / 底部抽屉
 
 - Type: components · Aliases: 底部抽屉 · 底部面板 · 上拉面板 · 手机底部弹出来的面板 · 底部弹层 · bottom sheet · action sheet
-- Page: /interface-atlas-web/components/bottom-sheet · JSON: /interface-atlas-web/api/concept/components/bottom-sheet.json · MD: /interface-atlas-web/components/bottom-sheet.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/bottom-sheet/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/bottom-sheet.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/bottom-sheet.md)
 
 **What / 这是什么:** 从屏幕底边升起、覆盖在当前页面之上的面板，顶部有抓手可供拖动或下滑关闭。打断程度介于模态框与 气泡卡片之间：有遮罩但拇指可及、可下滑快速收起。是移动端承接筛选、分享、短表单的默认容器， 桌面端应改用侧边抽屉或居中对话框。
 
@@ -306,7 +312,7 @@
 ## components/breadcrumb — Breadcrumb / 面包屑
 
 - Type: components · Aliases: 面包屑导航 · 路径导航 · 层级路径 · 位置导航 · 首页大于分类那种路径 · 网站路径条 · trail
-- Page: /interface-atlas-web/components/breadcrumb · JSON: /interface-atlas-web/api/concept/components/breadcrumb.json · MD: /interface-atlas-web/components/breadcrumb.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/breadcrumb/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/breadcrumb.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/breadcrumb.md)
 
 **What / 这是什么:** 用"首页 / 分类 / 子类 / 当前页"的层级路径表示用户在信息架构中所处的位置： 每个上级都可点击跳回，末项为当前页不可点。这是防止用户迷路成本最低的手段， 命名源自童话中沿途撒下用来标记归路的面包屑。常置于页面标题上方。
 
@@ -334,7 +340,7 @@
 ## components/button — Button / 按钮
 
 - Type: components · Aliases: 按钮 · 按键 · 点击按钮 · 主按钮 · 提交按钮 · CTA 按钮
-- Page: /interface-atlas-web/components/button · JSON: /interface-atlas-web/api/concept/components/button.json · MD: /interface-atlas-web/components/button.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/button/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/button.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/button.md)
 
 **What / 这是什么:** 用可点击的色块触发一个明确的动作，是界面中最基础的操作入口。 通过填充、描边、幽灵等视觉层级区分主次操作，按压时有即时的下沉反馈， 繁忙时进入加载态并禁用点击，防止重复提交。
 
@@ -362,7 +368,7 @@
 ## components/card — Card / 卡片
 
 - Type: components · Aliases: 卡片 · 卡片容器 · 信息卡 · 内容卡片 · 卡片式布局 · 商品卡片 · 一块一块的内容板
-- Page: /interface-atlas-web/components/card · JSON: /interface-atlas-web/api/concept/components/card.json · MD: /interface-atlas-web/components/card.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/card/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/card.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/card.md)
 
 **What / 这是什么:** 用圆角边框或底色围出一块自包含内容的矩形容器，一块卡片聚合一组相关信息： 封面图、标题、摘要与操作。是内容流、仪表盘与电商列表的通用显示单元。
 
@@ -390,7 +396,7 @@
 ## components/carousel — Carousel / 轮播
 
 - Type: components · Aliases: 轮播 · 图片轮播 · 轮播图 · banner 切换 · 跑马灯切换 · carousel · slider gallery
-- Page: /interface-atlas-web/components/carousel · JSON: /interface-atlas-web/api/concept/components/carousel.json · MD: /interface-atlas-web/components/carousel.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/carousel/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/carousel.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/carousel.md)
 
 **What / 这是什么:** 用水平滑动的轨道展示一组内容，同一时刻只突出一项，其余滑出视野或露出边缘作暗示。通过分页点、 箭头或自动播放切换，常用于首屏 Banner、图片画廊与推荐位。适合「一组同类内容、逐个浏览」的场景， 不适合需要并排对照的信息。
 
@@ -413,11 +419,11 @@
 ## components/checkbox — Checkbox / 复选框
 
 - Type: components · Aliases: 复选框 · 勾选框 · 多选框 · 打勾框 · 勾选项 · 勾选框选择
-- Page: /interface-atlas-web/components/checkbox · JSON: /interface-atlas-web/api/concept/components/checkbox.json · MD: /interface-atlas-web/components/checkbox.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/checkbox/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/checkbox.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/checkbox.md)
 
-**What / 这是什么:** 用方形勾选框表示一组可多选的独立开关项，点击在选中与未选中间切换。 父级项可呈现半选态（部分子项选中），常用于批量选择、筛选与同意条款。
+**What / 这是什么:** 复选框让用户分别勾选或取消多个选项，适合同时选择多项任务。任务清单中，如果只勾选了部分任务，顶部的全选框可以显示一条短横线，表示当前处于半选状态。
 
-**What (en):** Square toggles for a set of independently selectable items, flipping between checked and unchecked on click. A parent can show an indeterminate state when only some children are checked — used for bulk selection, filters and consent.
+**What (en):** Checkboxes let people select several items independently. In a task list, a dash in the parent box means only some tasks are checked.
 
 **When to use:** 多个选项可以同时选中、互不影响；批量操作前勾选列表项；「同意条款」等单条独立确认
 
@@ -441,7 +447,7 @@
 ## components/color-picker — Color Picker / 色彩选择器
 
 - Type: components · Aliases: 取色器 · 选色器 · 颜色选择 · 挑颜色的控件 · color picker
-- Page: /interface-atlas-web/components/color-picker · JSON: /interface-atlas-web/api/concept/components/color-picker.json · MD: /interface-atlas-web/components/color-picker.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/color-picker/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/color-picker.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/color-picker.md)
 
 **What / 这是什么:** 用于选定颜色值的控件，形式包括色板网格、渐变取色区加色相滑杆，或直接调用系统取色器。输出十六进制、RGB 或 OKLCH 等颜色值，常与文本输入、透明度滑杆组合；设计工具与主题配置中最常见。
 
@@ -469,11 +475,11 @@
 ## components/combobox — Combobox / 可搜索选择框
 
 - Type: components · Aliases: 可以搜索的下拉框 · 输入筛选选项 · 自动补全选择 · autocomplete
-- Page: /interface-atlas-web/components/combobox · JSON: /interface-atlas-web/api/concept/components/combobox.json · MD: /interface-atlas-web/components/combobox.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/combobox/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/combobox.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/combobox.md)
 
-**What / 这是什么:** 把文本输入和候选选项组合在一起的选择组件。用户可以输入关键词缩小范围，再通过鼠标或键盘确定一个值。输入文本、当前高亮项和最终选中值是不同状态；当没有匹配项时，应解释结果并允许清空重选。它适合选项较多、用户又可能记得部分名称的场景。
+**What / 这是什么:** 可搜索选择框把输入框和候选列表放在一起，让用户输入部分名称就能缩小选择范围。查找设计风格时，输入关键词只会筛选列表，点击候选项或按回车确认后才算选定。
 
-**What (en):** A text field paired with a list of suggestions. People type to narrow a set, then commit a value with pointer or keyboard. Typed text, the active suggestion and the committed selection are separate states. Provide a clear empty result and a way to clear the field when nothing matches.
+**What (en):** A combobox pairs a text field with a list of choices. Type part of a style name to narrow the list, then click a result or press Enter to select it.
 
 **When to use:** 从较多城市、成员或风格中选择已知选项。；需要在输入中快速筛选并保留明确选中值。
 
@@ -495,7 +501,7 @@
 ## components/command-palette — Command Palette / 命令面板
 
 - Type: components · Aliases: 命令搜索框 · 快捷搜索框 · 快速操作面板 · spotlight 搜索 · ctrl+k 搜索 · Mac 那种快捷搜索框 · cmd+k
-- Page: /interface-atlas-web/components/command-palette · JSON: /interface-atlas-web/api/concept/components/command-palette.json · MD: /interface-atlas-web/components/command-palette.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/command-palette/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/command-palette.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/command-palette.md)
 
 **What / 这是什么:** 用快捷键（⌘K / Ctrl+K）唤出的浮动搜索面板：输入即筛选命令、页面或内容， 键盘上下选择、回车执行。macOS Spotlight 把它带入大众视野， 现在是效率工具和开发者产品的标配。
 
@@ -524,7 +530,7 @@
 ## components/date-picker — Date Picker / 日期选择器
 
 - Type: components · Aliases: 日期选择器 · 日历选择 · 选日期控件 · 日历弹层 · 日期输入框 · 时间选择
-- Page: /interface-atlas-web/components/date-picker · JSON: /interface-atlas-web/api/concept/components/date-picker.json · MD: /interface-atlas-web/components/date-picker.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/date-picker/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/date-picker.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/date-picker.md)
 
 **What / 这是什么:** 用日历网格选择日期的复合控件，通常由输入框触发弹出，也常内嵌展示。 头部提供年月切换，网格按周排列日期并高亮今天与选中日； 范围形态用两个日期夹出区间。避免手输日期的格式错误。
 
@@ -552,11 +558,11 @@
 ## components/drawer — Drawer / 抽屉
 
 - Type: components · Aliases: 抽屉 · 侧滑面板 · 滑出面板 · 侧边抽屉 · 侧拉页面 · 汉堡菜单点开的面板 · 手机上滑出来的面板
-- Page: /interface-atlas-web/components/drawer · JSON: /interface-atlas-web/api/concept/components/drawer.json · MD: /interface-atlas-web/components/drawer.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/drawer/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/drawer.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/drawer.md)
 
-**What / 这是什么:** 从屏幕边缘（多为右侧或左侧）滑入、通常带遮罩的面板。比模态框轻：能承载较长内容又不离开当前页面， 关闭后原样回到上下文；移动端常以左滑导航或底部抽屉的形式出现。
+**What / 这是什么:** 抽屉是从屏幕边缘打开的临时面板，让用户留在当前页面查看详情或处理任务。浏览订单列表时，可以在侧边打开一笔订单的详情，关闭面板后继续查看原来的列表。
 
-**What (en):** A panel that slides in from a screen edge (usually right or left), usually with a backdrop. Lighter than a modal: it carries longer content without leaving the page, and closing restores the original context. On mobile it appears as a nav drawer or a bottom sheet.
+**What (en):** A drawer opens a panel at the edge of the screen without leaving the page. Inspect an order in the side panel, then close it to resume browsing the list.
 
 **When to use:** 查看详情但不想离开列表（邮件、订单）；移动端承载侧边导航；快速编辑或筛选，且需要保留底层上下文
 
@@ -581,11 +587,11 @@
 ## components/dropdown — Dropdown / 下拉菜单
 
 - Type: components · Aliases: 下拉菜单 · 下拉选项 · 更多菜单 · 操作菜单 · 溢出菜单 · 三个点菜单
-- Page: /interface-atlas-web/components/dropdown · JSON: /interface-atlas-web/api/concept/components/dropdown.json · MD: /interface-atlas-web/components/dropdown.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/dropdown/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/dropdown.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/dropdown.md)
 
-**What / 这是什么:** 由触发按钮就近弹出的一组操作菜单，用于收纳次要操作，保持界面整洁。 典型形态是「···」更多按钮；面板带阴影浮于内容之上，点击菜单项即执行并关闭， 危险操作以红色项与分隔线隔离。
+**What / 这是什么:** 下拉菜单在触发按钮旁列出一组可执行的操作，让不常用的命令随手可得。文件旁的更多菜单可以收纳重命名、创建副本和归档等命令，点击命令就能对当前文件执行操作。
 
-**What (en):** A menu of actions popping near its trigger to tuck away secondary operations and keep the interface tidy — the classic form being a "···" more button. The panel floats over content with a shadow; picking an item executes and closes, and destructive actions sit isolated below a divider in red.
+**What (en):** A dropdown menu lists actions beside a trigger button. A file menu offers commands like Rename and Archive, while a select sets a form value.
 
 **When to use:** 次要操作较多但不值得常驻展示；列表行的行内操作收纳进「···」按钮；工具栏空间有限，需要折叠操作集
 
@@ -609,7 +615,7 @@
 ## components/fab — Floating Action Button / 悬浮按钮
 
 - Type: components · Aliases: 悬浮按钮 · 浮动按钮 · 悬浮球 · 右下角那个圆按钮 · FAB · floating action button
-- Page: /interface-atlas-web/components/fab · JSON: /interface-atlas-web/api/concept/components/fab.json · MD: /interface-atlas-web/components/fab.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/fab/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/fab.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/fab.md)
 
 **What / 这是什么:** 锚在视口角落、悬浮于内容之上的圆形按钮，承载当前页面唯一的主操作（新建、撰写、扫码）。 用阴影和位置宣告「我在所有内容之上」，比行内主按钮更醒目，但一屏只应有一个。点击后可展开 为带标签的扩展形态，或扇出一组快捷动作。
 
@@ -633,7 +639,7 @@
 ## components/file-upload — File Upload / 文件上传区
 
 - Type: components · Aliases: 拖文件进去上传 · 拖拽上传框 · 选文件的地方 · dropzone
-- Page: /interface-atlas-web/components/file-upload · JSON: /interface-atlas-web/api/concept/components/file-upload.json · MD: /interface-atlas-web/components/file-upload.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/file-upload/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/file-upload.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/file-upload.md)
 
 **What / 这是什么:** 用于选择文件、展示校验反馈并管理待处理文件列表的表单区域。常见形式为原生文件选择按钮或可拖放区域；拖拽必须有按钮选择作为替代。选择文件不代表已经上传，界面应清楚区分待上传、处理中、成功和失败，并说明允许的格式与大小。
 
@@ -659,7 +665,7 @@
 ## components/filter-panel — Filter Panel / 筛选面板
 
 - Type: components · Aliases: 筛选面板 · 过滤器 · 筛选器 · 过滤面板 · 条件筛选 · 侧边筛选 · 左边勾选条件的那种面板
-- Page: /interface-atlas-web/components/filter-panel · JSON: /interface-atlas-web/api/concept/components/filter-panel.json · MD: /interface-atlas-web/components/filter-panel.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/filter-panel/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/filter-panel.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/filter-panel.md)
 
 **What / 这是什么:** 集中承载筛选条件的面板，常驻列表侧边或以抽屉、浮层唤起：复选组、单选、滑杆组合出当前查询。 与列表实时联动刷新结果数，并支持已选条件回显与一键清除。
 
@@ -688,7 +694,7 @@
 ## components/input — Input / 输入框
 
 - Type: components · Aliases: 输入框 · 文本输入框 · 文本框 · 输入栏 · 表单输入框 · 单行输入框
-- Page: /interface-atlas-web/components/input · JSON: /interface-atlas-web/api/concept/components/input.json · MD: /interface-atlas-web/components/input.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/input/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/input.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/input.md)
 
 **What / 这是什么:** 用一条带边框的水平输入区收集单行文本，是表单的基本单元。 占位符提示期望格式，聚焦时高亮边框引导视线，校验失败时切换错误色 并附提示文案；可内嵌前后缀图标与清除按钮，受控管理输入值。
 
@@ -716,7 +722,7 @@
 ## components/lightbox — Lightbox / 灯箱
 
 - Type: components · Aliases: 图片灯箱 · 大图预览 · 图片放大预览 · 看大图 · lightbox
-- Page: /interface-atlas-web/components/lightbox · JSON: /interface-atlas-web/api/concept/components/lightbox.json · MD: /interface-atlas-web/components/lightbox.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/lightbox/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/lightbox.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/lightbox.md)
 
 **What / 这是什么:** 以压暗遮罩放大展示图片或视频的媒体浮层，原页面暂时失去交互。内容居中呈现，常配左右切换、缩放与关闭；它是媒体专用的模态框，与通用对话框的区别在于主体是可观赏的视觉内容而非表单或文案。
 
@@ -744,7 +750,7 @@
 ## components/menu — Menu / 菜单
 
 - Type: components · Aliases: 菜单 · 下拉菜单 · 右键菜单 · 上下文菜单 · 操作菜单 · 更多操作 · 三个点点出来的菜单
-- Page: /interface-atlas-web/components/menu · JSON: /interface-atlas-web/api/concept/components/menu.json · MD: /interface-atlas-web/components/menu.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/menu/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/menu.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/menu.md)
 
 **What / 这是什么:** 点击或右键触发的临时操作列表浮层：平铺或分组的命令项，选中即执行并关闭。 用于收纳非高频操作（更多、设置、删除），通常以「⋯」按钮或右键唤起。
 
@@ -773,7 +779,7 @@
 ## components/modal — Modal / 模态框
 
 - Type: components · Aliases: 弹窗 · 对话框 · 模态弹窗 · 确认弹窗 · 弹出对话框 · 遮罩弹窗 · 网页中间弹出来的窗口
-- Page: /interface-atlas-web/components/modal · JSON: /interface-atlas-web/api/concept/components/modal.json · MD: /interface-atlas-web/components/modal.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/modal/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/modal.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/modal.md)
 
 **What / 这是什么:** 覆盖在页面之上、带半透明遮罩的对话框，打断用户当前流程，要求先完成弹窗内的任务或决策。 遮罩阻断与底层页面的交互，焦点被暂时困在弹窗内，是容器类浮层中打断程度最高的一种。
 
@@ -802,7 +808,7 @@
 ## components/multi-select — Multi-select / 多选框组
 
 - Type: components · Aliases: 多选 · 多选下拉 · 可多选的选择框 · 多选框 · multi select
-- Page: /interface-atlas-web/components/multi-select · JSON: /interface-atlas-web/api/concept/components/multi-select.json · MD: /interface-atlas-web/components/multi-select.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/multi-select/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/multi-select.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/multi-select.md)
 
 **What / 这是什么:** 允许从一组选项中挑选多个值，并以标签形式回显已选集合的选择控件。与单选下拉不同，展开面板在选择后保持打开，已选项可逐个移除；适合标签、权限、筛选条件等需要累积多个值的表单场景。选项很多时应配合搜索。
 
@@ -825,7 +831,7 @@
 ## components/navbar — Navbar / 顶部导航栏
 
 - Type: components · Aliases: 导航栏 · 顶部菜单 · 页面最上面那一条 · header 导航 · 页头导航 · 汉堡菜单那条栏 · top bar
-- Page: /interface-atlas-web/components/navbar · JSON: /interface-atlas-web/api/concept/components/navbar.json · MD: /interface-atlas-web/components/navbar.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/navbar/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/navbar.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/navbar.md)
 
 **What / 这是什么:** 固定在页面顶部的水平导航条：左侧品牌标识，中间主导航链接，右侧搜索、 入口按钮与用户头像。它是网站的"门面导航"，把最重要的三到七个入口压进 一条横向空间，移动端折叠为汉堡菜单。常配合 position: sticky 在滚动时保持可见。
 
@@ -853,7 +859,7 @@
 ## components/pagination — Pagination / 分页
 
 - Type: components · Aliases: 分页器 · 翻页 · 页码 · 上一页下一页 · 页码条 · pager
-- Page: /interface-atlas-web/components/pagination · JSON: /interface-atlas-web/api/concept/components/pagination.json · MD: /interface-atlas-web/components/pagination.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/pagination/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/pagination.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/pagination.md)
 
 **What / 这是什么:** 用带页码的控件把长结果集切分为离散页面：用户显式点击页码或上一页 / 下一页 按钮取回对应片段，当前位置永远可知、可分享、可回退。与无限滚动的"失控 漂移"相对，它是数据浏览中最可控的方式，也是搜索结果与后台表格的默认选择。
 
@@ -882,11 +888,11 @@
 ## components/popover — Popover / 气泡卡片
 
 - Type: components · Aliases: 气泡卡片 · 弹出卡片 · 浮层 · 气泡框 · 弹出面板 · 点击弹出的小卡片 · 帮助气泡
-- Page: /interface-atlas-web/components/popover · JSON: /interface-atlas-web/api/concept/components/popover.json · MD: /interface-atlas-web/components/popover.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/popover/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/popover.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/popover.md)
 
-**What / 这是什么:** 点击触发元素后在其旁边弹出的非模态浮层，可承载文字说明、小型表单、日期选择等中等复杂内容。 无遮罩、不阻断页面其余部分，点击外部区域或 Esc 即关闭。
+**What / 这是什么:** 气泡卡片是点击控件后在它旁边打开的小浮层，可以容纳说明文字和可操作的内容。比如在指标旁放一个详情入口，读者点开就能查看计算方法，关闭后继续阅读原表格。
 
-**What (en):** A non-modal layer that pops up beside its trigger on click, carrying medium-complex content such as text, a mini-form or a date picker. No backdrop and no blocking of the rest of the page; clicking outside or pressing Esc closes it.
+**What (en):** A popover opens beside a control and can hold text and actions. Put one next to a metric so readers can check its formula without leaving the table.
 
 **When to use:** 点击后需要承载可交互内容（小表单、过滤、颜色选择）；补充说明的信息量超过一行 tooltip；需要保持底层页面可见且可用
 
@@ -910,11 +916,11 @@
 ## components/progress-bar — Progress Bar / 进度条
 
 - Type: components · Aliases: 进度条 · 加载进度 · 进度指示条 · 百分比进度条 · 上传进度条 · linear progress · 显示百分之多少的横条
-- Page: /interface-atlas-web/components/progress-bar · JSON: /interface-atlas-web/api/concept/components/progress-bar.json · MD: /interface-atlas-web/components/progress-bar.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/progress-bar/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/progress-bar.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/progress-bar.md)
 
-**What / 这是什么:** 用横条从左到右填充来表示任务完成比例的加载指示，常配百分比或步骤文字。 适用于时长可预测的确定性任务：上传、下载、安装与分步表单。
+**What / 这是什么:** 进度条用横条已填充的长度表示任务完成的比例，让用户看出还剩多少。上传文件时，可以用已上传的字节数除以文件总大小来计算百分比，并把它显示在横条旁边。
 
-**What (en):** A loading indicator where a horizontal bar fills left to right to express task completion, usually with a percentage or step label. For determinate tasks with predictable duration: uploads, downloads, installs and multi-step forms.
+**What (en):** A progress bar fills in proportion to the work completed. For a file upload, divide bytes sent by total bytes to show a percentage beside the bar.
 
 **When to use:** 时长可预测的确定性任务（上传、导出）；分步流程中展示当前进行到第几步；时长超过 3 秒、需要传达量感
 
@@ -939,11 +945,11 @@
 ## components/radio — Radio / 单选框
 
 - Type: components · Aliases: 单选框 · 单选按钮 · radio 按钮 · 圆形单选 · 单选项 · 单选选择器
-- Page: /interface-atlas-web/components/radio · JSON: /interface-atlas-web/api/concept/components/radio.json · MD: /interface-atlas-web/components/radio.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/radio/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/radio.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/radio.md)
 
-**What / 这是什么:** 用一组圆形按钮表示互斥选项，同组内只能选中一个且不可取消。 与复选框的核心区别是多选与单选；选中圆点用填充动画反馈， 选项少（2～5 个）时平铺展示比下拉选择效率更高。
+**What / 这是什么:** 单选框把一组互斥选项同时列出来，选中新选项时会自动取消原来的选择。挑选订阅方案时，用户可以直接比较各档价格和功能，选项较少时比展开下拉选择框更方便。
 
-**What (en):** A set of circular buttons for mutually exclusive options — exactly one selected per group, never unset. The core contrast with checkboxes is single versus multi selection; the dot fills with animation on select, and with 2–5 options a visible radio group beats a dropdown.
+**What (en):** Radio buttons show mutually exclusive choices together. With only a few plans, users can compare prices and features without opening a dropdown.
 
 **When to use:** 选项 2～5 个且互斥，需要一眼看全；默认选中项明确、无需取消选择；支付方式、配送方式等并列方案选择
 
@@ -967,7 +973,7 @@
 ## components/rating — Rating / 评分
 
 - Type: components · Aliases: 点星星评分 · 五颗星评价 · 满意度打分 · star rating
-- Page: /interface-atlas-web/components/rating · JSON: /interface-atlas-web/api/concept/components/rating.json · MD: /interface-atlas-web/components/rating.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/rating/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/rating.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/rating.md)
 
 **What / 这是什么:** 用有限等级收集主观评价的输入组件，常见形式是星级或带文字的满意度选项。悬停表示候选分值，点击或键盘选择才提交当前值。应提供每一档的文字含义，区分尚未评分与最低分；只读平均分则应明确标注统计数量，避免让用户误以为可以操作。
 
@@ -993,7 +999,7 @@
 ## components/segmented-control — Segmented Control / 分段控制器
 
 - Type: components · Aliases: 分段选择 · 几个按钮连在一起 · 周月年切换 · segmented buttons
-- Page: /interface-atlas-web/components/segmented-control · JSON: /interface-atlas-web/api/concept/components/segmented-control.json · MD: /interface-atlas-web/components/segmented-control.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/segmented-control/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/segmented-control.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/segmented-control.md)
 
 **What / 这是什么:** 将少量互斥选项并排放在同一个容器中的选择控件。选中状态通过底色、文字和边界同时表达，切换后立即更新当前视图或设置。它适合时间范围、显示方式等轻量选择；选项应简短、稳定且始终可见。与标签页不同，它通常修改同一内容的呈现方式，而不是进入另一组内容。
 
@@ -1019,11 +1025,11 @@
 ## components/select — Select / 下拉选择
 
 - Type: components · Aliases: 下拉选择 · 下拉框 · 选择器 · 下拉列表 · 下拉选项框 · select 下拉
-- Page: /interface-atlas-web/components/select · JSON: /interface-atlas-web/api/concept/components/select.json · MD: /interface-atlas-web/components/select.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/select/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/select.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/select.md)
 
-**What / 这是什么:** 用收起的单行控件承载一组互斥选项，点击展开面板后选择其一，选中值常驻显示在触发器上。 比 radio 更省空间，适合选项多于 5 个的场景；面板支持滚动、分组或搜索，选择即关闭。
+**What / 这是什么:** 下拉选择把一组选项收在单行控件里，展开选中一项后，控件会显示当前值。设置时区时，它比平铺所有城市的单选框更省空间，也方便用户在列表收起后核对已选城市。
 
-**What (en):** A collapsed single-line control holding a set of mutually exclusive options; expanding the panel reveals them and the chosen value stays on the trigger. More space-efficient than radios, suited to more than 5 options; the panel can scroll, group or search, and picking one closes it.
+**What (en):** A select shows the current value in a compact field and opens a list of choices. For time zones, it saves space compared with a row of radio buttons.
 
 **When to use:** 选项数量多于 5 个且互斥单选；表单空间有限，需要收起选项列表；选项可分组或较长（国家、时区、分类）
 
@@ -1047,7 +1053,7 @@
 ## components/sidebar — Sidebar / 侧边栏
 
 - Type: components · Aliases: 左侧菜单 · 侧栏 · 左边菜单 · 导航侧栏 · 固定菜单 · 网页左边固定菜单 · 侧边导航
-- Page: /interface-atlas-web/components/sidebar · JSON: /interface-atlas-web/api/concept/components/sidebar.json · MD: /interface-atlas-web/components/sidebar.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/sidebar/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/sidebar.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/sidebar.md)
 
 **What / 这是什么:** 固定在页面一侧（通常左侧）的垂直导航区，承载产品的主要层级入口。 后台管理系统的事实标准：顶部放品牌与全局搜索，侧边栏放模块树，内容区专注任务。
 
@@ -1075,7 +1081,7 @@
 ## components/slider — Slider / 滑块
 
 - Type: components · Aliases: 滑块 · 滑动条 · 拖动条 · 调节杆 · 滑杆 · range 滑块
-- Page: /interface-atlas-web/components/slider · JSON: /interface-atlas-web/api/concept/components/slider.json · MD: /interface-atlas-web/components/slider.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/slider/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/slider.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/slider.md)
 
 **What / 这是什么:** 用轨道上可拖动的手柄在连续区间内取值，拖动时数值与已填充轨道实时跟随。 适合调音量、亮度、价格区间等量级选择，比输入框更直观； 可带刻度标记、步进与双端区间形态。
 
@@ -1103,7 +1109,7 @@
 ## components/split-button — Split Button / 分体按钮
 
 - Type: components · Aliases: 分裂按钮 · 组合按钮 · 带下拉的按钮 · 主副按钮 · split button
-- Page: /interface-atlas-web/components/split-button · JSON: /interface-atlas-web/api/concept/components/split-button.json · MD: /interface-atlas-web/components/split-button.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/split-button/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/split-button.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/split-button.md)
 
 **What / 这是什么:** 由主操作区与附属箭头组成的复合按钮：主区直接执行默认动作，箭头展开同组的备选菜单。比「按钮加独立下拉」少一次定位，比整键打开菜单的下拉按钮更快命中高频操作，常用于保存、发送、新建等带变体的动作。
 
@@ -1131,7 +1137,7 @@
 ## components/stepper — Stepper / 步骤条
 
 - Type: components · Aliases: 分步表单 · 第几步那个进度 · 步骤指示器 · wizard steps
-- Page: /interface-atlas-web/components/stepper · JSON: /interface-atlas-web/api/concept/components/stepper.json · MD: /interface-atlas-web/components/stepper.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/stepper/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/stepper.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/stepper.md)
 
 **What / 这是什么:** 用有序节点展示任务的阶段、当前位置和已完成步骤的进度组件。它通常与分步表单配合，把较长任务拆成易理解的阶段。步骤条负责说明进度，下一步和上一步负责推进流程；进入下一步前应校验当前输入，返回时应保留已经填写的信息。
 
@@ -1157,11 +1163,11 @@
 ## components/switch — Switch / 开关
 
 - Type: components · Aliases: 开关 · 拨动开关 · 切换开关 · toggle 开关 · 滑动开关 · 开关键
-- Page: /interface-atlas-web/components/switch · JSON: /interface-atlas-web/api/concept/components/switch.json · MD: /interface-atlas-web/components/switch.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/switch/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/switch.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/switch.md)
 
-**What / 这是什么:** 用滑轨上的圆形滑块表示二元设置的开与关，拨动立即生效，无需确认。 滑块位移与轨道变色同时反馈状态，右侧或内嵌「开 / 关」文字辅助辨认， 是设置页的标准控件。
+**What / 这是什么:** 开关用滑块的位置表示一项设置是否开启，拨动后立即生效，无需另点保存。推送通知和自动保存都适合用开关，如果需要等整张表单提交后才应用修改，可以改用复选框。
 
-**What (en):** A thumb sliding on a track represents a binary setting that takes effect immediately, no confirmation needed. Thumb travel and track color change together signal the state, with an on/off text hint beside or inside — the standard control of settings pages.
+**What (en):** A switch turns a setting on or off immediately. Use it for push notifications or autosave, and use a checkbox for changes that wait for submission.
 
 **When to use:** 二元设置拨动后立即生效（通知、深色模式）；状态改变无需提交即可见；设置页等以「开 / 关」心智组织的场景
 
@@ -1185,7 +1191,7 @@
 ## components/table — Table / 表格
 
 - Type: components · Aliases: 表格 · 数据表格 · 数据列表 · 二维表 · 可排序表格 · 后台数据列表 · 订单列表那种表
-- Page: /interface-atlas-web/components/table · JSON: /interface-atlas-web/api/concept/components/table.json · MD: /interface-atlas-web/components/table.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/table/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/table.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/table.md)
 
 **What / 这是什么:** 用行与列精确对齐数据的二维表格：一行一条记录、一列一个字段，适合逐列比较、排序与大容量数据浏览。 行可悬停高亮、点击选中，列头通常带排序控制。
 
@@ -1214,11 +1220,11 @@
 ## components/tabs — Tabs / 标签页
 
 - Type: components · Aliases: 选项卡 · tab 切换 · 页签 · 切换标签 · 浏览器那种标签 · 分栏切换
-- Page: /interface-atlas-web/components/tabs · JSON: /interface-atlas-web/api/concept/components/tabs.json · MD: /interface-atlas-web/components/tabs.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/tabs/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/tabs.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/tabs.md)
 
-**What / 这是什么:** 用一排可切换的标签把同一区域的内容分成互斥视图：标签头常驻可点击，仅当前 标签对应的面板可见，其余隐藏。适合把高度相关的几类内容压缩在同一区域内 就地切换，避免整页跳转。键盘上用左右方向键在标签间移动，是可访问性的经典范例。
+**What / 这是什么:** 标签页把相关内容放在同一区域，每次只显示当前标签对应的面板，切换时标签栏保持可见。查看项目时，可以在项目概览、最近动态和设计文件之间切换，无需离开当前页面。
 
-**What (en):** A row of switchable labels that divide one region into mutually exclusive views: the tab headers stay visible and clickable, and only the active tab's panel shows while the rest stay hidden. Packs several tightly related contents into one area to switch in place instead of full-page navigation. Arrow-key navigation between tabs makes it a classic accessibility showcase.
+**What (en):** Tabs show one panel at a time beneath a persistent row of labels. Switch between a project overview, recent activity and design files on the same page.
 
 **When to use:** 同一对象的几个平行视图（概览 / 动态 / 设置）；想就地切换、避免整页跳转；内容高度相关且标签数 ≤ 7
 
@@ -1242,7 +1248,7 @@
 ## components/tag-input — Tag Input / 标签输入
 
 - Type: components · Aliases: 标签输入 · 标签框 · 打标签的输入框 · chips 输入 · token input · tag box
-- Page: /interface-atlas-web/components/tag-input · JSON: /interface-atlas-web/api/concept/components/tag-input.json · MD: /interface-atlas-web/components/tag-input.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/tag-input/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/tag-input.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/tag-input.md)
 
 **What / 这是什么:** 在文本框里回车或输入分隔符，就把当前内容固化成一枚可删除的标签（chip），标签在框内横向排列， 输入光标始终停在末尾。兼顾「自由输入」与「逐项管理」，常用于收件人、话题标签、文件名与 过滤条件。Backspace 删最后一枚，点 × 删指定项。
 
@@ -1266,7 +1272,7 @@
 ## components/textarea — Textarea / 多行输入框
 
 - Type: components · Aliases: 多行输入框 · 文本域 · 大输入框 · 留言框 · 备注框 · 富文本输入区
-- Page: /interface-atlas-web/components/textarea · JSON: /interface-atlas-web/api/concept/components/textarea.json · MD: /interface-atlas-web/components/textarea.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/textarea/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/textarea.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/textarea.md)
 
 **What / 这是什么:** 用一块可多行增长的输入区收集长文本，如简介、备注、留言与反馈。 支持手动或自动增高，常配字数统计与提交按钮；超出上限时计数变红提醒， 内容换行显示而非溢出截断。
 
@@ -1294,7 +1300,7 @@
 ## components/timeline — Timeline / 时间线
 
 - Type: components · Aliases: 按时间排的记录 · 活动时间轴 · 事件进展记录 · activity timeline
-- Page: /interface-atlas-web/components/timeline · JSON: /interface-atlas-web/api/concept/components/timeline.json · MD: /interface-atlas-web/components/timeline.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/timeline/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/timeline.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/timeline.md)
 
 **What / 这是什么:** 沿时间顺序组织事件的展示组件，通过时间、节点和内容说明事件之间的先后关系。它适合展示活动日志、项目进展或订单状态。时间线呈现已经发生或计划发生的事件，而步骤条强调需要用户完成的任务阶段；当事件可展开时，应保留事件标题和时间，避免用户失去位置。
 
@@ -1320,11 +1326,11 @@
 ## components/toast — Toast / 轻提示
 
 - Type: components · Aliases: 消息提示条 · 吐司 · 轻提示 · 通知条 · snackbar · 自动消失提示 · 右下角弹出的小提示
-- Page: /interface-atlas-web/components/toast · JSON: /interface-atlas-web/api/concept/components/toast.json · MD: /interface-atlas-web/components/toast.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/toast/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/toast.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/toast.md)
 
-**What / 这是什么:** 在视口角落短暂出现、自动消失的小消息条，用来告知操作结果（已保存、已复制、上传完成）。 不打断当前流程，通常附一个操作入口（撤销、查看），停留约 3~5 秒后淡出。
+**What / 这是什么:** 轻提示是一条短暂出现后自动消失的消息，用来告知操作结果，用户无需停下手头的工作。保存成功时可以用它确认结果，需要用户立即处理的错误则应保留在页面上。
 
-**What (en):** A small message bar that appears in a viewport corner and dismisses itself, reporting an operation result (saved, copied, upload done). Non-blocking, usually with one action (undo, view), lingering for about 3–5 seconds before fading out.
+**What (en):** A toast briefly reports an outcome and disappears on its own. Use it to confirm a save, and keep errors that require action visible on the page.
 
 **When to use:** 操作成功、状态更新等轻量反馈；配合撤销动作（删除后可撤销）；后台任务完成通知（上传、导出）
 
@@ -1349,7 +1355,7 @@
 ## components/toolbar — Toolbar / 工具条
 
 - Type: components · Aliases: 工具条 · 工具栏 · 操作栏 · 快捷操作那一排 · toolbar · tool bar
-- Page: /interface-atlas-web/components/toolbar · JSON: /interface-atlas-web/api/concept/components/toolbar.json · MD: /interface-atlas-web/components/toolbar.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/toolbar/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/toolbar.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/toolbar.md)
 
 **What / 这是什么:** 把作用于当前视图或选中项的操作按钮压成一条横向（偶尔纵向）控件带，按功能分组并用分隔线 划分。工具条管「动作」，菜单管「选项」，站点导航管「去哪」。典型如编辑器的加粗 / 斜体排版条、 图片查看器的旋转下载条、列表页的批量操作条。
 
@@ -1373,11 +1379,11 @@
 ## components/tooltip — Tooltip / 工具提示
 
 - Type: components · Aliases: 提示气泡 · 悬浮提示 · 气泡提示 · 悬停提示 · 小黑框提示 · title 提示 · 鼠标放上去显示的小提示
-- Page: /interface-atlas-web/components/tooltip · JSON: /interface-atlas-web/api/concept/components/tooltip.json · MD: /interface-atlas-web/components/tooltip.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/tooltip/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/tooltip.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/tooltip.md)
 
-**What / 这是什么:** 悬停在元素上短暂出现的小型文字气泡，用来解释图标按钮、缩写或被截断的文本。 纯提示、不可交互，移开即消失；通常延迟约 300ms 出现以避免扫过时闪烁。
+**What / 这是什么:** 工具提示是鼠标悬停或键盘聚焦时出现在控件旁的简短说明，常用来解释没有文字的图标按钮。如果说明里还需要让用户点击链接或操作按钮，可以改用能交互的浮层。
 
-**What (en):** A small text bubble that appears briefly on hover, explaining icon buttons, abbreviations or truncated text. Purely informational and non-interactive, it disappears on mouse leave; usually shows after a ~300ms delay to avoid flicker while moving across the screen.
+**What (en):** A tooltip labels a control on hover or keyboard focus. Use it for an icon button, and choose a popover if the explanation needs links or buttons.
 
 **When to use:** 纯图标按钮需要文字说明；文本被截断，需要展示完整内容；补充不关键的专业术语或快捷键
 
@@ -1402,7 +1408,7 @@
 ## components/tree-view — Tree View / 树形控件
 
 - Type: components · Aliases: 树形列表 · 文件树 · 目录树 · 树结构 · tree
-- Page: /interface-atlas-web/components/tree-view · JSON: /interface-atlas-web/api/concept/components/tree-view.json · MD: /interface-atlas-web/components/tree-view.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/components/tree-view/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/components/tree-view.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/components/tree-view.md)
 
 **What / 这是什么:** 以嵌套分支展示层级结构的可展开列表，每层节点可折叠或展开，子节点缩进排布于父节点之下。适合文件目录、组织架构、分类体系等天然成树的数据；节点可单选或多选，展开状态与选中状态相互独立。
 
@@ -1430,7 +1436,7 @@
 ## foundation/border-radius — Border Radius / 圆角
 
 - Type: foundation · Aliases: 圆角 · 圆角半径 · 为什么卡片看起来不精致 · 按钮圆角 · 胶囊形状 · border radius · rounded corners · corner radius
-- Page: /interface-atlas-web/foundation/border-radius · JSON: /interface-atlas-web/api/concept/foundation/border-radius.json · MD: /interface-atlas-web/foundation/border-radius.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/border-radius/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/border-radius.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/border-radius.md)
 
 **What / 这是什么:** 把盒子四角做成圆弧，半径越大越柔和、越像卡片与气泡。圆角要和组件尺寸成套：按钮小、卡片中、大容器大，才像同一个家族；相邻圆角盒之间会留下难看的凹口，需要用同心圆角（外半径 = 内半径 + 间距）修正，或让它们干脆对齐。
 
@@ -1457,7 +1463,7 @@
 ## foundation/border-stroke — Borders & Strokes / 边框与描边
 
 - Type: foundation · Aliases: 边框 · 描边 · 线框 · 边界线 · 给元素加个框 · 点击时那圈高亮 · border · outline · ring
-- Page: /interface-atlas-web/foundation/border-stroke · JSON: /interface-atlas-web/api/concept/foundation/border-stroke.json · MD: /interface-atlas-web/foundation/border-stroke.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/border-stroke/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/border-stroke.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/border-stroke.md)
 
 **What / 这是什么:** 用线条勾出元素的边界与状态：border 占据盒模型空间、outline 画在盒外不挤动布局、box-shadow 的 ring 用透明阴影描一圈。 普通态用低对比 border 静默分界，悬停加深、聚焦用 outline、报错换色；三者各司其职，边界才既清楚又不抖动。
 
@@ -1484,7 +1490,7 @@
 ## foundation/breakpoints — Breakpoints / 响应式断点
 
 - Type: foundation · Aliases: 响应式断点 · 媒体查询断点 · 断点 · 手机和电脑的分界 · 什么时候换布局 · 大屏小屏切换点 · breakpoint · media query breakpoint
-- Page: /interface-atlas-web/foundation/breakpoints · JSON: /interface-atlas-web/api/concept/foundation/breakpoints.json · MD: /interface-atlas-web/foundation/breakpoints.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/breakpoints/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/breakpoints.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/breakpoints.md)
 
 **What / 这是什么:** 断点是布局发生切换的视口宽度临界值：窄于此用一套排版，宽于此换另一套。断点应由内容决定——把窗口慢慢拉宽，哪里开始拥挤、哪里变难看，那里就是断点，而不是照搬 iPhone、iPad 的型号宽度。移动优先用 min-width 从小到大叠加，断点越少越容易维护。
 
@@ -1511,7 +1517,7 @@
 ## foundation/color-palette — Color Palette / 调色板
 
 - Type: foundation · Aliases: 调色板 · 配色 · 色板 · 色阶 · 颜色系统 · color palette · palette
-- Page: /interface-atlas-web/foundation/color-palette · JSON: /interface-atlas-web/api/concept/foundation/color-palette.json · MD: /interface-atlas-web/foundation/color-palette.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/color-palette/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/color-palette.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/color-palette.md)
 
 **What / 这是什么:** 从一个基色出发生成有规律的色阶（50～900），再分配主色、辅助色、点缀色与中性色角色。色阶靠明度递进而非随手取色，保证 hover、disabled、边框都有对应深度可选；角色先于色值被命名，主题才换得动。
 
@@ -1538,7 +1544,7 @@
 ## foundation/contrast-ratio — Contrast Ratio / 对比度
 
 - Type: foundation · Aliases: 对比度 · 文字对比度 · 可读性对比 · WCAG 对比 · 看不清 · contrast ratio · color contrast
-- Page: /interface-atlas-web/foundation/contrast-ratio · JSON: /interface-atlas-web/api/concept/foundation/contrast-ratio.json · MD: /interface-atlas-web/foundation/contrast-ratio.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/contrast-ratio/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/contrast-ratio.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/contrast-ratio.md)
 
 **What / 这是什么:** 前景与背景的亮度比值，衡量文字是否看得清。WCAG 2.1 给出硬性门槛：正文 AA 4.5:1、AAA 7:1，大号文字降到 3:1 与 4.5:1。APCA 按字重与字号给出更贴近感知的建议值。先算比值再选色，不要靠肉眼验收。
 
@@ -1565,7 +1571,7 @@
 ## foundation/elevation — Elevation / 层级
 
 - Type: foundation · Aliases: 层级 · 投影层级 · 阴影层级 · 海拔 · z-depth · elevation · shadow level
-- Page: /interface-atlas-web/foundation/elevation · JSON: /interface-atlas-web/api/concept/foundation/elevation.json · MD: /interface-atlas-web/foundation/elevation.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/elevation/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/elevation.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/elevation.md)
 
 **What / 这是什么:** 用阴影的深浅表达元素离纸面的远近：0 贴平、1～2 浮起、3 以上成浮层。一套阴影由本影、半影、环境三层叠加而成，档位越高投影越大越淡。层级只用来表达叠放关系，不要拿它当装饰。
 
@@ -1592,7 +1598,7 @@
 ## foundation/font-stack — Font Stack / 字体栈
 
 - Type: foundation · Aliases: 字体栈 · 字体回退 · 备用字体 · 字体族 · 字体列表 · font stack · font-family
-- Page: /interface-atlas-web/foundation/font-stack · JSON: /interface-atlas-web/api/concept/foundation/font-stack.json · MD: /interface-atlas-web/foundation/font-stack.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/font-stack/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/font-stack.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/font-stack.md)
 
 **What / 这是什么:** 按优先级排列的字体回退链：首选字体缺席时依次落到下一个，最后由通用族兜底。系统栈零下载、即时渲染，网络字体保品牌气质但要配 font-display 控制闪烁，本地优先则两者之间取平衡。栈的顺序就是渲染的决策顺序。
 
@@ -1619,7 +1625,7 @@
 ## foundation/grid-system — Grid System / 栅格系统
 
 - Type: foundation · Aliases: 栅格 · 栅格系统 · 网格 · 12 列 · 分几栏 · 布局网格 · grid system · 12-column grid
-- Page: /interface-atlas-web/foundation/grid-system · JSON: /interface-atlas-web/api/concept/foundation/grid-system.json · MD: /interface-atlas-web/foundation/grid-system.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/grid-system/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/grid-system.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/grid-system.md)
 
 **What / 这是什么:** 用列、槽间距与外边距把页面切成可复用的骨架。12 列最通用，因为它能被 2、3、4、6 整除，任意区块都能对齐到列线。 固定栅格稳但脆，repeat(auto-fit, minmax(240px, 1fr)) 让列数随可用宽度自动增减；容器查询进一步让组件按自身容器而非视口回流。
 
@@ -1646,7 +1652,7 @@
 ## foundation/line-height — Line Height / 行高
 
 - Type: foundation · Aliases: 行高 · 行距 · leading · 行间距 · 排得挤不挤 · 松紧 · line height
-- Page: /interface-atlas-web/foundation/line-height · JSON: /interface-atlas-web/api/concept/foundation/line-height.json · MD: /interface-atlas-web/foundation/line-height.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/line-height/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/line-height.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/line-height.md)
 
 **What / 这是什么:** 一行文字占的垂直空间，决定段落的松紧与呼吸。标题收紧（1.1～1.3）显得挺拔，正文放宽（1.5～1.8）利于逐行阅读，引文可以更松。优先用无单位倍数，让行高随字号缩放，而不是写死像素值。
 
@@ -1673,7 +1679,7 @@
 ## foundation/measure — Measure / 行宽
 
 - Type: foundation · Aliases: 行宽 · 行长 · 每行字数 · 一行多少字 · 字符数每行 · measure · characters per line
-- Page: /interface-atlas-web/foundation/measure · JSON: /interface-atlas-web/api/concept/foundation/measure.json · MD: /interface-atlas-web/foundation/measure.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/measure/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/measure.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/measure.md)
 
 **What / 这是什么:** 一段文字每行容纳的字符数，决定眼睛回行是否省力。舒适区大约 45～75 个拉丁字符（中文 28～40 字），最常用 65ch 左右。行太窄回行太频繁，太宽则跟丢行；用 max-width 以 ch 为单位控制，比按像素猜更可靠。
 
@@ -1700,7 +1706,7 @@
 ## foundation/motion-duration — Motion Duration & Easing / 动效时长与缓动
 
 - Type: foundation · Aliases: 动效时长 · 动画时长 · 缓动曲线 · 动画快慢 · 动效快慢 · 弹跳顺不顺 · easing · duration and easing
-- Page: /interface-atlas-web/foundation/motion-duration · JSON: /interface-atlas-web/api/concept/foundation/motion-duration.json · MD: /interface-atlas-web/foundation/motion-duration.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/motion-duration/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/motion-duration.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/motion-duration.md)
 
 **What / 这是什么:** 动效时长是动画从开始到结束的时间，按交互类型分档：微反馈 100–150ms、标准过渡 200–300ms、强调入场 300–500ms。缓动决定加速减速的节奏，入场用 ease-out、退场用 ease-in。始终尊重 prefers-reduced-motion，把位移降级为淡入。
 
@@ -1727,7 +1733,7 @@
 ## foundation/pixel-density — Pixel Density & Resolution / 像素密度与分辨率
 
 - Type: foundation · Aliases: 像素密度 · 设备像素比 · 为什么图在手机上发虚 · 手机上看图模糊 · 高清屏 · Retina · DPR · pixel density · device pixel ratio
-- Page: /interface-atlas-web/foundation/pixel-density · JSON: /interface-atlas-web/api/concept/foundation/pixel-density.json · MD: /interface-atlas-web/foundation/pixel-density.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/pixel-density/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/pixel-density.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/pixel-density.md)
 
 **What / 这是什么:** 屏幕同时用两套像素计数：真实的设备像素与布局用的 CSS 像素，一个 CSS 像素里塞进几个设备像素就是设备像素比 DPR。手机像素密、CSS 像素少，位图被撑到 CSS 尺寸就发虚。位图按 2x/3x 提供并配 srcset 与矢量即可锐利；文字清晰度取决于字形渲染，与单位无关，rem 只用于相对根字号缩放。
 
@@ -1754,7 +1760,7 @@
 ## foundation/relative-units — Relative Units / 相对单位
 
 - Type: foundation · Aliases: 相对单位 · 相对长度 · rem 和 em 的区别 · 为什么改浏览器字号界面不变大 · 响应式单位 · relative units · rem vs em · px vs rem
-- Page: /interface-atlas-web/foundation/relative-units · JSON: /interface-atlas-web/api/concept/foundation/relative-units.json · MD: /interface-atlas-web/foundation/relative-units.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/relative-units/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/relative-units.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/relative-units.md)
 
 **What / 这是什么:** 长度可以写死成 px，也可以相对别的量：rem 相对根元素字号，em 相对元素自身或父级的字号，% 相对容器，vw/vh 相对视口。用户把浏览器默认字号调大时，用 px 排的版面纹丝不动，用 rem 的会整体放大。字号、间距、圆角尽量用 rem，只有边框与发丝线才写死 px。
 
@@ -1781,7 +1787,7 @@
 ## foundation/semantic-color — Semantic Color Token / 语义色
 
 - Type: foundation · Aliases: 语义色 · 语义色 token · 角色色 · 主题色变量 · 换肤 · semantic color · color token
-- Page: /interface-atlas-web/foundation/semantic-color · JSON: /interface-atlas-web/api/concept/foundation/semantic-color.json · MD: /interface-atlas-web/foundation/semantic-color.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/semantic-color/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/semantic-color.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/semantic-color.md)
 
 **What / 这是什么:** 按用途而非色相命名的颜色变量：bg、surface、text、muted、accent、danger。组件只认角色，主题切换时在映射层换指向即可，不必改组件。浅色、深色、高对比、品牌皮肤都是同一套角色的不同取值表。
 
@@ -1808,7 +1814,7 @@
 ## foundation/spacing-scale — Spacing Scale / 间距系统
 
 - Type: foundation · Aliases: 间距系统 · 间距阶梯 · 间距规范 · 为什么留白忽大忽小 · 间距尺寸 · spacing scale · spacing tokens · 4pt grid
-- Page: /interface-atlas-web/foundation/spacing-scale · JSON: /interface-atlas-web/api/concept/foundation/spacing-scale.json · MD: /interface-atlas-web/foundation/spacing-scale.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/spacing-scale/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/spacing-scale.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/spacing-scale.md)
 
 **What / 这是什么:** 用一组固定的间距档位（如 4、8、12、16、24、32、48px，通常按 4 或 8 的倍数生长）统一控制 padding、margin 与 gap。所有留白都从同一把尺子里取，而不是随手写数值，疏密节奏才稳定；间距同时承担分组，间距越大，元素之间的关系越疏远。
 
@@ -1835,7 +1841,7 @@
 ## foundation/touch-target — Touch Target / 触控目标
 
 - Type: foundation · Aliases: 触控目标 · 点击热区 · 可点区域 · 按钮太小点不到 · 手指点得中的范围 · 点按热区 · touch target · tap target
-- Page: /interface-atlas-web/foundation/touch-target · JSON: /interface-atlas-web/api/concept/foundation/touch-target.json · MD: /interface-atlas-web/foundation/touch-target.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/touch-target/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/touch-target.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/touch-target.md)
 
 **What / 这是什么:** 触控目标是手指能点中的可交互范围，不等于图标看起来多大。苹果 HIG 建议至少 44×44 CSS 像素，Material 建议 48dp；相邻目标之间还要留约 8px 间距，避免误触。视觉小图标可以用透明内边距或伪元素把热区撑大，而不用改变外观。
 
@@ -1862,7 +1868,7 @@
 ## foundation/type-scale — Type Scale / 字号阶梯
 
 - Type: foundation · Aliases: 字号阶梯 · 标题比例 · 字级 · 字体大小层级 · 字号系统 · type scale · modular scale
-- Page: /interface-atlas-web/foundation/type-scale · JSON: /interface-atlas-web/api/concept/foundation/type-scale.json · MD: /interface-atlas-web/foundation/type-scale.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/type-scale/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/type-scale.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/type-scale.md)
 
 **What / 这是什么:** 用一组按比例递增的字号定义标题与正文层级，让排版有稳定节奏。以正文基准字号乘以固定比例（如 1.25 大三度、1.333 纯四度）逐级放大，标题之间形成可预期的视觉落差，不必逐档拍脑袋定 px；也可用 sm/md/lg 尺码或 clamp() 流式档位落地。
 
@@ -1889,7 +1895,7 @@
 ## foundation/z-index — Z-index & Stacking / 层级与堆叠
 
 - Type: foundation · Aliases: 层级 · 堆叠 · 图层顺序 · 谁盖住谁 · 弹窗被盖住 · 层叠上下文 · z-index · stacking context
-- Page: /interface-atlas-web/foundation/z-index · JSON: /interface-atlas-web/api/concept/foundation/z-index.json · MD: /interface-atlas-web/foundation/z-index.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/foundation/z-index/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/foundation/z-index.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/foundation/z-index.md)
 
 **What / 这是什么:** 用 z-index 决定已定位元素在纸面上的前后顺序，但真正说话的是层叠上下文：一旦祖先把 transform、opacity 或 isolation 变成上下文， 子元素的 9999 就只在这个盒子里有效，永远压不过外面的 z-index: 1。与其到处写魔法数字，不如定一套从小到大的命名档位。
 
@@ -1916,11 +1922,11 @@
 ## motion/accordion-expand — Accordion Expand / 手风琴展开
 
 - Type: motion · Aliases: 手风琴展开 · 折叠展开 · 展开收起动画 · 下拉展开 · 折叠面板
-- Page: /interface-atlas-web/motion/accordion-expand · JSON: /interface-atlas-web/api/concept/motion/accordion-expand.json · MD: /interface-atlas-web/motion/accordion-expand.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/accordion-expand/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/accordion-expand.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/accordion-expand.md)
 
-**What / 这是什么:** 点击标题后内容区在高度方向展开或收起，像手风琴风箱。 关键是用 grid-template-rows 从 0fr 到 1fr 的高度动画， 让内容"推开来"而不是瞬间出现， 同时箭头旋转呼应状态。
+**What / 这是什么:** 手风琴展开是点击标题后让内容区逐渐增高、再次点击时逐渐收起的动效。常见问题列表里，答案展开时会把下方问题往下推，标题旁的箭头也随之转动，提示这一项当前的状态。
 
-**What (en):** Tapping a header expands or collapses the content vertically, like a bellows. The crux is animating grid-template-rows from 0fr to 1fr so content unfolds instead of popping in, with the chevron rotating in sync.
+**What (en):** An accordion animation expands or collapses a section below its heading. In an FAQ, the answer pushes later questions down as the arrow turns.
 
 **When to use:** FAQ、设置分组、详情页补充信息；长页面需要折叠低优先级内容；同组内容一次只看一个（互斥手风琴）
 
@@ -1944,7 +1950,7 @@
 ## motion/confetti — Confetti / 撒花彩带
 
 - Type: motion · Aliases: 撒花 · 彩带动画 · 庆祝特效 · 五彩纸屑 · 撒花庆祝
-- Page: /interface-atlas-web/motion/confetti · JSON: /interface-atlas-web/api/concept/motion/confetti.json · MD: /interface-atlas-web/motion/confetti.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/confetti/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/confetti.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/confetti.md)
 
 **What / 这是什么:** 完成关键动作后从一点爆出彩色纸屑飘落，用一次性高能量庆祝"做成了"。 只在里程碑出现：提交成功、任务完成、订阅达成—— 正因为稀有，才有庆祝的分量。
 
@@ -1972,11 +1978,11 @@
 ## motion/drawer-slide — Drawer Slide / 抽屉滑入
 
 - Type: motion · Aliases: 抽屉滑入 · 侧滑面板 · 侧边栏滑出 · 底部抽屉 · 滑出层
-- Page: /interface-atlas-web/motion/drawer-slide · JSON: /interface-atlas-web/api/concept/motion/drawer-slide.json · MD: /interface-atlas-web/motion/drawer-slide.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/drawer-slide/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/drawer-slide.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/drawer-slide.md)
 
-**What / 这是什么:** 面板从屏幕边缘（常为右侧或底部）滑入并带遮罩，像从抽屉里拉出来。 转场方向即空间隐喻：从边缘滑入表示"叠加的临时层"， 关闭时原路滑回，保持心智模型不换。
+**What / 这是什么:** 抽屉滑入让临时面板从屏幕边缘移入，关闭时沿原路退出，帮助用户看清面板与原页面的关系。打开筛选项时，面板可以从右侧或底部滑入，遮罩下仍能看到原来的页面。
 
-**What (en):** A panel slides in from a screen edge — usually right or bottom — over a scrim, like pulling out a drawer. Direction carries the spatial metaphor: entering from the edge marks it as a temporary layer, and it exits back the same way, keeping the mental model intact.
+**What (en):** A drawer slides in from a screen edge and retreats the same way. A filter panel can enter from the right or bottom while the page stays visible behind it.
 
 **When to use:** 移动端筛选、设置、详情等次级内容；需要保留主页面上下文的侧边操作；底部抽屉（bottom sheet）承载移动端快捷操作
 
@@ -2000,7 +2006,7 @@
 ## motion/elastic-bounce — Elastic Bounce / 弹性回跳
 
 - Type: motion · Aliases: 弹性回跳 · 果冻效果 · 回弹动画 · 弹簧动效 · Q弹效果
-- Page: /interface-atlas-web/motion/elastic-bounce · JSON: /interface-atlas-web/api/concept/motion/elastic-bounce.json · MD: /interface-atlas-web/motion/elastic-bounce.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/elastic-bounce/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/elastic-bounce.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/elastic-bounce.md)
 
 **What / 这是什么:** 元素到位后不是稳稳停住，而是带一两次越过后回弹的振荡， 像有弹性地"Q 一下"。 给界面注入物理感和俏皮感， 常用于成功状态、奖励时刻或品牌化入场。
 
@@ -2028,11 +2034,11 @@
 ## motion/hover-glow — Hover Glow / 悬停发光
 
 - Type: motion · Aliases: 悬浮发光 · hover 发光 · 按钮发光 · 鼠标放上去发光 · 边缘光晕 · glow effect
-- Page: /interface-atlas-web/motion/hover-glow · JSON: /interface-atlas-web/api/concept/motion/hover-glow.json · MD: /interface-atlas-web/motion/hover-glow.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/hover-glow/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/hover-glow.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/hover-glow.md)
 
-**What / 这是什么:** 鼠标悬停时元素边缘泛出柔和光晕，用外发光阴影或径向渐变沿边框晕开， 颜色多为品牌强调色。相比投影的"物理抬升"，光晕暗示的是"能量"与"可交互"， 常用于深色界面、游戏感产品与霓虹风格按钮。
+**What / 这是什么:** 悬停发光是指鼠标移到按钮上时，边缘出现一圈柔和的光晕，提示这个按钮可以点击。深色页面里，如果想突出当前指向的按钮又要保持它的位置，可以只改变光晕。
 
-**What (en):** On hover, a soft glow blooms around the element's edges — an outer box-shadow or radial gradient tinted with the brand accent. Unlike a shadow's physical lift, glow signals energy and interactivity; common on dark UIs, gaming products and neon-style buttons.
+**What (en):** A hover glow lights up the edges of a button under the pointer. On a dark page, it can highlight the target while keeping the button in place.
 
 **When to use:** 深色界面上突出主操作按钮或图标；霓虹 / 游戏 / 科技感的产品调性；与 hover-lift 二选一，避免同时叠加
 
@@ -2056,11 +2062,11 @@
 ## motion/hover-lift — Hover Lift / 悬浮上浮
 
 - Type: motion · Aliases: 卡片悬浮 · hover 浮起 · 鼠标放上去浮起来 · 上浮效果 · 悬停抬升 · 卡片浮起来
-- Page: /interface-atlas-web/motion/hover-lift · JSON: /interface-atlas-web/api/concept/motion/hover-lift.json · MD: /interface-atlas-web/motion/hover-lift.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/hover-lift/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/hover-lift.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/hover-lift.md)
 
-**What / 这是什么:** 鼠标悬停时卡片或按钮轻轻上浮（translateY -2～6px）并加深投影， 像被无形的手托起。最常见的"这个可以点"的桌面端暗示， 成本极低但立刻让页面有层次和呼吸感。
+**What / 这是什么:** 鼠标悬停在卡片上时，卡片会向上浮起几像素，底部阴影随之加深。商品列表里多张卡片并排时，这个变化能提示用户当前指向哪一张、点击会打开哪件商品。
 
-**What (en):** On hover, a card or button lifts slightly (translateY -2–6px) while its shadow deepens — as if raised by an invisible hand. The most common desktop affordance for "this is clickable": nearly free, instantly adds depth and life.
+**What (en):** A hover lift raises a card slightly and deepens its shadow when the pointer moves over it. In a product grid, it shows which item a click will open.
 
 **When to use:** 卡片网格、商品卡、文章卡等可点击块；桌面端为主的交互（hover 是桌面专属语言）；平面层级需要区分可交互与静态元素
 
@@ -2083,11 +2089,11 @@
 ## motion/loading-spinner — Loading Spinner / 加载指示器
 
 - Type: motion · Aliases: 加载图标 · 转圈加载 · 加载中图标 · 转圈圈 · loading 转圈 · 旋转加载
-- Page: /interface-atlas-web/motion/loading-spinner · JSON: /interface-atlas-web/api/concept/motion/loading-spinner.json · MD: /interface-atlas-web/motion/loading-spinner.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/loading-spinner/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/loading-spinner.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/loading-spinner.md)
 
-**What / 这是什么:** 用一个持续旋转的圆环或圆点表示"正在处理"。占用空间极小、语义全球通用， 适合嵌入按钮内、跟随光标或作为局部区块的轻量加载反馈。 它只表达"忙碌"，不表达进度多少，也不预告还剩多久。
+**What / 这是什么:** 加载指示器用旋转的圆环或循环跳动的圆点告诉用户，系统仍在处理请求。提交表单后，如果只能确认请求正在进行，却算不出完成了多少，就适合用它代替百分比进度条。
 
-**What (en):** A continuously rotating ring or dots that says "work in progress". Tiny in footprint and universally understood, it fits inside buttons, cursors or small regions as lightweight feedback. It communicates busyness only — neither progress amount nor time remaining.
+**What (en):** A spinner uses a rotating ring or looping dots to show that work is underway. Use it after submitting a form when you cannot measure progress.
 
 **When to use:** 1～5 秒的短时等待（请求、提交、刷新）；按钮内联表示"点击已生效，处理中"；局部小区域加载，不值得整页骨架屏
 
@@ -2111,7 +2117,7 @@
 ## motion/magnetic-button — Magnetic Button / 磁吸按钮
 
 - Type: motion · Aliases: 磁吸按钮 · 磁性按钮 · 按钮被鼠标吸过去 · 鼠标靠近按钮偏移 · magnetic effect · 磁力吸附
-- Page: /interface-atlas-web/motion/magnetic-button · JSON: /interface-atlas-web/api/concept/motion/magnetic-button.json · MD: /interface-atlas-web/motion/magnetic-button.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/magnetic-button/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/magnetic-button.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/magnetic-button.md)
 
 **What / 这是什么:** 鼠标靠近按钮时，按钮像被磁铁吸住一样朝光标方向偏移一小段距离， 离开后弹性归位。偏移量按光标与按钮中心的距离计算，通常限制在 8～20px。 一种高"手感"的桌面端彩蛋交互，常出现在作品集与创意官网。
 
@@ -2138,11 +2144,11 @@
 ## motion/marquee — Marquee / 跑马灯
 
 - Type: motion · Aliases: 横向滚动广告位 · 跑马灯 · 无限滚动条带 · 循环滚动横幅 · 滚动字幕
-- Page: /interface-atlas-web/motion/marquee · JSON: /interface-atlas-web/api/concept/motion/marquee.json · MD: /interface-atlas-web/motion/marquee.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/marquee/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/marquee.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/marquee.md)
 
-**What / 这是什么:** 一条内容带在水平方向匀速循环滚动，首尾无缝衔接。 用于 logo 墙、合作方名单、公告与促销横幅——用"连续流动"表达数量多与不间断， 而不是引导用户逐条读完。
+**What / 这是什么:** 跑马灯让一排文字或标志沿水平方向匀速滚动，末尾接回开头，形成连续的内容带。它适合在有限宽度内展示一长串合作品牌，逐条必读的公告则更适合静态列表。
 
-**What (en):** A horizontal strip of content scrolling continuously and looping seamlessly. Used for logo walls, partner lists, announcements and promo banners — the endless flow signals abundance; it never asks users to read every item.
+**What (en):** A marquee scrolls a row of text or logos in a continuous loop. It suits a long strip of partner logos, but essential notices are easier to read in a list.
 
 **When to use:** 合作方/logo 墙，展示"很多谁在用我们"；公告条、促销横幅的循环展示；内容远超容器宽度且无需逐条阅读
 
@@ -2166,7 +2172,7 @@
 ## motion/morphing-icon — Morphing Icon / 图标变形
 
 - Type: motion · Aliases: 图标变形 · 汉堡变叉 · 图标切换动画 · 菜单变关闭 · 图标过渡
-- Page: /interface-atlas-web/motion/morphing-icon · JSON: /interface-atlas-web/api/concept/motion/morphing-icon.json · MD: /interface-atlas-web/motion/morphing-icon.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/morphing-icon/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/morphing-icon.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/morphing-icon.md)
 
 **What / 这是什么:** 一个图标在两种状态间平滑变形，而不是替换—— 最经典是汉堡三横变关闭叉。 用同一组线条的旋转、位移与透明度组合完成， 传达"同一个控件换了状态"。
 
@@ -2194,11 +2200,11 @@
 ## motion/number-counter — Number Counter / 数字滚动
 
 - Type: motion · Aliases: 数字滚动增长 · 数字从小到大 · 计数动画 · 数字跳到目标值 · 数据滚动
-- Page: /interface-atlas-web/motion/number-counter · JSON: /interface-atlas-web/api/concept/motion/number-counter.json · MD: /interface-atlas-web/motion/number-counter.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/number-counter/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/number-counter.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/number-counter.md)
 
-**What / 这是什么:** 数字从 0（或旧值）滚动增长到目标值，让计数过程本身表达"数据在增长"。 常用于数据看板大数字、统计区与里程碑（"10 万用户"）。 数字成为动效的主角，比静态数值更有说服力。
+**What / 这是什么:** 数字滚动让一个数值从零或旧值逐步变化到目标值，把读者的注意力引向最终数字。产品首页展示累计下载量时，可以让数字滚动一次，停在准确的总数上供人查看。
 
-**What (en):** Animates a number from zero (or a previous value) up to its target, so the counting itself tells the story of growth. Common on dashboard KPIs, stats sections and milestones ("100k users") — the digit becomes the animation, far more persuasive than a static figure.
+**What (en):** An animated counter counts up from zero or a previous value to a target. For total downloads, run it once and leave the final number visible.
 
 **When to use:** 首屏或统计区的大数字（KPI、用户数、下载量）；数字进入视口时触发一次，强调里程碑；数值更新时从旧值过渡到新值，保持连续感
 
@@ -2221,7 +2227,7 @@
 ## motion/page-transition — Page Transition / 页面切换过渡
 
 - Type: motion · Aliases: 页面转场 · 切换动画 · 页面跳转动画 · 转场效果 · 路由过渡 · page switch animation
-- Page: /interface-atlas-web/motion/page-transition · JSON: /interface-atlas-web/api/concept/motion/page-transition.json · MD: /interface-atlas-web/motion/page-transition.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/page-transition/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/page-transition.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/page-transition.md)
 
 **What / 这是什么:** 页面之间切换时，旧页面滑出或淡出、新页面滑入或淡入，让路由跳转 从"硬切"变成一段 200～400ms 的连续运动。方向应与信息层级一致： 进入下级页面向左推入，返回时向右退出，帮助用户建立空间心智模型。
 
@@ -2249,11 +2255,11 @@
 ## motion/parallax — Parallax / 视差滚动
 
 - Type: motion · Aliases: 视差滚动 · 背景慢速滚动 · 分层滚动 · 视差效果
-- Page: /interface-atlas-web/motion/parallax · JSON: /interface-atlas-web/api/concept/motion/parallax.json · MD: /interface-atlas-web/motion/parallax.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/parallax/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/parallax.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/parallax.md)
 
-**What / 这是什么:** 滚动时不同图层以不同速度移动——背景慢、前景快—— 用速度差制造纵深。 是"2D 里伪造 3D"最便宜的手段， 常见于首屏大图与滚动叙事页面。
+**What / 这是什么:** 视差滚动让远景、中景和近景随页面滚动以不同速度移动，在平面上表现距离。设计网页首屏插画时，让远处的背景比近处的物体移动得慢，就能看出前后层次。
 
-**What (en):** On scroll, layers move at different speeds — background slower, foreground faster — and the velocity gap reads as depth. The cheapest way to fake 3D in 2D; a staple of hero sections and scrollytelling.
+**What (en):** Parallax scrolling creates depth by moving layers at different speeds. In a hero illustration, let the background move more slowly than the foreground.
 
 **When to use:** 首屏大图或插画需要纵深与电影感；滚动叙事页面，图层分段讲述；装饰性背景纹理缓慢移动
 
@@ -2277,11 +2283,11 @@
 ## motion/press-feedback — Press Feedback / 按压反馈
 
 - Type: motion · Aliases: 点击反馈 · 按钮缩一下 · 按下缩放 · 按压缩小 · tap feedback · active scale
-- Page: /interface-atlas-web/motion/press-feedback · JSON: /interface-atlas-web/api/concept/motion/press-feedback.json · MD: /interface-atlas-web/motion/press-feedback.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/press-feedback/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/press-feedback.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/press-feedback.md)
 
-**What / 这是什么:** 用户按下按钮、卡片等可点击元素时，元素轻微缩小（通常 0.95～0.98）， 松开后弹回。一个几十毫秒的细节，让界面"手感"立刻从网页变成实体按键。
+**What / 这是什么:** 按压反馈让按钮在按下时轻微缩小或下沉，松开后恢复原状，让用户知道这次按压已被识别。用在提交按钮上时，还要单独显示处理结果，按下并不代表提交成功。
 
-**What (en):** When users press a clickable element it scales down slightly (typically 0.95–0.98) and springs back on release. A few tens of milliseconds that make a UI feel like physical buttons instead of flat web pages.
+**What (en):** Press feedback briefly shrinks or lowers a button until release. On a submit button, show the outcome separately so a press cannot imply success.
 
 **When to use:** 所有可点击元素：按钮、卡片、图标按钮；移动端与触屏界面（按压是最主要操作）；需要"实体感"的产品调性
 
@@ -2305,11 +2311,11 @@
 ## motion/ripple — Ripple / 点击涟漪
 
 - Type: motion · Aliases: 水波纹 · 点击涟漪 · 波纹扩散 · material 点击效果 · 涟漪动画
-- Page: /interface-atlas-web/motion/ripple · JSON: /interface-atlas-web/api/concept/motion/ripple.json · MD: /interface-atlas-web/motion/ripple.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/ripple/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/ripple.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/ripple.md)
 
-**What / 这是什么:** 点击位置向外扩散一圈半透明圆形波纹后消散，把"点中了哪里"可视化。 Material Design 的标志性按压反馈， 让无生命的点击立刻获得物理感——像石头落进水面。
+**What / 这是什么:** 点击涟漪是从手指或鼠标按下的位置向外扩散、逐渐淡去的圆形波纹，让用户看清点中了哪里。在宽按钮或整行都能点击的列表里，波纹的起点能标出实际触点。
 
-**What (en):** A translucent circle expands from the exact tap point and fades out, visualising where the press landed. Material Design's signature press feedback — it gives clicks a physical sense, like a stone dropped on water.
+**What (en):** A ripple spreads from the point of contact and fades to show where a tap landed. On a wide button or list row, it pinpoints the touch location.
 
 **When to use:** 按钮、列表项、卡片等大面积可点击元素；触屏为主的界面（按压即触发，不依赖 hover）；密集列表中需要明确"点在了哪里"
 
@@ -2333,11 +2339,11 @@
 ## motion/scroll-driven-animation — Scroll-driven Animation / 滚动驱动动画
 
 - Type: motion · Aliases: 滚动驱动动画 · 滚动动画 · 随滚动动 · 滑到哪动到哪 · scroll animation · scroll-driven · scroll-linked animation
-- Page: /interface-atlas-web/motion/scroll-driven-animation · JSON: /interface-atlas-web/api/concept/motion/scroll-driven-animation.json · MD: /interface-atlas-web/motion/scroll-driven-animation.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/scroll-driven-animation/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/scroll-driven-animation.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/scroll-driven-animation.md)
 
-**What / 这是什么:** 动画进度绑定滚动位置而非时间：滚到哪、动到哪，可来回擦洗。能做滚动进度条、随滚动展开的叙事与视差层。与滚动显现不同，它不是触发后播完，而是由滚动位置精确擦洗进度。
+**What / 这是什么:** 滚动驱动动画把播放进度直接绑定到滚动位置，向回滚动时动画也跟着倒退。阅读长文时，顶部进度条随阅读位置伸缩，而滚动显现通常在内容进入视口后自行播完。
 
-**What (en):** Animation progress is tied to scroll position rather than time: scrub to where you want, even backwards. It powers scroll-linked progress bars, scroll-unfurled storytelling and parallax layers. Unlike scroll reveal it does not play once after a trigger — scroll position scrubs the timeline.
+**What (en):** Scroll-driven animation ties progress to scroll position. A reading bar shrinks as you scroll back up, while a scroll reveal can play on its own.
 
 **When to use:** 叙事随滚动展开，进度要与阅读位置同步；需要滚动进度指示或阅读深度反馈；视差层、粘性章节等空间层次表达
 
@@ -2361,11 +2367,11 @@
 ## motion/scroll-reveal — Scroll Reveal / 滚动显现
 
 - Type: motion · Aliases: 滚动显现 · 滚动淡入 · 进入视口动画 · 滑到那里才出现 · 滚动出现 · scroll into view animation
-- Page: /interface-atlas-web/motion/scroll-reveal · JSON: /interface-atlas-web/api/concept/motion/scroll-reveal.json · MD: /interface-atlas-web/motion/scroll-reveal.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/scroll-reveal/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/scroll-reveal.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/scroll-reveal.md)
 
-**What / 这是什么:** 元素滚动进入视口时才播放淡入、上浮或滑入动画，之前保持隐藏或占位。 把"一次性呈现全部内容"变成"随阅读节奏逐段揭示"，让长页面的信息 更有秩序感。通常由 IntersectionObserver 触发，只播一次。
+**What / 这是什么:** 滚动显现是在内容进入视口时触发淡入或上浮，让长页面的各段内容随阅读依次出现。比如标题进入画面后，说明和按钮可以接着浮现，即使用户停止滚动，动画也能播完。
 
-**What (en):** Elements stay hidden until they enter the viewport, then play a fade, rise or slide-in — once. It replaces "dump everything at once" with content revealed at the pace of reading, giving long pages a sense of order. Usually triggered by IntersectionObserver.
+**What (en):** A scroll reveal starts when content enters the viewport. A heading, description and button can fade in one after another even if scrolling stops.
 
 **When to use:** 长落地页的分区内容逐段呈现；文章、案例展示等线性阅读内容；需要引导视线自上而下移动
 
@@ -2389,11 +2395,11 @@
 ## motion/shared-element-transition — Shared Element Transition / 共享元素转场
 
 - Type: motion · Aliases: 共享元素转场 · 元素飞入详情 · 卡片放大成页面 · 无缝转场 · hero 动画
-- Page: /interface-atlas-web/motion/shared-element-transition · JSON: /interface-atlas-web/api/concept/motion/shared-element-transition.json · MD: /interface-atlas-web/motion/shared-element-transition.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/shared-element-transition/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/shared-element-transition.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/shared-element-transition.md)
 
-**What / 这是什么:** 列表里的缩略图或卡片在打开详情时"飞"成详情页主图—— 同一个元素跨两个视图连续运动， 而不是各自出现。 元素身份在转场中保持连续， 是最强的上下文延续。
+**What / 这是什么:** 共享元素转场让同一个视觉元素在两个视图之间连续移动或缩放，帮助用户看清新内容来自哪里。打开列表卡片时，卡片可以放大成详情面板，关闭时再缩回列表中的原位置。
 
-**What (en):** A thumbnail in a list "flies" into the hero of the detail view — the same element moving continuously across two states instead of both views fading. Identity stays continuous through the transition: the strongest form of context preservation.
+**What (en):** A shared element transition keeps one object in view as the scene changes. A list card grows into a detail panel and shrinks back when closed.
 
 **When to use:** 列表 → 详情（图片、卡片、商品）；需要强调"还是那件东西"的选中场景；媒体浏览、相册、文件预览
 
@@ -2417,7 +2423,7 @@
 ## motion/spring-animation — Spring Animation / 弹簧动画
 
 - Type: motion · Aliases: 弹簧动画 · 弹簧效果 · 弹一下 · 物理动画 · 回弹落位 · spring animation · spring physics · springy motion
-- Page: /interface-atlas-web/motion/spring-animation · JSON: /interface-atlas-web/api/concept/motion/spring-animation.json · MD: /interface-atlas-web/motion/spring-animation.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/spring-animation/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/spring-animation.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/spring-animation.md)
 
 **What / 这是什么:** 用弹簧物理（刚度、阻尼）驱动的运动：可冲过终点再回落稳定，也可临界阻尼稳稳停住。比固定缓动更有质量感与连续性，适合拖拽落位、开关拨动与强调出现。过冲幅度需克制，避免失控感。
 
@@ -2445,11 +2451,11 @@
 ## motion/stagger-reveal — Stagger Reveal / 逐项浮现
 
 - Type: motion · Aliases: 逐项浮现 · 列表交错出现 · 依次淡入 · 逐个加载出现 · 瀑布式出现
-- Page: /interface-atlas-web/motion/stagger-reveal · JSON: /interface-atlas-web/api/concept/motion/stagger-reveal.json · MD: /interface-atlas-web/motion/stagger-reveal.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/stagger-reveal/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/stagger-reveal.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/stagger-reveal.md)
 
-**What / 这是什么:** 一组元素不一起出现，而是按固定间隔依次淡入或上浮，像点名一样逐个到位。 间隔 40～120ms 即可让列表"有秩序地醒来"， 比整块淡入更有生命感，也比真实逐项加载等待感更低。
+**What / 这是什么:** 逐项浮现让一组元素以短暂间隔依次淡入或上移，引导视线沿着列表往下看。即使所有数据都已就绪，任务卡片也可以错开出现，用户看到的先后顺序由动画控制。
 
-**What (en):** Instead of appearing at once, a group of items enters one after another at a fixed interval — like roll call. A 40–120ms gap lets a list wake up in order: livelier than a single fade, less impatient than true sequential loading.
+**What (en):** A staggered reveal starts each item a little later than the last. Task cards can fade in one by one even when all the data is already available.
 
 **When to use:** 列表、卡片网格、导航项首次进入视口；弹层内的成组内容（菜单项、通知列表）；强调"一批结果"的整体感与顺序
 
@@ -2472,11 +2478,11 @@
 ## motion/text-reveal — Text Reveal / 文字显现
 
 - Type: motion · Aliases: 文字一段一段出现 · 文字逐行出现 · 标题文字渐显 · 一行一行浮现 · 打字机出现
-- Page: /interface-atlas-web/motion/text-reveal · JSON: /interface-atlas-web/api/concept/motion/text-reveal.json · MD: /interface-atlas-web/motion/text-reveal.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/text-reveal/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/text-reveal.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/text-reveal.md)
 
-**What / 这是什么:** 把标题或段落按行、按词逐个显现，而不是整块淡入。文字"被说出来"的节奏感让信息有先后与分量， 常用于落地页首屏大标题、章节开场与滚动叙事， 通常进入视口时触发一次。
+**What / 这是什么:** 文字显现把标题或段落拆成行、词或单字，按顺序露出文字来控制阅读节奏。落地页开场时，可以让每行标题从遮罩下方依次向上滑出，比整段同时淡入更容易突出每一句话。
 
-**What (en):** Reveals a headline line by line or word by word instead of fading the whole block in. The spoken-rhythm staggering gives copy order and weight — a staple of landing-page hero titles, section intros and scrollytelling, usually triggered once on entering the viewport.
+**What (en):** A text reveal brings words or lines into view in sequence. A landing page headline can slide up through a mask one line at a time to pace the opening.
 
 **When to use:** 落地页首屏大标题、品牌口号需要登场感；滚动到视口时逐段显现，引导阅读顺序；编辑排版类页面，文字本身是主角
 
@@ -2500,11 +2506,11 @@
 ## motion/toast-slide-in — Toast Slide-in / 提示滑入
 
 - Type: motion · Aliases: 消息提示滑入 · 弹出提示 · toast 动画 · 通知滑入 · 底部提示浮现
-- Page: /interface-atlas-web/motion/toast-slide-in · JSON: /interface-atlas-web/api/concept/motion/toast-slide-in.json · MD: /interface-atlas-web/motion/toast-slide-in.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/toast-slide-in/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/toast-slide-in.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/toast-slide-in.md)
 
-**What / 这是什么:** 操作结果以一条短提示从屏幕边缘滑入（常为底部或右上角）， 停留数秒后自动滑出。 动效分三段：滑入—停留—滑出， 方向与来源一致——从边缘来，回边缘去。
+**What / 这是什么:** 提示滑入让一条短消息从屏幕边缘进入，停留片刻再沿原路退出，提醒用户刚才的操作有了结果。保存成功后用它显示确认消息，用户可以继续编辑，无需关掉弹窗。
 
-**What (en):** A short notice slides in from a screen edge — bottom or top-right — lingers a few seconds, then slides back out. Three phases: enter, hold, exit; it always returns toward the edge it came from.
+**What (en):** A toast slides in from the edge, pauses and slides back out to report an outcome. Use it to confirm a save while the user keeps editing.
 
 **When to use:** 操作成功、失败、已撤销等轻量结果反馈；不打断当前任务的异步完成通知；配合撤销操作的短时窗口提示
 
@@ -2527,11 +2533,11 @@
 ## motion/view-transition — View Transition / 视图过渡
 
 - Type: motion · Aliases: 视图过渡 · 页面过渡动画 · 切换动画 · 换页过渡 · view transition · view transitions api
-- Page: /interface-atlas-web/motion/view-transition · JSON: /interface-atlas-web/api/concept/motion/view-transition.json · MD: /interface-atlas-web/motion/view-transition.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/motion/view-transition/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/motion/view-transition.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/motion/view-transition.md)
 
-**What / 这是什么:** 用浏览器原生 View Transitions API 在页面状态切换时做平滑过渡：旧视图淡出、新视图淡入，关键元素可共享形变。它把状态跳变藏进连续的空间叙事，让"换了一屏"读起来像"移了一步"，而不是硬切。
+**What / 这是什么:** 视图过渡用淡入淡出或滑动衔接新旧画面，让用户看清页面状态的切换。比如从列表打开详情时，可以让旧视图逐渐淡出、新视图同时淡入，无需指定某张卡片作为共享元素。
 
-**What (en):** A browser-native transition between page states via the View Transitions API: the old view fades out, the new one fades in, and key elements can morph as shared targets. It hides the jump inside continuous spatial narrative so "a new screen" reads as "one step over" rather than a hard cut.
+**What (en):** A view transition connects two screen states with a fade or slide. A list can crossfade into a detail view without animating an individual card.
 
 **When to use:** 同文档内状态或路由切换需要连续感（列表↔详情）；存在应保持视觉连续的关键元素（标题、图片、按钮）；目标浏览器已支持 View Transitions API
 
@@ -2555,7 +2561,7 @@
 ## pages/about — About Page / 关于页
 
 - Type: pages · Aliases: 关于页 · 关于我们 · 公司介绍页 · 团队介绍页 · 我们是谁 · 品牌故事页 · 关于我们页面
-- Page: /interface-atlas-web/pages/about · JSON: /interface-atlas-web/api/concept/pages/about.json · MD: /interface-atlas-web/pages/about.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/about/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/about.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/about.md)
 
 **What / 这是什么:** 向访客解释「我们是谁、为什么做这件事」的品牌页面：开头用一句使命宣言定调，中段以创始故事、发展历程或团队照片建立信任，再用价值观与关键数据支撑，结尾导向联系、招聘或产品。
 
@@ -2583,7 +2589,7 @@
 ## pages/blog-index — Blog Index / 博客列表页
 
 - Type: pages · Aliases: 博客列表页 · 文章列表 · 博客首页 · 资讯列表页 · 文章列表页 · 博客目录 · blog 首页
-- Page: /interface-atlas-web/pages/blog-index · JSON: /interface-atlas-web/api/concept/pages/blog-index.json · MD: /interface-atlas-web/pages/blog-index.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/blog-index/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/blog-index.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/blog-index.md)
 
 **What / 这是什么:** 按时间或主题聚合文章的内容索引页：顶部先给一条编辑推荐的头条，再用卡片流或列表铺开全部文章，每项含题图、标题、摘要、分类与日期；分类导航与搜索负责收窄范围，分页或无限滚动负责继续加载。
 
@@ -2611,7 +2617,7 @@
 ## pages/blog-post — Blog Post / 博客文章页
 
 - Type: pages · Aliases: 博客文章页 · 文章详情页 · 单篇文章页 · 正文页 · 博客正文 · 文章内容页 · 读文章的页面
-- Page: /interface-atlas-web/pages/blog-post · JSON: /interface-atlas-web/api/concept/pages/blog-post.json · MD: /interface-atlas-web/pages/blog-post.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/blog-post/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/blog-post.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/blog-post.md)
 
 **What / 这是什么:** 围绕单篇文章组织的阅读页：文章头给出标题、作者、发布时间与预计阅读时长，正文保持一行 45～75 字符的舒适行宽，侧栏或文首提供可跳转的目录，文末用作者卡与相关文章把读者留在站内。
 
@@ -2639,7 +2645,7 @@
 ## pages/calendar — Calendar Page / 日历页
 
 - Type: pages · Aliases: 日历页 · 日程页 · 日历界面 · 排期页面 · 日程表 · 月历 · 看日期的页面 · 安排时间的页面
-- Page: /interface-atlas-web/pages/calendar · JSON: /interface-atlas-web/api/concept/pages/calendar.json · MD: /interface-atlas-web/pages/calendar.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/calendar/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/calendar.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/calendar.md)
 
 **What / 这是什么:** 用时间网格承载事件与日程的页面：以月、周、日三种尺度切换视图，事件块按起止时间定位并支持拖拽改期， 顶部有今天、前后翻页与视图切换，侧栏列出待办与冲突。 它是排期、预约与团队协调的主界面。
 
@@ -2668,7 +2674,7 @@
 ## pages/changelog — Changelog / 更新日志页
 
 - Type: pages · Aliases: 更新日志 · 更新日志页 · 版本更新记录 · 更新记录页 · 发版说明 · 版本历史页 · 新版本改了啥 · 更新公告页
-- Page: /interface-atlas-web/pages/changelog · JSON: /interface-atlas-web/api/concept/pages/changelog.json · MD: /interface-atlas-web/pages/changelog.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/changelog/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/changelog.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/changelog.md)
 
 **What / 这是什么:** 按时间倒序罗列产品每次变化的页面：每条版本以日期与版本号开头，用新增、改进、修复分组呈现， 重要变更附迁移说明与链接。它让用户与团队在同一份事实源上理解「这次更新影响我什么」。
 
@@ -2696,7 +2702,7 @@
 ## pages/chat — Chat / Messaging / 聊天消息页
 
 - Type: pages · Aliases: 聊天页 · 聊天消息页 · 私信页 · 对话页 · 消息窗口 · 聊天界面 · 发消息的页面 · 会话列表
-- Page: /interface-atlas-web/pages/chat · JSON: /interface-atlas-web/api/concept/pages/chat.json · MD: /interface-atlas-web/pages/chat.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/chat/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/chat.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/chat.md)
 
 **What / 这是什么:** 以对话为单位组织消息的页面：左侧会话列表按最新消息排序，右侧线程区按时间正序铺气泡， 底部输入框承担发送与附件，顶部显示对方状态与操作。 它把异步沟通的上下文留在同一条线程里，适合客服、社区与团队协作场景。
 
@@ -2725,7 +2731,7 @@
 ## pages/checkout — Checkout Page / 结账页
 
 - Type: pages · Aliases: 结账页 · 下单页 · 付款页面 · 收银台 · 提交订单页 · 支付页面 · 买的东西确认页
-- Page: /interface-atlas-web/pages/checkout · JSON: /interface-atlas-web/api/concept/pages/checkout.json · MD: /interface-atlas-web/pages/checkout.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/checkout/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/checkout.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/checkout.md)
 
 **What / 这是什么:** 电商转化的最后一公里：页面把收货信息、配送方式、支付方式和订单摘要组织成一条 不可回头的短流程，步骤条标示进度，表单尽量预填与自动更正，摘要常驻展示金额明细。 核心原则是每一步只问必要的信息，任何犹豫点（运费、总金额）都要提前说清楚。
 
@@ -2753,7 +2759,7 @@
 ## pages/contact — Contact Page / 联系页
 
 - Type: pages · Aliases: 联系页 · 联系我们 · 联系表单页 · 客服联系页 · 留言页 · 找我们页面 · 商务合作页
-- Page: /interface-atlas-web/pages/contact · JSON: /interface-atlas-web/api/concept/pages/contact.json · MD: /interface-atlas-web/pages/contact.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/contact/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/contact.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/contact.md)
 
 **What / 这是什么:** 收集访客留言并提供多种联系渠道的页面：主表单只问必要字段（姓名、邮箱、主题、留言），提交后给出明确成功反馈；旁边或下方并列邮箱、电话、地址与社交入口，再用简短 FAQ 拦下高频问题。
 
@@ -2781,7 +2787,7 @@
 ## pages/dashboard — Dashboard / 仪表盘
 
 - Type: pages · Aliases: 后台管理首页 · 仪表盘 · 后台首页 · 数据看板 · 管理面板首页 · 数据大盘 · admin 后台
-- Page: /interface-atlas-web/pages/dashboard · JSON: /interface-atlas-web/api/concept/pages/dashboard.json · MD: /interface-atlas-web/pages/dashboard.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/dashboard/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/dashboard.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/dashboard.md)
 
 **What / 这是什么:** 把关键数据与操作入口聚在一屏内的后台首页，用区域化网格组织：顶栏与侧栏负责导航， 中部依次铺指标卡、图表区和主表格，让用户打开就能看到系统当前状态并直接下钻。 它是后台产品信息架构的核心页面，密度与分区方式决定了整站的阅读节奏。
 
@@ -2809,7 +2815,7 @@
 ## pages/documentation — Documentation Page / 文档页
 
 - Type: pages · Aliases: 文档站 · 帮助文档 · 开发者文档 · 使用手册 · 说明文档 · API 文档 · 帮助中心页面
-- Page: /interface-atlas-web/pages/documentation · JSON: /interface-atlas-web/api/concept/pages/documentation.json · MD: /interface-atlas-web/pages/documentation.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/documentation/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/documentation.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/documentation.md)
 
 **What / 这是什么:** 以阅读为中心的长驻内容页面：一侧是可折叠的文档树导航，正文栏承载标题层级、段落、 代码块与提示框，宽屏下再加页内目录（TOC）标示当前阅读位置。页面靠永久链接与 上一页/下一页串联成站，搜索是第一入口，结构稳定到可以背下来。
 
@@ -2837,7 +2843,7 @@
 ## pages/error-404 — 404 Page / 404 页面
 
 - Type: pages · Aliases: 404 页面 · 找不到页面 · 页面不存在 · 页面打不开 · 链接点进去空的 · 迷路页 · 死链页
-- Page: /interface-atlas-web/pages/error-404 · JSON: /interface-atlas-web/api/concept/pages/error-404.json · MD: /interface-atlas-web/pages/error-404.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/error-404/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/error-404.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/error-404.md)
 
 **What / 这是什么:** 在用户请求的地址不存在时展示的兜底页面：用一句人话说明发生了什么，提供返回首页、搜索或推荐入口，把一次失败访问转成继续浏览的机会。它不解决问题本身，但决定用户是离开还是留下。
 
@@ -2865,7 +2871,7 @@
 ## pages/error-500 — Server Error Page / 服务错误页
 
 - Type: pages · Aliases: 500 页面 · 服务器错误 · 服务出错页 · 系统错误页 · 服务崩了 · 服务器开小差 · 页面出错了
-- Page: /interface-atlas-web/pages/error-500 · JSON: /interface-atlas-web/api/concept/pages/error-500.json · MD: /interface-atlas-web/pages/error-500.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/error-500/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/error-500.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/error-500.md)
 
 **What / 这是什么:** 在后端异常、请求无法完成时展示的页面：不暴露内部细节，用中性语气说明是服务端问题，给出稍后重试或联系支持的路径，并尽量保留用户已输入的内容。它承担故障期间的信任维护。
 
@@ -2893,7 +2899,7 @@
 ## pages/faq — FAQ Page / 常见问题页
 
 - Type: pages · Aliases: 常见问题 · 常见问题页 · 问答页 · 帮助问答 · 疑难解答 · 帮助中心问答 · 你问我答
-- Page: /interface-atlas-web/pages/faq · JSON: /interface-atlas-web/api/concept/pages/faq.json · MD: /interface-atlas-web/pages/faq.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/faq/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/faq.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/faq.md)
 
 **What / 这是什么:** 把用户反复提出的问题按主题归组、可逐条展开的页面：用问题式标题降低查找成本，配合锚点、搜索或分类让答案自解释，并把仍未解决的人引向人工支持。它用内容替代重复的客服沟通。
 
@@ -2921,7 +2927,7 @@
 ## pages/features-comparison — Feature Comparison Page / 功能对比页
 
 - Type: pages · Aliases: 功能对比页 · 选型对比表 · 功能对照表 · 插件对比页 · 套餐对比 · 买哪个版本对比 · 参数对比表 · 对比矩阵
-- Page: /interface-atlas-web/pages/features-comparison · JSON: /interface-atlas-web/api/concept/pages/features-comparison.json · MD: /interface-atlas-web/pages/features-comparison.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/features-comparison/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/features-comparison.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/features-comparison.md)
 
 **What / 这是什么:** 用并列矩阵把多个方案的功能、价格与限制逐项对齐的页面：首列固定为对比维度，各方案各占一列， 支持只看差异、按维度排序与推荐标记。它服务于「选哪个」的决策，把宣传语替换成可逐格核对的证据。
 
@@ -2950,7 +2956,7 @@
 ## pages/help-center — Help Center / 帮助中心
 
 - Type: pages · Aliases: 帮助中心 · 帮助页 · 帮助文档 · 客服帮助页 · 常见问题页 · FAQ 页 · 说明书页面 · 怎么用的页面
-- Page: /interface-atlas-web/pages/help-center · JSON: /interface-atlas-web/api/concept/pages/help-center.json · MD: /interface-atlas-web/pages/help-center.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/help-center/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/help-center.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/help-center.md)
 
 **What / 这是什么:** 把产品文档、常见问题与联系入口收拢到一处的自助支持页面：顶部搜索先猜意图， 主体按主题分组文章并按热度排序，底部保留联系客服与提交工单的兜底路径。 目标是让用户在打扰人工之前先自己解决问题。
 
@@ -2979,7 +2985,7 @@
 ## pages/landing-page — Landing Page / 落地页
 
 - Type: pages · Aliases: 落地页 · 卖东西的落地页 · 产品主页 · 官网首页 · 营销首页 · 产品介绍页 · 转化页
-- Page: /interface-atlas-web/pages/landing-page · JSON: /interface-atlas-web/api/concept/pages/landing-page.json · MD: /interface-atlas-web/pages/landing-page.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/landing-page/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/landing-page.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/landing-page.md)
 
 **What / 这是什么:** 围绕单一转化目标纵向组织信息的营销页面：顶部导航与 Hero 主视觉先讲清楚"这是什么、好在哪"， 中段用功能区、信任区（客户 logo、评价、数据）逐层打消顾虑，末端以强视觉的行动按钮收口。 页面按说服顺序分区，每一屏都在回答用户下一步的疑问。
 
@@ -3007,7 +3013,7 @@
 ## pages/login — Login Page / 登录页
 
 - Type: pages · Aliases: 登录页面 · 登陆页 · 登录界面 · 登录表单 · 登录框 · 输密码进系统的页面 · 账号登录页
-- Page: /interface-atlas-web/pages/login · JSON: /interface-atlas-web/api/concept/pages/login.json · MD: /interface-atlas-web/pages/login.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/login/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/login.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/login.md)
 
 **What / 这是什么:** 用最小干扰让已有账号用户进入系统的门面页：核心只有身份识别表单（邮箱/密码）与一个主按钮， 辅以第三方登录、忘记密码和注册入口。页面刻意保持极简——少一个字段，转化就高一分； 所有装饰都让位于"快点进去"这一目标。
 
@@ -3035,7 +3041,7 @@
 ## pages/notification-center — Notification Center / 通知中心
 
 - Type: pages · Aliases: 通知中心 · 消息中心 · 站内信 · 消息盒子 · 通知列表页 · 消息提醒页 · 铃铛点开的页面 · 未读消息在哪看
-- Page: /interface-atlas-web/pages/notification-center · JSON: /interface-atlas-web/api/concept/pages/notification-center.json · MD: /interface-atlas-web/pages/notification-center.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/notification-center/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/notification-center.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/notification-center.md)
 
 **What / 这是什么:** 把系统产生的提醒按来源与时间聚合成可浏览列表的页面，顶部用标签区分全部、未读、提及等视图， 每条通知展示图标、标题、正文摘要与时间，支持一键已读、批量处理与跳转原文。 它替代零散的弹窗提醒，让用户主动回看而不是被动打断。
 
@@ -3064,7 +3070,7 @@
 ## pages/onboarding — Onboarding / 新手引导
 
 - Type: pages · Aliases: 新手引导 · 引导流程 · 新手教程 · 第一次用怎么玩 · 上手引导 · 首次使用引导 · onboarding
-- Page: /interface-atlas-web/pages/onboarding · JSON: /interface-atlas-web/api/concept/pages/onboarding.json · MD: /interface-atlas-web/pages/onboarding.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/onboarding/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/onboarding.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/onboarding.md)
 
 **What / 这是什么:** 用分步流程把新用户从首次进入带到完成第一个关键动作的页面：通过简短说明、样例与进度提示降低陌生感，并在合适时机引导用户开始操作，而不是一次塞入全部功能。它决定用户对产品的第一印象与留存意愿。
 
@@ -3092,7 +3098,7 @@
 ## pages/order-confirmation — Order Confirmation / 订单确认页
 
 - Type: pages · Aliases: 订单确认页 · 下单成功页 · 付款成功页 · 订单提交成功 · 支付成功页面 · 谢谢购买页 · 订单完成页 · 购买成功页
-- Page: /interface-atlas-web/pages/order-confirmation · JSON: /interface-atlas-web/api/concept/pages/order-confirmation.json · MD: /interface-atlas-web/pages/order-confirmation.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/order-confirmation/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/order-confirmation.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/order-confirmation.md)
 
 **What / 这是什么:** 下单成功后接住用户情绪的收尾页：用明确的成功状态、订单号与交付时间先给出确定感，再列商品明细、 金额与下一步动作（发票、物流、继续购物）。它不收集新信息，只把「钱已付、货在路上」讲清楚。
 
@@ -3121,7 +3127,7 @@
 ## pages/pricing — Pricing Page / 定价页
 
 - Type: pages · Aliases: 价格方案页面 · 定价页 · 套餐价格页 · 收费方案 · 花多少钱的页面 · 订阅方案页 · 价格表
-- Page: /interface-atlas-web/pages/pricing · JSON: /interface-atlas-web/api/concept/pages/pricing.json · MD: /interface-atlas-web/pages/pricing.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/pricing/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/pricing.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/pricing.md)
 
 **What / 这是什么:** 把付费方式讲清楚的商业页面：页面通常以标题与计费周期切换开头，主体是并排的套餐卡 （价格、功能清单、行动按钮），推荐档位用视觉强调；下方补功能对比表和 FAQ 兜底疑虑。 组织逻辑是"先选周期、再选档位、最后消除犹豫"。
 
@@ -3150,7 +3156,7 @@
 ## pages/profile — Profile Page / 个人主页
 
 - Type: pages · Aliases: 个人主页 · 个人资料页 · 用户主页 · 个人介绍页 · 头像主页 · 空间主页 · 介绍一下自己的页面
-- Page: /interface-atlas-web/pages/profile · JSON: /interface-atlas-web/api/concept/pages/profile.json · MD: /interface-atlas-web/pages/profile.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/profile/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/profile.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/profile.md)
 
 **What / 这是什么:** 以身份为中心展示"这是谁、有什么、在做什么"的页面：封面与头像建立视觉身份， 下方是姓名、简介与统计数字，再用页签切换动态、作品或文章等内容流。 他人视角配关注/私信按钮，本人视角配编辑入口，页面结构相同而操作不同。
 
@@ -3178,7 +3184,7 @@
 ## pages/search — Search Page / 搜索页
 
 - Type: pages · Aliases: 搜索结果页 · 搜索页面 · 搜东西的页面 · 全站搜索 · 查询结果页 · 搜索列表页 · 搜一搜
-- Page: /interface-atlas-web/pages/search · JSON: /interface-atlas-web/api/concept/pages/search.json · MD: /interface-atlas-web/pages/search.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/search/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/search.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/search.md)
 
 **What / 这是什么:** 承接查询意图并返回结果的内容发现页面：顶部常驻搜索框（保留查询词、可修改重搜）， 一侧是类型与筛选器，主体按相关度排列结果条目（标题 + 摘要 + 高亮命中词）， 底部用分页或无限滚动续接。空结果和无结果关键词是必须设计好的两个状态。
 
@@ -3207,7 +3213,7 @@
 ## pages/settings — Settings Page / 设置页
 
 - Type: pages · Aliases: 设置页面 · 设置面板 · 偏好设置 · 系统设置页 · 账号设置 · 配置页面 · 个人设置
-- Page: /interface-atlas-web/pages/settings · JSON: /interface-atlas-web/api/concept/pages/settings.json · MD: /interface-atlas-web/pages/settings.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/settings/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/settings.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/settings.md)
 
 **What / 这是什么:** 集中管理账号偏好与系统配置的功能页面：一侧是稳定的设置导航（通用、通知、安全等分区）， 另一侧是行式表单列表——每行一个"标签 + 控件 + 说明"，低频修改、即改即存。 页面按配置域分区而非按任务流组织，用户靠扫读标题定位，改完即走。
 
@@ -3235,7 +3241,7 @@
 ## pages/signup — Signup Page / 注册页
 
 - Type: pages · Aliases: 注册页面 · 注册账号 · 创建账号页面 · 新用户注册 · 立即注册页 · 开户页 · 注册表单
-- Page: /interface-atlas-web/pages/signup · JSON: /interface-atlas-web/api/concept/pages/signup.json · MD: /interface-atlas-web/pages/signup.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/signup/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/signup.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/signup.md)
 
 **What / 这是什么:** 把陌生访客变成账号的转化页：表单只保留起步必需的字段（邮箱 + 密码），其余信息 延后到产品内补齐；辅以第三方注册、密码强度提示和服务条款勾选。与登录页共用 布局骨架，但每一处设计都在回答"注册这件事值不值得、麻不麻烦"。
 
@@ -3263,7 +3269,7 @@
 ## pages/team — Team Page / 团队页
 
 - Type: pages · Aliases: 团队页 · 团队成员页 · 团队介绍页 · 关于我们团队 · 我们是谁页面 · 公司团队页 · 成员介绍页 · 团队墙
-- Page: /interface-atlas-web/pages/team · JSON: /interface-atlas-web/api/concept/pages/team.json · MD: /interface-atlas-web/pages/team.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/pages/team/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/pages/team.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/pages/team.md)
 
 **What / 这是什么:** 用人物卡片组介绍组织构成的页面：头像、姓名、职位与一句职责说明构成最小单元，按部门或职能分组， 常附加入职链接与价值观叙述。它把抽象的「我们」换成具体可辨认的人，用真实面孔建立信任。
 
@@ -3291,7 +3297,7 @@
 ## patterns/bulk-actions — Bulk Actions / 批量操作
 
 - Type: patterns · Aliases: 批量操作 · 批量处理 · 勾选后操作 · 多选了一起弄 · 全选后删除 · bulk actions · batch actions · mass actions
-- Page: /interface-atlas-web/patterns/bulk-actions · JSON: /interface-atlas-web/api/concept/patterns/bulk-actions.json · MD: /interface-atlas-web/patterns/bulk-actions.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/bulk-actions/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/bulk-actions.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/bulk-actions.md)
 
 **What / 这是什么:** 先用复选框勾选多行数据，再对整个选择集一次性执行同一操作。选择时操作栏浮现，给出已选计数与撤销入口。它把重复的单条点击合并为一次批量决策，适合清理、归档、打标、导出等列表维护场景。
 
@@ -3319,7 +3325,7 @@
 ## patterns/cookie-consent — Cookie Consent Banner / Cookie 同意条
 
 - Type: patterns · Aliases: Cookie 同意条 · Cookie 提示条 · cookie 小横幅 · 隐私同意条 · 追踪同意弹条 · cookie banner · cookie consent · consent banner
-- Page: /interface-atlas-web/patterns/cookie-consent · JSON: /interface-atlas-web/api/concept/patterns/cookie-consent.json · MD: /interface-atlas-web/patterns/cookie-consent.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/cookie-consent/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/cookie-consent.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/cookie-consent.md)
 
 **What / 这是什么:** 在写入非必要 Cookie 前向用户征求同意的横幅或浮层，属于合规门槛而非系统告警。提供接受、拒绝或颗粒度选项，并记住选择；未作出选择前不得落下追踪类 Cookie。常驻底部或首入居中，不应遮挡核心操作。
 
@@ -3347,7 +3353,7 @@
 ## patterns/drag-and-drop — Drag and Drop / 拖放
 
 - Type: patterns · Aliases: 拖放 · 拖拽移动 · 拖过去 · 拖到那边 · 拖来拖去 · drag and drop · dnd · drag to move
-- Page: /interface-atlas-web/patterns/drag-and-drop · JSON: /interface-atlas-web/api/concept/patterns/drag-and-drop.json · MD: /interface-atlas-web/patterns/drag-and-drop.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/drag-and-drop/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/drag-and-drop.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/drag-and-drop.md)
 
 **What / 这是什么:** 用按住—拖动—松手的直接操作，把对象移动到新位置或新容器。所见即所得，比菜单命令更贴近空间直觉；拖动中要有清晰落点指示，目标容器需给出接受反馈。范围比拖拽排序更广：移动、归位、跨列表投递都算。
 
@@ -3375,7 +3381,7 @@
 ## patterns/drag-and-drop-sorting — Drag & Drop Sorting / 拖拽排序
 
 - Type: patterns · Aliases: 拖拽排序 · 拖动调整顺序 · 拖动排序 · 上下移动排序 · 拖拽换位置 · 拖放排列
-- Page: /interface-atlas-web/patterns/drag-and-drop-sorting · JSON: /interface-atlas-web/api/concept/patterns/drag-and-drop-sorting.json · MD: /interface-atlas-web/patterns/drag-and-drop-sorting.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/drag-and-drop-sorting/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/drag-and-drop-sorting.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/drag-and-drop-sorting.md)
 
 **What / 这是什么:** 用直接拖动的方式调整列表项的先后顺序：按住条目（或把手）拖到目标位置，其余条目实时让位并给出落点提示。 它把"排序"从抽象的上下移按钮变成所见即所得的空间操作，同时保留按钮作为可达性兜底。
 
@@ -3403,7 +3409,7 @@
 ## patterns/empty-state — Empty State / 空状态
 
 - Type: patterns · Aliases: Empty State · 空状态页面 · 空白页占位 · 无数据占位 · 空数据提示 · 零数据状态 · 暂无内容
-- Page: /interface-atlas-web/patterns/empty-state · JSON: /interface-atlas-web/api/concept/patterns/empty-state.json · MD: /interface-atlas-web/patterns/empty-state.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/empty-state/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/empty-state.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/empty-state.md)
 
 **What / 这是什么:** 当列表或页面没有数据时，不留一片空白，而是用插图、一句说明和一个明确的下一步操作填充。 它解决的是"用户面对空白不知道发生了什么、也不知道该做什么"的问题—— 把空档变成引导起点：首次使用教用户开始，搜索无结果给出路。
 
@@ -3433,7 +3439,7 @@
 ## patterns/form-validation — Form Validation / 表单校验
 
 - Type: patterns · Aliases: 表单校验 · 输入报错 · 实时校验 · 表单验证 · 输入错误提示 · 红框报错
-- Page: /interface-atlas-web/patterns/form-validation · JSON: /interface-atlas-web/api/concept/patterns/form-validation.json · MD: /interface-atlas-web/patterns/form-validation.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/form-validation/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/form-validation.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/form-validation.md)
 
 **What / 这是什么:** 在用户填写表单的过程中或提交时检查输入合法性，并把错误就地显示在对应字段旁边。 目标是让用户在离错误最近的位置、以最小的打断成本知道"哪里错了、怎么改"，而不是提交后被一整个错误页打回。
 
@@ -3461,7 +3467,7 @@
 ## patterns/infinite-scroll — Infinite Scroll / 无限滚动
 
 - Type: patterns · Aliases: Infinite Scroll · 无限加载 · 滚动到底自动加载 · 下滑加载更多 · 滚动加载 · 自动翻页
-- Page: /interface-atlas-web/patterns/infinite-scroll · JSON: /interface-atlas-web/api/concept/patterns/infinite-scroll.json · MD: /interface-atlas-web/patterns/infinite-scroll.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/infinite-scroll/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/infinite-scroll.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/infinite-scroll.md)
 
 **What / 这是什么:** 用"滚动到底自动追加下一页"取代传统分页：用户持续下滑，新内容不断出现， 底部以加载指示或哨兵元素衔接。它解决的是浏览节奏被打断的问题—— 用户不必寻找"下一页"按钮，注意力始终停留在内容流上，长列表被拆成一次次无感的追加。
 
@@ -3491,7 +3497,7 @@
 ## patterns/inline-editing — Inline Editing / 行内编辑
 
 - Type: patterns · Aliases: Inline Editing · 行内编辑 · 就地编辑 · 点击变输入框 · 原地编辑 · 即点即改 · 单击编辑
-- Page: /interface-atlas-web/patterns/inline-editing · JSON: /interface-atlas-web/api/concept/patterns/inline-editing.json · MD: /interface-atlas-web/patterns/inline-editing.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/inline-editing/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/inline-editing.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/inline-editing.md)
 
 **What / 这是什么:** 页面上的文本本身即可编辑：单击把文本原位变成输入框，Enter 或失焦确认，Esc 取消， 改完所见即所得。它解决的是"小改动也要跳转完整编辑页"的问题—— 把修改成本降到一次点击，特别适合单字段的快速修订场景。
 
@@ -3521,7 +3527,7 @@
 ## patterns/kanban-board — Kanban Board / 看板
 
 - Type: patterns · Aliases: 看板 · 任务看板 · kanban · 拖拽看板 · 任务面板
-- Page: /interface-atlas-web/patterns/kanban-board · JSON: /interface-atlas-web/api/concept/patterns/kanban-board.json · MD: /interface-atlas-web/patterns/kanban-board.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/kanban-board/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/kanban-board.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/kanban-board.md)
 
 **What / 这是什么:** 按状态分列的任务面板—— 通常"待办 / 进行中 / 已完成"三列， 卡片随状态推进在列间移动。 列的位置即流程阶段， 卡片的所在即任务状态， 一眼看清全局进展与瓶颈列。
 
@@ -3549,7 +3555,7 @@
 ## patterns/keyboard-shortcuts — Keyboard Shortcuts / 快捷键
 
 - Type: patterns · Aliases: 快捷键 · 键盘快捷键 · 快捷键提示 · 键盘加速键 · 按键操作 · keyboard shortcuts · hotkeys · key bindings
-- Page: /interface-atlas-web/patterns/keyboard-shortcuts · JSON: /interface-atlas-web/api/concept/patterns/keyboard-shortcuts.json · MD: /interface-atlas-web/patterns/keyboard-shortcuts.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/keyboard-shortcuts/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/keyboard-shortcuts.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/keyboard-shortcuts.md)
 
 **What / 这是什么:** 为高频操作提供可发现的键盘加速键，并配帮助入口。提示可用工具条标注、快捷键对话框（⌘K 风格）或 vim 式序列。它服务专家用户提速，同时必须保证焦点可见、不抢夺输入框按键，新手也能查到怎么按。
 
@@ -3577,7 +3583,7 @@
 ## patterns/lazy-loading — Lazy Loading / 懒加载
 
 - Type: patterns · Aliases: 懒加载 · 按需加载 · 延迟加载 · 滚动到才加载 · 图片懒加载 · 进入视口加载
-- Page: /interface-atlas-web/patterns/lazy-loading · JSON: /interface-atlas-web/api/concept/patterns/lazy-loading.json · MD: /interface-atlas-web/patterns/lazy-loading.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/lazy-loading/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/lazy-loading.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/lazy-loading.md)
 
 **What / 这是什么:** 用"推迟加载"的方式处理暂不在视口内的资源：图片、列表分块、组件等在接近或进入可视区域时才真正请求和渲染。 首屏只承担可见部分的开销，配合占位骨架避免突然撑开布局，让长页面既快又稳。
 
@@ -3605,7 +3611,7 @@
 ## patterns/master-detail — Master Detail / 主从视图
 
 - Type: patterns · Aliases: Master Detail · 主从视图 · 主从布局 · 列表详情联动 · 左右分栏 · 双栏视图 · 左边列表右边详情
-- Page: /interface-atlas-web/patterns/master-detail · JSON: /interface-atlas-web/api/concept/patterns/master-detail.json · MD: /interface-atlas-web/patterns/master-detail.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/master-detail/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/master-detail.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/master-detail.md)
 
 **What / 这是什么:** 左侧一列摘要条目，右侧展示选中项的完整详情，点击左侧条目右侧即时联动更新。 它解决的是"在列表页与详情页之间来回跳转"的问题——总览与细读同屏共存， 用户切换条目不丢方向感，浏览和比对多个条目的成本大幅降低。
 
@@ -3634,7 +3640,7 @@
 ## patterns/onboarding-tour — Onboarding Tour / 新手引导
 
 - Type: patterns · Aliases: 新手引导 · 功能引导 · 引导蒙层 · 步骤引导 · 高亮引导 · 首次使用引导
-- Page: /interface-atlas-web/patterns/onboarding-tour · JSON: /interface-atlas-web/api/concept/patterns/onboarding-tour.json · MD: /interface-atlas-web/patterns/onboarding-tour.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/onboarding-tour/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/onboarding-tour.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/onboarding-tour.md)
 
 **What / 这是什么:** 用"蒙层 + 聚光高亮 + 分步气泡"的方式带用户认识界面：每一步只露出一个关键区域并就地解释， 上一步/下一步与步骤指示器控制节奏，可随时跳过。它把功能说明放在功能发生的位置， 而不是让用户去文档里自己找。
 
@@ -3662,7 +3668,7 @@
 ## patterns/optimistic-ui — Optimistic UI / 乐观界面
 
 - Type: patterns · Aliases: Optimistic UI · 乐观更新 · 乐观界面 · 先改后等 · 即时假成功 · 先显示后确认
-- Page: /interface-atlas-web/patterns/optimistic-ui · JSON: /interface-atlas-web/api/concept/patterns/optimistic-ui.json · MD: /interface-atlas-web/patterns/optimistic-ui.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/optimistic-ui/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/optimistic-ui.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/optimistic-ui.md)
 
 **What / 这是什么:** 用户操作后立即按"预计成功"更新界面，真实请求在后台进行，成功则落定， 失败则回滚到原状态并提示。它解决的是"每个操作都要转圈等服务器"的问题—— 用短暂的不确定换取零等待的流畅感，特别适合点赞、收藏这类高频轻操作。
 
@@ -3692,7 +3698,7 @@
 ## patterns/paywall — Paywall / 付费墙
 
 - Type: patterns · Aliases: 付费墙 · 收费墙 · 会员墙 · 订阅墙 · 看一半要钱 · paywall · upgrade wall · subscription gate
-- Page: /interface-atlas-web/patterns/paywall · JSON: /interface-atlas-web/api/concept/patterns/paywall.json · MD: /interface-atlas-web/patterns/paywall.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/paywall/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/paywall.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/paywall.md)
 
 **What / 这是什么:** 在内容或功能达到门槛后阻止继续访问，要求付费或订阅才能解锁。可硬性截断、按次数计量，或用预览加升级提示软性引导。它把价值展示与付费决策接在一起，关键是先让用户看清能获得什么，再谈付费。
 
@@ -3720,7 +3726,7 @@
 ## patterns/progressive-disclosure — Progressive Disclosure / 渐进式披露
 
 - Type: patterns · Aliases: Progressive Disclosure · 渐进式披露 · 逐步展开 · 分步显示 · 折叠收起详情 · 点开看更多 · 显示高级选项
-- Page: /interface-atlas-web/patterns/progressive-disclosure · JSON: /interface-atlas-web/api/concept/patterns/progressive-disclosure.json · MD: /interface-atlas-web/patterns/progressive-disclosure.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/progressive-disclosure/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/progressive-disclosure.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/progressive-disclosure.md)
 
 **What / 这是什么:** 把信息分层呈现：先给最常用、最必要的部分，把次要细节藏到"展开""下一步""显示更多"后面， 用户主动索取时才展示。它解决的是一次性塞给用户太多内容的问题—— 降低初始认知负担，让界面入门简单，同时保留深度供高级用户按需取用。
 
@@ -3750,7 +3756,7 @@
 ## patterns/pull-to-refresh — Pull to Refresh / 下拉刷新
 
 - Type: patterns · Aliases: Pull to Refresh · 下拉刷新 · 下拉更新 · 拉动刷新 · 手势刷新 · 下拉加载最新
-- Page: /interface-atlas-web/patterns/pull-to-refresh · JSON: /interface-atlas-web/api/concept/patterns/pull-to-refresh.json · MD: /interface-atlas-web/patterns/pull-to-refresh.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/pull-to-refresh/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/pull-to-refresh.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/pull-to-refresh.md)
 
 **What / 这是什么:** 在列表顶部按住并向下拖动，出现随拖动距离变化的加载指示，超过阈值后松手即重新拉取最新数据。 它解决的是"内容可能已经过期"的问题——用户主动、可预期地请求更新， 而不是被动等待自动轮询，刷新的时机和结果都由自己掌控。
 
@@ -3779,7 +3785,7 @@
 ## patterns/search-filtering — Search Filtering / 搜索筛选
 
 - Type: patterns · Aliases: 搜索筛选 · 列表过滤 · 即时搜索 · 输入即搜 · 关键字过滤 · 筛选列表
-- Page: /interface-atlas-web/patterns/search-filtering · JSON: /interface-atlas-web/api/concept/patterns/search-filtering.json · MD: /interface-atlas-web/patterns/search-filtering.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/search-filtering/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/search-filtering.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/search-filtering.md)
 
 **What / 这是什么:** 用即时过滤把大列表缩到与当前输入相关的一小部分：用户在搜索框敲字，列表随之实时收窄， 并显示命中数量与空结果提示。它把"查找"变成"修剪"，不用提交、不用等跳转，反馈就在眼前。
 
@@ -3807,7 +3813,7 @@
 ## patterns/skeleton-loading — Skeleton Loading / 骨架屏
 
 - Type: patterns · Aliases: Skeleton · 骨架加载 · 内容占位 · 灰色占位 · 加载占位图 · shimmer 占位
-- Page: /interface-atlas-web/patterns/skeleton-loading · JSON: /interface-atlas-web/api/concept/patterns/skeleton-loading.json · MD: /interface-atlas-web/patterns/skeleton-loading.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/skeleton-loading/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/skeleton-loading.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/skeleton-loading.md)
 
 **What / 这是什么:** 用与真实内容结构一致的灰色占位块表示加载状态，通常带轻微的微光扫过或呼吸动画。 它告诉用户"内容马上就位，结构长这样"，而不是让用户盯着空白或转圈等待。
 
@@ -3836,7 +3842,7 @@
 ## patterns/undo-action — Undo Action / 撤销操作
 
 - Type: patterns · Aliases: 撤销 · 防误操作 · 撤销删除 · 撤回操作 · 后悔药 · 删除可恢复
-- Page: /interface-atlas-web/patterns/undo-action · JSON: /interface-atlas-web/api/concept/patterns/undo-action.json · MD: /interface-atlas-web/patterns/undo-action.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/undo-action/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/undo-action.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/undo-action.md)
 
 **What / 这是什么:** 用"先执行、给反悔窗口"的方式处理高风险操作：删除等动作立即生效并展示结果，同时在底部弹出 带倒计时的撤销条，窗口期内一键恢复，倒计时结束才真正提交。相比弹窗确认，它不打断操作流， 又比"确认一次就完"的弹窗多了一层真正可用的后悔药。
 
@@ -3864,7 +3870,7 @@
 ## patterns/wizard — Wizard / 多步表单
 
 - Type: patterns · Aliases: 多步表单 · 分步填写 · 向导 · 步骤表单 · 一步步填的表单 · wizard · stepper form
-- Page: /interface-atlas-web/patterns/wizard · JSON: /interface-atlas-web/api/concept/patterns/wizard.json · MD: /interface-atlas-web/patterns/wizard.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/patterns/wizard/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/patterns/wizard.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/patterns/wizard.md)
 
 **What / 这是什么:** 把长表单拆成有序步骤，每步聚焦少量字段，逐步推进到完成。用步骤指示器标出进度与当前位置，用户可回看已完成步骤、修正后再前进，末步通常汇总确认。它把"填不完的大表单"变成可完成的小任务，降低单屏认知负荷。
 
@@ -3892,11 +3898,11 @@
 ## styles/art-deco — Art Deco / 装饰艺术
 
 - Type: styles · Aliases: 盖茨比风格 · 黑金几何风 · 对称奢华风 · deco
-- Page: /interface-atlas-web/styles/art-deco · JSON: /interface-atlas-web/api/concept/styles/art-deco.json · MD: /interface-atlas-web/styles/art-deco.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/art-deco/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/art-deco.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/art-deco.md)
 
-**What / 这是什么:** 以几何秩序、对称构图、放射线和阶梯轮廓构成鲜明装饰感的视觉语言。网页中的现代演绎常使用深色底、金属色细线和展示字体，强调仪式感与主次节奏。装饰应集中于标题、边框和关键视觉；正文、表单和导航仍需保留简洁清楚的阅读与操作方式。
+**What / 这是什么:** 装饰艺术风格用对称构图、放射线和阶梯轮廓组织画面，常在深色背景上用金属色细线勾边。爵士晚宴邀请页可以用线框突出活动标题，给日期和预约选项留出清晰的阅读空间。
 
-**What (en):** A decorative visual language built from geometry, symmetry, radiating lines and stepped forms. A contemporary web interpretation often pairs dark surfaces with metallic hairlines and display typography. Concentrate decoration in headings, frames and key visuals while keeping body text, forms and navigation straightforward.
+**What (en):** Art Deco pairs symmetry with sunbursts and stepped outlines. On a jazz invitation, fine metallic lines frame the title and leave dates easy to read.
 
 **When to use:** 精品酒店、文化活动、餐饮与展览页面。；希望表达典雅与仪式感的品牌首屏。
 
@@ -3928,7 +3934,7 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/aurora — Aurora Gradient / 极光渐变
 
 - Type: styles · Aliases: 极光渐变 · 极光风格 · 渐变光斑背景 · 流动光晕设计 · 那种绿紫渐变的模糊背景 · 大面积渐变光效 · Aurora Background · Mesh Gradient
-- Page: /interface-atlas-web/styles/aurora · JSON: /interface-atlas-web/api/concept/styles/aurora.json · MD: /interface-atlas-web/styles/aurora.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/aurora/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/aurora.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/aurora.md)
 
 **What / 这是什么:** 用大面积流动渐变光斑营造氛围的视觉语言：青绿 紫 蓝 多色模糊色块在背景 中缓慢漂移融合，前景内容保持极简克制。色彩是主角——像极光一样柔和 跨 色相 渐次过渡，界面因此获得呼吸感与情绪温度。
 
@@ -3953,11 +3959,11 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/bauhaus — Bauhaus / 包豪斯
 
 - Type: styles · Aliases: 包豪斯 · 包豪斯风格 · 几何构成主义 · 红黄蓝几何风 · 原色几何设计 · 圆三角方构成 · Bauhaus Design · Geometric Abstraction
-- Page: /interface-atlas-web/styles/bauhaus · JSON: /interface-atlas-web/api/concept/styles/bauhaus.json · MD: /interface-atlas-web/styles/bauhaus.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/bauhaus/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/bauhaus.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/bauhaus.md)
 
-**What / 这是什么:** 用基础几何与三原色做构成游戏的视觉语言：圆 三角 方三种形状，红 黄 蓝 三原色加黑，不对称但平衡的构图，装饰服从功能。每一块色面与线条都参与 结构，海报像一场几何关系的研究。
+**What / 这是什么:** 包豪斯风格用圆形、三角形和方形搭配红黄蓝三原色，在不对称的画面里取得平衡。设计展览海报时，可以让色块划分信息区域，用几何图形的大小变化引导读者先看主题再看细节。
 
-**What (en):** A visual language of playing composition with geometry: circle, triangle and square in primary red, yellow and blue plus black, asymmetric yet balanced. Decoration obeys function — every plane and line carries structure, and a poster reads as a study in geometric relations.
+**What (en):** Bauhaus design balances circles, triangles and squares in bold primary colors. On an exhibition poster, blocks of color group related details.
 
 **When to use:** 品牌 海报 活动页，需要强烈的图形识别与艺术气质；教育 创意工具类产品，传达"创造与构成"的气质；大面积视觉主视觉区，元素少而冲击力要求高
 
@@ -3978,11 +3984,11 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/bento-grid — Bento Grid / 便当盒网格
 
 - Type: styles · Aliases: 便当盒布局 · 便当格网格 · Bento网格 · 苹果发布会那种格子布局 · 拼块仪表盘 · 不等宽卡片网格 · Bento Box Layout · Bento Grid
-- Page: /interface-atlas-web/styles/bento-grid · JSON: /interface-atlas-web/api/concept/styles/bento-grid.json · MD: /interface-atlas-web/styles/bento-grid.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/bento-grid/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/bento-grid.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/bento-grid.md)
 
-**What / 这是什么:** 把界面装进便当盒的布局语言：一组圆角矩形像分格便当一样拼合，各格跨度不同 ——大格承载主内容，小格陈列数据与点缀，格与格之间留窄缝对齐同一套网格。 它是卡片网格的升级：用面积差异直接表达信息优先级。
+**What / 这是什么:** 便当盒网格把大小不同的卡片排在同一套网格上，用面积大小表示内容的主次。做产品概览时，可以用大格介绍核心功能，在旁边的小格里列出数据和次要功能。
 
-**What (en):** A layout language that packs the interface like a bento box: rounded tiles of varying spans snap to one grid with narrow gutters — big cells carry the hero content, small cells hold stats and garnish. A card-grid upgrade where area itself encodes priority.
+**What (en):** A bento grid uses tiles of different sizes to show priority. Give the main feature a large tile and put supporting figures in smaller ones.
 
 **When to use:** 仪表盘 个人主页 产品概览，内容模块多且优先级分明；功能特性展示页，一格一卖点整齐陈列；想用面积对比引导视觉动线，避免均质卡片海洋
 
@@ -4003,11 +4009,11 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/brutalism — Brutalism / 粗野主义
 
 - Type: styles · Aliases: 粗野主义 · 野兽派网页 · 那种很糙的黑白网页 · 超大字不修边幅 · 原始网页风 · brutalism · web brutalism · brutalist web design
-- Page: /interface-atlas-web/styles/brutalism · JSON: /interface-atlas-web/api/concept/styles/brutalism.json · MD: /interface-atlas-web/styles/brutalism.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/brutalism/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/brutalism.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/brutalism.md)
 
-**What / 这是什么:** 用裸露的结构、超大字号和原始对比色强调「反精致」的网页视觉语言。黑白硬切、可见网格、 直角硬边，保留默认 HTML 的诚实感；信息直接砸向读者，拒绝圆角、渐变与装饰性打磨。
+**What / 这是什么:** 粗野主义网页用醒目的大字、直角边框和强烈的明暗对比，直接露出版面的网格结构。用在作品集首页时，项目名称本身就能成为视觉焦点，图片可以放在次要位置。
 
-**What (en):** Raw structure, oversized type and blunt contrast as an anti-polish web look. Monochrome cuts, visible grids and hard square edges keep the honesty of default HTML. Information hits the reader straight on; radii, gradients and decorative refinement are refused.
+**What (en):** Brutalist web design exposes the grid with oversized type, sharp corners and stark contrast. On a portfolio, a project title can dominate the page.
 
 **When to use:** 设计师作品集、独立出版、艺术机构官网，态度本身就是内容；想在同质化的精致界面里用「不修边幅」制造强烈记忆点；低密度宣言页、活动页，超大字当海报使
 
@@ -4028,11 +4034,11 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/claymorphism — Claymorphism / 黏土风
 
 - Type: styles · Aliases: 黏土风 · 黏土拟物 · 软糖质感设计 · 膨胀立体卡片 · 3D黏土按钮 · 橡皮泥风格 · Clay 3D · Puffy UI
-- Page: /interface-atlas-web/styles/claymorphism · JSON: /interface-atlas-web/api/concept/styles/claymorphism.json · MD: /interface-atlas-web/styles/claymorphism.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/claymorphism/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/claymorphism.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/claymorphism.md)
 
-**What / 这是什么:** 把控件捏成软黏土的视觉语言：大圆角、柔和粉彩底色，双重阴影——向内的内 凹阴影加向外的膨胀投影——让元素像充了气的黏土块，圆润 饱满 软乎乎。 它是新拟物与 3D 卡通之间的一种手感化中间态。
+**What / 这是什么:** 黏土风用大圆角、柔和的底色和内外阴影，让按钮看起来像手捏的彩色黏土。与从同色底板上微微凸起的新拟态相比，黏土风的轮廓更饱满，适合表现玩具般的立体感。
 
-**What (en):** A visual language that molds controls from soft clay: generous radii on pastel grounds, with a double shadow — an inner concave plus an outer inflated drop — so elements feel like air-puffed clay: round, plump, squishable. A tactile middle ground between neumorphism and 3D cartoon.
+**What (en):** Claymorphism uses rounded corners and layered shadows to make buttons look like soft clay. Its plump forms stand out more than neumorphic relief.
 
 **When to use:** 儿童 教育 休闲游戏类产品，需要亲和与手感；轻松的社交 消费品牌，传达可爱与松弛感；强调触觉反馈的移动端轻交互场景
 
@@ -4053,7 +4059,7 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/corporate-memphis — Corporate Memphis / 企业孟菲斯
 
 - Type: styles · Aliases: 企业孟菲斯 · 大厂插画风 · 蓝色小人插画 · 长手长脚扁平小人 · 科技公司插画风 · Alegria · Big Tech illustration · flat blob people
-- Page: /interface-atlas-web/styles/corporate-memphis · JSON: /interface-atlas-web/api/concept/styles/corporate-memphis.json · MD: /interface-atlas-web/styles/corporate-memphis.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/corporate-memphis/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/corporate-memphis.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/corporate-memphis.md)
 
 **What / 这是什么:** 用扁平抽象人形与受限纯色表示「友好大厂」的插画视觉语言：小头长肢、无面部细节、 紫黄桃等有限色板，圆润色块构图。生产成本低、人人可画，也因此高度同质。
 
@@ -4078,11 +4084,11 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/cyberpunk — Cyberpunk / 赛博朋克
 
 - Type: styles · Aliases: 赛博朋克 · 赛博风格 · 霓虹故障风 · 黑底荧光紫青 · 数字废土风 · 黑客终端风 · Cyberpunk UI · Neon Glitch
-- Page: /interface-atlas-web/styles/cyberpunk · JSON: /interface-atlas-web/api/concept/styles/cyberpunk.json · MD: /interface-atlas-web/styles/cyberpunk.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/cyberpunk/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/cyberpunk.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/cyberpunk.md)
 
-**What / 这是什么:** "High tech, low life" 的视觉语言：近黑的深底上，霓虹青与品红发光描边切割 界面，等宽字体与终端符号贯穿，扫描线 故障位移 毛刺纹理营造信息系统过载 的压抑未来感。光是从黑暗里切出来的，界面像一台被劫持的显示器。
+**What / 这是什么:** 赛博朋克界面用近黑背景衬托青色和品红色的霓虹光，配合切角面板和扫描线，营造科幻终端的质感。设计游戏菜单时，可以把发光描边留给当前选中的操作。
 
-**What (en):** "High tech, low life" as a visual language: neon cyan and magenta edges cut through a near-black ground, monospace type and terminal glyphs run throughout, and scanlines plus glitch offsets suggest overloaded systems. Light is sliced out of darkness — the screen feels hijacked.
+**What (en):** Cyberpunk UI pairs neon cyan and magenta with dark, angular panels and scan lines. In a game menu, a glowing edge can mark the selected action.
 
 **When to use:** 游戏 科幻项目 黑客主题社区，风格即世界观；音乐 夜店 电竞品牌，需要强烈的亚文化信号；深色为主的产品，可低成本叠加霓虹点缀
 
@@ -4103,11 +4109,11 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/editorial — Editorial / 杂志编辑风
 
 - Type: styles · Aliases: 杂志编辑风 · 杂志风 · 编辑排版风 · 报刊风格 · 首字下沉那种排版 · 衬线大标题风 · Magazine Layout · Editorial Design
-- Page: /interface-atlas-web/styles/editorial · JSON: /interface-atlas-web/api/concept/styles/editorial.json · MD: /interface-atlas-web/styles/editorial.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/editorial/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/editorial.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/editorial.md)
 
-**What / 这是什么:** 把页面当作杂志版面经营的视觉语言：衬线大标题、首字下沉、细分栏、章节 编号与发丝分隔线，图文穿插而节奏如翻页。黑白灰为底、衬线与无衬线搭配， 用版式语言讲故事，而非用装饰堆砌氛围。
+**What / 这是什么:** 杂志编辑风用大标题、分栏和细分隔线组织图文，让读者一眼看出文章的阅读顺序。长篇专题可以用章节编号标出段落层次，再用首字下沉提示正文从哪里开始。
 
-**What (en):** A visual language that lays out the page like a magazine spread: serif display headings, drop caps, hairline column rules, issue numbering and generous margins, with imagery woven into a page-turning rhythm. Black, white and grey grounds, serif-and-sans pairing — the layout tells the story, not ornament.
+**What (en):** Editorial design guides readers through text and images with headlines, columns and fine rules. A drop cap can mark where a long story begins.
 
 **When to use:** 内容型产品：长文 数字杂志 作品集 品牌刊物；品牌想传达文化质感与文字的尊严；图片与文字有明确主次关系的叙事页面
 
@@ -4128,11 +4134,11 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/flat-design — Flat Design / 扁平化设计
 
 - Type: styles · Aliases: 扁平化 · 扁平风格 · 扁平化设计 · 没有阴影那种平面设计 · 色块图标风格 · 扁平UI · Flat UI · Flat Design
-- Page: /interface-atlas-web/styles/flat-design · JSON: /interface-atlas-web/api/concept/styles/flat-design.json · MD: /interface-atlas-web/styles/flat-design.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/flat-design/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/flat-design.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/flat-design.md)
 
-**What / 这是什么:** 拒绝一切拟真修饰的视觉语言：纯色块、几何形状、无渐变无投影无纹理，靠颜色、 形状与排版建立层级。它是拟物化的反面——界面不再模仿实物，而是承认自己 是一块发光的平面，用清晰与直接换取效率与一致性。
+**What / 这是什么:** 扁平化设计用纯色块、简单的几何形状和字体大小区分界面层级，很少依赖材质或投影。设计工具栏时，可以给主按钮填上醒目的颜色，让次要操作只显示文字。
 
-**What (en):** A visual language that strips out all simulation: solid color blocks, simple geometry, no gradients, shadows or textures. Hierarchy comes from color, shape and typography alone. The opposite of skeuomorphism — the interface admits it is a glowing plane and trades decoration for clarity.
+**What (en):** Flat design uses solid colors, simple shapes and type to show hierarchy. In a toolbar, fill the main button and leave secondary actions as text.
 
 **When to use:** 系统级产品需要跨平台一致与极低成本维护；图标 信息图 后台界面，要求一眼识别 快速扫读；移动端小屏幕，装饰会挤占内容空间
 
@@ -4153,7 +4159,7 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/glassmorphism — Glassmorphism / 玻璃拟态
 
 - Type: styles · Aliases: 毛玻璃 · 苹果那种透明玻璃效果 · 玻璃拟态 · 磨砂玻璃 · 玻璃效果 · 半透明模糊背景 · Frosted Glass · Glassmorphism UI
-- Page: /interface-atlas-web/styles/glassmorphism · JSON: /interface-atlas-web/api/concept/styles/glassmorphism.json · MD: /interface-atlas-web/styles/glassmorphism.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/glassmorphism/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/glassmorphism.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/glassmorphism.md)
 
 **What / 这是什么:** 用 CSS 的 backdrop-filter、半透明填充和细描边做出磨砂玻璃卡片。上手体验 Aurora 的完整页面，再参考实现示例检查不支持模糊时的降级和文字对比度。
 
@@ -4178,7 +4184,7 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/hand-drawn — Hand-drawn UI / 手绘涂鸦
 
 - Type: styles · Aliases: 手绘风 · 涂鸦风格 · 手绘描边 · 歪歪扭扭的线 · 纸感手写界面 · hand-drawn UI · doodle UI · sketchy UI
-- Page: /interface-atlas-web/styles/hand-drawn · JSON: /interface-atlas-web/api/concept/styles/hand-drawn.json · MD: /interface-atlas-web/styles/hand-drawn.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/hand-drawn/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/hand-drawn.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/hand-drawn.md)
 
 **What / 这是什么:** 用抖动线条、歪斜描边、纸张纹理和马克笔高亮表示「人手画的」的界面视觉语言。 圆故意画不圆，边框带手感抖动，图标像随手勾的。以人的温度对抗机器级完美。
 
@@ -4203,7 +4209,7 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/liquid-glass — Liquid Glass / 液态玻璃
 
 - Type: styles · Aliases: 液态玻璃 · 苹果新玻璃 · 厚玻璃折射 · 玻璃透镜效果 · Liquid Glass · refractive glass UI
-- Page: /interface-atlas-web/styles/liquid-glass · JSON: /interface-atlas-web/api/concept/styles/liquid-glass.json · MD: /interface-atlas-web/styles/liquid-glass.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/liquid-glass/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/liquid-glass.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/liquid-glass.md)
 
 **What / 这是什么:** 用厚折射玻璃层、镜面高光与液体形变表示「功能浮层」的视觉语言。玻璃像一块厚透镜， 折射底下的内容并反射环境光，边缘带 lensing 变形；强调材质的体积与流动性。
 
@@ -4228,11 +4234,11 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/memphis — Memphis Design / 孟菲斯风格
 
 - Type: styles · Aliases: 孟菲斯风格 · 孟菲斯设计 · 八十年代波普风 · 波点波浪线装饰风 · 彩色几何涂鸦风 · 水磨石撞色风 · Memphis Milano · Postmodern Pop
-- Page: /interface-atlas-web/styles/memphis · JSON: /interface-atlas-web/api/concept/styles/memphis.json · MD: /interface-atlas-web/styles/memphis.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/memphis/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/memphis.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/memphis.md)
 
-**What / 这是什么:** 反功能主义的后现代视觉语言：波浪线 圆点 锯齿 斑点等天真涂鸦元素，与高饱和 撞色、黑色粗描边一起铺满画面，故意打破网格与秩序。它拥抱廉价与热闹，用 "丑得快乐"对抗优雅的现代主义。
+**What / 这是什么:** 孟菲斯风格把波点、波浪线和醒目的撞色放在一起，用粗黑描边和错位投影打破规整的排列。与同样使用几何图形的包豪斯相比，它常让涂鸦穿插在色块之间，营造活泼的节奏。
 
-**What (en):** The postmodern anti-functionalist language: squiggles, dots, zigzags and confetti spots in saturated clashing colors with bold black outlines, deliberately breaking grids and order. It embraces the cheap and the festive — happily ugly against modernist good taste.
+**What (en):** Memphis design mixes dots, squiggles and clashing colors with bold outlines. Unlike Bauhaus geometry, its playful patterns often break the grid.
 
 **When to use:** 潮流 玩具 派对 音乐节等需要欢乐能量的场景；儿童与创意教育产品，热闹无攻击性；短期营销活动，需要一眼难忘的视觉记忆点
 
@@ -4253,7 +4259,7 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/minimalism — Minimalism / 极简主义
 
 - Type: styles · Aliases: 极简风 · 简约风格 · 性冷淡风 · 大量留白那种设计 · 性冷淡设计 · Minimal · Minimalist Design · Less is more
-- Page: /interface-atlas-web/styles/minimalism · JSON: /interface-atlas-web/api/concept/styles/minimalism.json · MD: /interface-atlas-web/styles/minimalism.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/minimalism/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/minimalism.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/minimalism.md)
 
 **What / 这是什么:** 看极简风网页如何用留白、字体层级和黑白配色突出主行动。LUMO 整页示例可交互，支持 390px 和 320px 手机预览，可对照首屏、产品规格和选购流程的布局。
 
@@ -4278,11 +4284,11 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/neobrutalism — Neobrutalism / 新粗野主义
 
 - Type: styles · Aliases: 新粗野主义 · 粗野风 · 大黑边风格 · 硬阴影风格 · 新残酷主义 · Neo-brutalism · Brutalist Web Design
-- Page: /interface-atlas-web/styles/neobrutalism · JSON: /interface-atlas-web/api/concept/styles/neobrutalism.json · MD: /interface-atlas-web/styles/neobrutalism.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/neobrutalism/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/neobrutalism.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/neobrutalism.md)
 
-**What / 这是什么:** 用粗黑描边、高饱和撞色与生硬的偏移实心阴影构成的高对比视觉语言：元素像彩色 贴纸一样直接砸在页面上，配合夸张的圆角与醒目标签。它刻意拒绝精致与圆滑， 以"丑得理直气壮"的态度换取强烈的记忆点与年轻个性。
+**What / 这是什么:** 新粗野主义用粗黑描边、鲜艳撞色和错位的实心阴影，让按钮和卡片看起来像贴纸。设计品牌活动页时，可以让按钮按下后移向阴影，给人按下实体按键的感觉。
 
-**What (en):** A loud visual language of thick black outlines, saturated clashing colors and hard offset shadows: elements sit on the page like bold stickers, paired with chunky radii and punchy badges. It deliberately rejects polish and subtlety, trading refinement for instant recognition and a rebellious, playful voice.
+**What (en):** Neobrutalism gives buttons a sticker-like look with bold outlines, bright colors and hard shadows. On press, the button can move into its shadow.
 
 **When to use:** 面向年轻群体的品牌 活动 开发者工具官网；想在千篇一律的精致界面里制造强烈记忆点；营销页 作品集 创意社区等低密度高表现力场景
 
@@ -4303,11 +4309,11 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/neumorphism — Neumorphism / 新拟态
 
 - Type: styles · Aliases: 软浮雕风格 · 凹凸按钮 · 柔和双阴影 · soft UI
-- Page: /interface-atlas-web/styles/neumorphism · JSON: /interface-atlas-web/api/concept/styles/neumorphism.json · MD: /interface-atlas-web/styles/neumorphism.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/neumorphism/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/neumorphism.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/neumorphism.md)
 
-**What / 这是什么:** 通过同色背景上的明暗双阴影表现凸起和凹陷的界面风格。元素像从同一块柔软材质中压出，适合少量控件的展示场景。它的视觉边界较弱，因此不能只靠阴影表达可点击、选中或禁用状态；需要明确文字、焦点轮廓与足够对比，并为深色主题重新计算阴影。
+**What / 这是什么:** 新拟态用一明一暗两道阴影，让控件看起来像从同色面板上隆起或向内凹陷。设计播放器时，可以用这种浮雕效果表现按键深浅，同时用图标和文字明确区分播放与暂停状态。
 
-**What (en):** A soft relief style that uses paired light and dark shadows on similarly colored surfaces. Controls appear pressed into or raised from a shared material. It works best with a small number of elements. Shadows alone cannot communicate interactivity, selection or disabled states; retain labels, visible focus and sufficient contrast.
+**What (en):** Neumorphism pairs light and dark shadows to raise or inset controls on a matching surface. On a player, icons help distinguish play from pause.
 
 **When to use:** 音乐控制、轻量工具或概念性产品展示。；控件较少且需要柔软材质感的页面。
 
@@ -4335,7 +4341,7 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 ## styles/organic — Organic / 有机自然
 
 - Type: styles · Aliases: 自然系设计 · 植物感网页 · 大地色风格 · organic design
-- Page: /interface-atlas-web/styles/organic · JSON: /interface-atlas-web/api/concept/styles/organic.json · MD: /interface-atlas-web/styles/organic.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/organic/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/organic.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/organic.md)
 
 **What / 这是什么:** 以自然形态、温暖材质和低饱和大地色建立亲近感的视觉语言。页面通过不规则曲线、圆润容器和宽松留白形成舒展节奏，文字与按钮仍保持明确边界。适合生活方式与可持续主题；自然装饰应衬托内容，而不能牺牲可读性、信息层级或操作效率。
 
@@ -4371,11 +4377,11 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 ## styles/pixel-art — Pixel Art UI / 像素风
 
 - Type: styles · Aliases: 像素风 · 像素游戏界面 · 8位机风格 · 马赛克复古风 · 点阵字界面 · pixel art UI · 8-bit UI · pixel retro
-- Page: /interface-atlas-web/styles/pixel-art · JSON: /interface-atlas-web/api/concept/styles/pixel-art.json · MD: /interface-atlas-web/styles/pixel-art.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/pixel-art/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/pixel-art.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/pixel-art.md)
 
-**What / 这是什么:** 用硬像素边缘、有限色板与点阵字形表示「游戏机记忆」的界面视觉语言。锯齿即正确， 缩放必须整数倍，抖动网点做过渡。刻意站在抗锯齿的对立面。
+**What / 这是什么:** 像素风界面用边缘分明的色块、有限的色板和点阵字形，还原早期游戏机画面的颗粒感。做复古游戏菜单时，把图标按整数倍放大，可以让每一格像素都保持清晰。
 
-**What (en):** Hard pixel edges, a limited palette and bitmap faces as a console-nostalgia interface look. Aliasing is correct, scaling must be integer, dithering does the gradients. Deliberately against anti-aliasing.
+**What (en):** Pixel art UI uses crisp blocks of color and bitmap lettering to evoke early games. Scale menu icons by whole numbers to keep pixels sharp.
 
 **When to use:** 游戏、独立游戏发行、复古主题产品，风格即世界观；想用点阵与有限色制造怀旧亲和，或做游戏化进度反馈；徽章、成就、状态点等小尺寸图标需要强识别
 
@@ -4396,7 +4402,7 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 ## styles/retro-futurism — Retro-Futurism / 复古未来主义
 
 - Type: styles · Aliases: 复古未来主义 · 复古未来风 · 太空时代风 · 原子时代设计 · 七八十年代科幻风 · 落日灰壳那种怀旧科技 · Atompunk · Raygun Gothic
-- Page: /interface-atlas-web/styles/retro-futurism · JSON: /interface-atlas-web/api/concept/styles/retro-futurism.json · MD: /interface-atlas-web/styles/retro-futurism.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/retro-futurism/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/retro-futurism.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/retro-futurism.md)
 
 **What / 这是什么:** "过去的人想象中的未来"的视觉语言：奶油橙棕的暖色底、粗圆角机身、轨道线 与星球贴纸、像素化屏幕与 CRT 荧光，乐观却已过时的科技感。它把登机舱 仪表盘、老式家电与太空竞赛海报揉成一种温暖的怀旧未来。
 
@@ -4421,7 +4427,7 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 ## styles/retro-web — Retro Web / 复古互联网
 
 - Type: styles · Aliases: 老网页 · 早期互联网 · 个人主页风格 · Web 1.0 · old-school web · retro website
-- Page: /interface-atlas-web/styles/retro-web · JSON: /interface-atlas-web/api/concept/styles/retro-web.json · MD: /interface-atlas-web/styles/retro-web.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/retro-web/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/retro-web.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/retro-web.md)
 
 **What / 这是什么:** 借用早期个人网站与桌面浏览器的视觉语言：灰色凹凸边框、衬线文字、蓝色下划线链接、侧栏目录和访客计数器。它表达的是手工制作网页的亲切感；不等同于像素艺术，也不需要牺牲今天的键盘操作、响应式布局和阅读体验。
 
@@ -4453,11 +4459,11 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 ## styles/skeuomorphism — Skeuomorphism / 拟物化
 
 - Type: styles · Aliases: 拟物化 · 拟物风格 · 仿真质感设计 · 苹果早期那种真皮缝线效果 · 带纹理立体感的老式UI · 皮革木纹质感界面 · Realistic UI · Skeuomorphic Design
-- Page: /interface-atlas-web/styles/skeuomorphism · JSON: /interface-atlas-web/api/concept/styles/skeuomorphism.json · MD: /interface-atlas-web/styles/skeuomorphism.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/skeuomorphism/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/skeuomorphism.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/skeuomorphism.md)
 
-**What / 这是什么:** 用现实世界的材质与物理形态表示数字控件的视觉语言：皮革缝线、木质纹理、拉丝 金属、玻璃光泽，按钮做成可以按压的实体，开关做成拨杆。界面元件拥有高光、 投影与倒角，"看起来像什么"直接暗示"能怎么用"。
+**What / 这是什么:** 拟物化把皮革纹理、玻璃光泽等材质细节用在数字控件上，借熟悉的外观提示操作方式。与同色浮雕般的新拟态相比，拟物按钮更像实体键，边缘高光和底部投影凸显按压深度。
 
-**What (en):** A visual language that borrows real-world materials and physical forms for digital controls: leather stitching, wood grain, brushed metal, glass gloss. Buttons look pressable, switches look like levers — highlights, shadows and bevels make "what it looks like" teach "how it works".
+**What (en):** Skeuomorphism borrows real materials and shapes to suggest how controls work. A beveled button with a glossy rim invites a press like a physical key.
 
 **When to use:** 用户不熟悉触屏，需要借助现实隐喻降低学习成本；品牌需要复古 怀旧或高端工艺感（音响 咖啡 笔记本应用）；表达物理操作的乐趣，如拨动 按压 旋转
 
@@ -4478,11 +4484,11 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 ## styles/swiss-style — Swiss Style / 瑞士风格
 
 - Type: styles · Aliases: 瑞士风格 · 瑞士平面设计 · 国际主义排版风格 · 网格排版风格 · 黑白红海报风 · Helvetica风格 · International Typographic Style · Swiss Design
-- Page: /interface-atlas-web/styles/swiss-style · JSON: /interface-atlas-web/api/concept/styles/swiss-style.json · MD: /interface-atlas-web/styles/swiss-style.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/swiss-style/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/swiss-style.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/swiss-style.md)
 
-**What / 这是什么:** 以客观网格与排版传达信息的视觉语言：严密的数学网格、无衬线字体、左对齐、 黑白加一个强调色（经典为红），用留白与字号对比建立秩序。装饰被视为噪音， 设计的目标是让信息以最短的路径被读懂。
+**What / 这是什么:** 瑞士风格用严谨的网格、左对齐的无衬线文字和充足留白，让读者一眼看出信息层级。排版展览日程时，可以用字号区分标题与说明，只在关键日期上使用醒目的红色。
 
-**What (en):** A visual language of objective grids and typography: strict mathematical grids, sans-serif faces, flush-left setting, black and white plus one accent (classically red). Order comes from whitespace and type scale. Decoration is noise; the goal is information read along the shortest path.
+**What (en):** Swiss design uses grids, left-aligned sans serif type and white space to guide reading. On a schedule, a red accent can highlight key dates.
 
 **When to use:** 设计系统 博物馆 文化机构，需要客观严谨的秩序感；数据 技术文档 目录类内容，结构化信息为主；海报 期刊封面等需要强烈排版张力的场景
 
@@ -4503,11 +4509,11 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 ## styles/vaporwave — Vaporwave / 蒸汽波
 
 - Type: styles · Aliases: 蒸汽波 · 蒸汽波风格 · 粉紫蓝复古未来 · 霓虹网格地平线 · 80年代商场美学 · vaporwave · synthwave UI · retro mall aesthetic
-- Page: /interface-atlas-web/styles/vaporwave · JSON: /interface-atlas-web/api/concept/styles/vaporwave.json · MD: /interface-atlas-web/styles/vaporwave.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/vaporwave/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/vaporwave.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/vaporwave.md)
 
-**What / 这是什么:** 用霓虹粉紫青、透视网格地平线、镀铬 3D 字与棕榈树剪影表示「消费主义怀旧」的视觉语言。 拼贴 80-90 年代商场、早期 CGI 与故障信号，甜腻、迷幻、又带着空洞的乐观。
+**What / 这是什么:** 蒸汽波用粉紫色渐变、镀铬立体字和延伸到地平线的透视网格，营造早期电脑图形的怀旧感。设计复古音乐封面时，棕榈树剪影配上霓虹色天空，能让画面像一张虚构的度假明信片。
 
-**What (en):** Neon pink-cyan-purple, a perspective grid horizon, retro 3D chrome type and palm silhouettes as consumer-nostalgia look. It collages 80s-90s mall culture, early CGI and signal glitch — sweet, hazy, hollowly optimistic.
+**What (en):** Vaporwave combines neon pastels, chrome type and perspective grids to evoke early computer graphics. Palm silhouettes give album art a dreamy retro feel.
 
 **When to use:** 音乐、夜店、潮牌、复古主题活动，风格即情绪；需要强烈亚文化信号与迷幻氛围的营销页；播放器、票券、虚拟商品等娱乐向界面
 
@@ -4528,7 +4534,7 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 ## styles/y2k — Y2K Aesthetic / Y2K 千禧美学
 
 - Type: styles · Aliases: 千禧风 · Y2K风格 · 千禧年美学 · 镀铬金属质感 · iMac糖果色那种 · 闪亮科技感 · 千禧辣妹风 · Cyber Y2K
-- Page: /interface-atlas-web/styles/y2k · JSON: /interface-atlas-web/api/concept/styles/y2k.json · MD: /interface-atlas-web/styles/y2k.md
+- [HTML](https://gongfpp.github.io/interface-atlas-web/styles/y2k/) · [JSON](https://gongfpp.github.io/interface-atlas-web/api/concept/styles/y2k.json) · [Markdown](https://gongfpp.github.io/interface-atlas-web/styles/y2k.md)
 
 **What / 这是什么:** 复刻千禧年前后数码乐观主义的视觉语言：镀铬液态金属、iMac 糖果半透明塑料、 气泡字与闪光星形、粉紫蓝渐变配银白高光。它混合了对未来的天真想象与低分辨率 3D 的笨拙质感，甜腻、闪亮、毫不克制。
 

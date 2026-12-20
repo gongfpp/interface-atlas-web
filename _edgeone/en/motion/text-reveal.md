@@ -2,7 +2,7 @@
 
 > Motion · `id: text-reveal`
 
-Reveals a headline line by line or word by word instead of fading the whole block in. The spoken-rhythm staggering gives copy order and weight — a staple of landing-page hero titles, section intros and scrollytelling, usually triggered once on entering the viewport.
+A text reveal brings words or lines into view in sequence. A landing page headline can slide up through a mask one line at a time to pace the opening.
 
 **Aliases:** 文字一段一段出现 · 文字逐行出现 · 标题文字渐显 · 一行一行浮现 · 打字机出现
 

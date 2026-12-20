@@ -2,7 +2,7 @@
 
 > Styles · `id: neobrutalism`
 
-A loud visual language of thick black outlines, saturated clashing colors and hard offset shadows: elements sit on the page like bold stickers, paired with chunky radii and punchy badges. It deliberately rejects polish and subtlety, trading refinement for instant recognition and a rebellious, playful voice.
+Neobrutalism gives buttons a sticker-like look with bold outlines, bright colors and hard shadows. On press, the button can move into its shadow.
 
 **Aliases:** 新粗野主义 · 粗野风 · 大黑边风格 · 硬阴影风格 · 新残酷主义 · Neo-brutalism · Brutalist Web Design
 

@@ -2,7 +2,7 @@
 
 > Styles · `id: pixel-art`
 
-Hard pixel edges, a limited palette and bitmap faces as a console-nostalgia interface look. Aliasing is correct, scaling must be integer, dithering does the gradients. Deliberately against anti-aliasing.
+Pixel art UI uses crisp blocks of color and bitmap lettering to evoke early games. Scale menu icons by whole numbers to keep pixels sharp.
 
 **Aliases:** 像素风 · 像素游戏界面 · 8位机风格 · 马赛克复古风 · 点阵字界面 · pixel art UI · 8-bit UI · pixel retro
 

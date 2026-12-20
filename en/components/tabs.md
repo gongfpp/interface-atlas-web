@@ -2,7 +2,7 @@
 
 > Components · `id: tabs`
 
-A row of switchable labels that divide one region into mutually exclusive views: the tab headers stay visible and clickable, and only the active tab's panel shows while the rest stay hidden. Packs several tightly related contents into one area to switch in place instead of full-page navigation. Arrow-key navigation between tabs makes it a classic accessibility showcase.
+Tabs show one panel at a time beneath a persistent row of labels. Switch between a project overview, recent activity and design files on the same page.
 
 **Aliases:** 选项卡 · tab 切换 · 页签 · 切换标签 · 浏览器那种标签 · 分栏切换
 

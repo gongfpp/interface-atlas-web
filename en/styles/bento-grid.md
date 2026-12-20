@@ -2,7 +2,7 @@
 
 > Styles · `id: bento-grid`
 
-A layout language that packs the interface like a bento box: rounded tiles of varying spans snap to one grid with narrow gutters — big cells carry the hero content, small cells hold stats and garnish. A card-grid upgrade where area itself encodes priority.
+A bento grid uses tiles of different sizes to show priority. Give the main feature a large tile and put supporting figures in smaller ones.
 
 **Aliases:** 便当盒布局 · 便当格网格 · Bento网格 · 苹果发布会那种格子布局 · 拼块仪表盘 · 不等宽卡片网格 · Bento Box Layout · Bento Grid
 

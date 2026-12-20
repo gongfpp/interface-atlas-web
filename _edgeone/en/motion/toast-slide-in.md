@@ -2,7 +2,7 @@
 
 > Motion · `id: toast-slide-in`
 
-A short notice slides in from a screen edge — bottom or top-right — lingers a few seconds, then slides back out. Three phases: enter, hold, exit; it always returns toward the edge it came from.
+A toast slides in from the edge, pauses and slides back out to report an outcome. Use it to confirm a save while the user keeps editing.
 
 **Aliases:** 消息提示滑入 · 弹出提示 · toast 动画 · 通知滑入 · 底部提示浮现
 

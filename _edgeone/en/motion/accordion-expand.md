@@ -2,7 +2,7 @@
 
 > Motion · `id: accordion-expand`
 
-Tapping a header expands or collapses the content vertically, like a bellows. The crux is animating grid-template-rows from 0fr to 1fr so content unfolds instead of popping in, with the chevron rotating in sync.
+An accordion animation expands or collapses a section below its heading. In an FAQ, the answer pushes later questions down as the arrow turns.
 
 **Aliases:** 手风琴展开 · 折叠展开 · 展开收起动画 · 下拉展开 · 折叠面板
 

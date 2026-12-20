@@ -2,7 +2,7 @@
 
 > Components · `id: toast`
 
-A small message bar that appears in a viewport corner and dismisses itself, reporting an operation result (saved, copied, upload done). Non-blocking, usually with one action (undo, view), lingering for about 3–5 seconds before fading out.
+A toast briefly reports an outcome and disappears on its own. Use it to confirm a save, and keep errors that require action visible on the page.
 
 **Aliases:** 消息提示条 · 吐司 · 轻提示 · 通知条 · snackbar · 自动消失提示 · 右下角弹出的小提示
 

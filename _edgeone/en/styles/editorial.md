@@ -2,7 +2,7 @@
 
 > Styles · `id: editorial`
 
-A visual language that lays out the page like a magazine spread: serif display headings, drop caps, hairline column rules, issue numbering and generous margins, with imagery woven into a page-turning rhythm. Black, white and grey grounds, serif-and-sans pairing — the layout tells the story, not ornament.
+Editorial design guides readers through text and images with headlines, columns and fine rules. A drop cap can mark where a long story begins.
 
 **Aliases:** 杂志编辑风 · 杂志风 · 编辑排版风 · 报刊风格 · 首字下沉那种排版 · 衬线大标题风 · Magazine Layout · Editorial Design
 

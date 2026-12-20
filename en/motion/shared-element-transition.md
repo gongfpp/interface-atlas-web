@@ -2,7 +2,7 @@
 
 > Motion · `id: shared-element-transition`
 
-A thumbnail in a list "flies" into the hero of the detail view — the same element moving continuously across two states instead of both views fading. Identity stays continuous through the transition: the strongest form of context preservation.
+A shared element transition keeps one object in view as the scene changes. A list card grows into a detail panel and shrinks back when closed.
 
 **Aliases:** 共享元素转场 · 元素飞入详情 · 卡片放大成页面 · 无缝转场 · hero 动画
 

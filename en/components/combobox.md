@@ -2,7 +2,7 @@
 
 > Components · `id: combobox`
 
-A text field paired with a list of suggestions. People type to narrow a set, then commit a value with pointer or keyboard. Typed text, the active suggestion and the committed selection are separate states. Provide a clear empty result and a way to clear the field when nothing matches.
+A combobox pairs a text field with a list of choices. Type part of a style name to narrow the list, then click a result or press Enter to select it.
 
 **Aliases:** 可以搜索的下拉框 · 输入筛选选项 · 自动补全选择 · autocomplete
 

@@ -2,7 +2,7 @@
 
 > Motion · `id: loading-spinner`
 
-A continuously rotating ring or dots that says "work in progress". Tiny in footprint and universally understood, it fits inside buttons, cursors or small regions as lightweight feedback. It communicates busyness only — neither progress amount nor time remaining.
+A spinner uses a rotating ring or looping dots to show that work is underway. Use it after submitting a form when you cannot measure progress.
 
 **Aliases:** 加载图标 · 转圈加载 · 加载中图标 · 转圈圈 · loading 转圈 · 旋转加载
 

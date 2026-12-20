@@ -2,7 +2,7 @@
 
 > Motion · `id: number-counter`
 
-Animates a number from zero (or a previous value) up to its target, so the counting itself tells the story of growth. Common on dashboard KPIs, stats sections and milestones ("100k users") — the digit becomes the animation, far more persuasive than a static figure.
+An animated counter counts up from zero or a previous value to a target. For total downloads, run it once and leave the final number visible.
 
 **Aliases:** 数字滚动增长 · 数字从小到大 · 计数动画 · 数字跳到目标值 · 数据滚动
 

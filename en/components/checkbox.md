@@ -2,7 +2,7 @@
 
 > Components · `id: checkbox`
 
-Square toggles for a set of independently selectable items, flipping between checked and unchecked on click. A parent can show an indeterminate state when only some children are checked — used for bulk selection, filters and consent.
+Checkboxes let people select several items independently. In a task list, a dash in the parent box means only some tasks are checked.
 
 **Aliases:** 复选框 · 勾选框 · 多选框 · 打勾框 · 勾选项 · 勾选框选择
 

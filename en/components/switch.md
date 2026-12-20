@@ -2,7 +2,7 @@
 
 > Components · `id: switch`
 
-A thumb sliding on a track represents a binary setting that takes effect immediately, no confirmation needed. Thumb travel and track color change together signal the state, with an on/off text hint beside or inside — the standard control of settings pages.
+A switch turns a setting on or off immediately. Use it for push notifications or autosave, and use a checkbox for changes that wait for submission.
 
 **Aliases:** 开关 · 拨动开关 · 切换开关 · toggle 开关 · 滑动开关 · 开关键
 

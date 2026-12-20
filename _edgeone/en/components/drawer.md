@@ -2,7 +2,7 @@
 
 > Components · `id: drawer`
 
-A panel that slides in from a screen edge (usually right or left), usually with a backdrop. Lighter than a modal: it carries longer content without leaving the page, and closing restores the original context. On mobile it appears as a nav drawer or a bottom sheet.
+A drawer opens a panel at the edge of the screen without leaving the page. Inspect an order in the side panel, then close it to resume browsing the list.
 
 **Aliases:** 抽屉 · 侧滑面板 · 滑出面板 · 侧边抽屉 · 侧拉页面 · 汉堡菜单点开的面板 · 手机上滑出来的面板
 

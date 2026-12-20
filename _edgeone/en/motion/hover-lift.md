@@ -2,7 +2,7 @@
 
 > Motion · `id: hover-lift`
 
-On hover, a card or button lifts slightly (translateY -2–6px) while its shadow deepens — as if raised by an invisible hand. The most common desktop affordance for "this is clickable": nearly free, instantly adds depth and life.
+A hover lift raises a card slightly and deepens its shadow when the pointer moves over it. In a product grid, it shows which item a click will open.
 
 **Aliases:** 卡片悬浮 · hover 浮起 · 鼠标放上去浮起来 · 上浮效果 · 悬停抬升 · 卡片浮起来
 

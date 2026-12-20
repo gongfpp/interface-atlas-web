@@ -2,7 +2,7 @@
 
 > Styles · `id: brutalism`
 
-Raw structure, oversized type and blunt contrast as an anti-polish web look. Monochrome cuts, visible grids and hard square edges keep the honesty of default HTML. Information hits the reader straight on; radii, gradients and decorative refinement are refused.
+Brutalist web design exposes the grid with oversized type, sharp corners and stark contrast. On a portfolio, a project title can dominate the page.
 
 **Aliases:** 粗野主义 · 野兽派网页 · 那种很糙的黑白网页 · 超大字不修边幅 · 原始网页风 · brutalism · web brutalism · brutalist web design
 

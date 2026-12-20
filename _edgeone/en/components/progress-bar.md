@@ -2,7 +2,7 @@
 
 > Components · `id: progress-bar`
 
-A loading indicator where a horizontal bar fills left to right to express task completion, usually with a percentage or step label. For determinate tasks with predictable duration: uploads, downloads, installs and multi-step forms.
+A progress bar fills in proportion to the work completed. For a file upload, divide bytes sent by total bytes to show a percentage beside the bar.
 
 **Aliases:** 进度条 · 加载进度 · 进度指示条 · 百分比进度条 · 上传进度条 · linear progress · 显示百分之多少的横条
 

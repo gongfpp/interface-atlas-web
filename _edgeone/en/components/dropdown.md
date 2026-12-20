@@ -2,7 +2,7 @@
 
 > Components · `id: dropdown`
 
-A menu of actions popping near its trigger to tuck away secondary operations and keep the interface tidy — the classic form being a "···" more button. The panel floats over content with a shadow; picking an item executes and closes, and destructive actions sit isolated below a divider in red.
+A dropdown menu lists actions beside a trigger button. A file menu offers commands like Rename and Archive, while a select sets a form value.
 
 **Aliases:** 下拉菜单 · 下拉选项 · 更多菜单 · 操作菜单 · 溢出菜单 · 三个点菜单
 

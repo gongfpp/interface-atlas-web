@@ -2,7 +2,7 @@
 
 > Styles · `id: flat-design`
 
-A visual language that strips out all simulation: solid color blocks, simple geometry, no gradients, shadows or textures. Hierarchy comes from color, shape and typography alone. The opposite of skeuomorphism — the interface admits it is a glowing plane and trades decoration for clarity.
+Flat design uses solid colors, simple shapes and type to show hierarchy. In a toolbar, fill the main button and leave secondary actions as text.
 
 **Aliases:** 扁平化 · 扁平风格 · 扁平化设计 · 没有阴影那种平面设计 · 色块图标风格 · 扁平UI · Flat UI · Flat Design
 

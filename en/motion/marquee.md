@@ -2,7 +2,7 @@
 
 > Motion · `id: marquee`
 
-A horizontal strip of content scrolling continuously and looping seamlessly. Used for logo walls, partner lists, announcements and promo banners — the endless flow signals abundance; it never asks users to read every item.
+A marquee scrolls a row of text or logos in a continuous loop. It suits a long strip of partner logos, but essential notices are easier to read in a list.
 
 **Aliases:** 横向滚动广告位 · 跑马灯 · 无限滚动条带 · 循环滚动横幅 · 滚动字幕
 

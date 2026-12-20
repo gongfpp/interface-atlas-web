@@ -2,7 +2,7 @@
 
 > Styles · `id: neumorphism`
 
-A soft relief style that uses paired light and dark shadows on similarly colored surfaces. Controls appear pressed into or raised from a shared material. It works best with a small number of elements. Shadows alone cannot communicate interactivity, selection or disabled states; retain labels, visible focus and sufficient contrast.
+Neumorphism pairs light and dark shadows to raise or inset controls on a matching surface. On a player, icons help distinguish play from pause.
 
 **Aliases:** 软浮雕风格 · 凹凸按钮 · 柔和双阴影 · soft UI
 
