@@ -2,7 +2,7 @@
 
 > Components · `id: carousel`
 
-A horizontally scrolling track of items where one slide takes focus at a time and the rest slide out or peek at the edge as a hint. Switching uses dots, arrows or autoplay — common in hero banners, image galleries and recommendation rails. Fits "browse one item after another" content, not information that must be compared side by side.
+A carousel shows one item at a time in a shared space. In a style gallery, arrows move between examples and dots let you jump to a specific slide.
 
 **Aliases:** 轮播 · 图片轮播 · 轮播图 · banner 切换 · 跑马灯切换 · carousel · slider gallery
 

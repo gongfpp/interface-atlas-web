@@ -2,7 +2,7 @@
 
 > Motion · `id: spring-animation`
 
-Motion driven by spring physics (stiffness, damping): it may overshoot and settle, or stop dead at critical damping. Compared with fixed easing it carries mass and continuity — good for drag snap-into-place, switch throws and emphatic entrances. Keep overshoot modest or it reads as broken.
+Spring animation models how tension and damping guide motion toward a target. The demo uses easing curves to compare overshoot with a smooth stop.
 
 **Aliases:** 弹簧动画 · 弹簧效果 · 弹一下 · 物理动画 · 回弹落位 · spring animation · spring physics · springy motion
 

@@ -2,7 +2,7 @@
 
 > Styles · `id: corporate-memphis`
 
-Flat abstract human figures and a limited solid palette as the friendly big-tech illustration look: small heads, exaggerated limbs, no facial detail, purple-yellow-peach blocks in rounded compositions. Cheap to mass-produce — and therefore highly homogenous.
+Corporate Memphis uses flat figures with tiny heads and long limbs. A waving figure can welcome new users where a geometric pattern would just decorate.
 
 **Aliases:** 企业孟菲斯 · 大厂插画风 · 蓝色小人插画 · 长手长脚扁平小人 · 科技公司插画风 · Alegria · Big Tech illustration · flat blob people
 

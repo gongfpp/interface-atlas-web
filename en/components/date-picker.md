@@ -2,7 +2,7 @@
 
 > Components · `id: date-picker`
 
-A composite control picking dates on a calendar grid, usually popped from a trigger input but often shown inline. The header navigates months, the grid lays days out by week highlighting today and the selection; the range form bounds an interval with two dates. It avoids manual date-entry mistakes.
+A date picker lets you choose a day or a range on a calendar. Select the start and end dates to see which days fall within the highlighted range.
 
 **Aliases:** 日期选择器 · 日历选择 · 选日期控件 · 日历弹层 · 日期输入框 · 时间选择
 

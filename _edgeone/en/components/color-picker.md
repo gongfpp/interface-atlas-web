@@ -2,7 +2,7 @@
 
 > Components · `id: color-picker`
 
-A control for choosing a colour, taking the form of a swatch grid, a gradient canvas with hue sliders, or the OS picker. It outputs hex, RGB or OKLCH values and often pairs with a text field and an opacity slider. Most at home in design tools and theme settings.
+A color picker lets you choose a color visually or by value. For a brand color, adjust the hue and pick a shade, or enter a known hex code.
 
 **Aliases:** 取色器 · 选色器 · 颜色选择 · 挑颜色的控件 · color picker
 

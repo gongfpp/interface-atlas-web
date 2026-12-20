@@ -2,7 +2,7 @@
 
 > Components · `id: tree-view`
 
-An expandable list that shows hierarchy as nested branches: each node folds or opens and its children indent underneath. Fits file directories, org charts and taxonomies. Nodes may be single- or multi-select, and expanded state stays independent of selection.
+A tree view indents child items beneath their parents. In a file tree, expanding a folder reveals its contents without changing the selection.
 
 **Aliases:** 树形列表 · 文件树 · 目录树 · 树结构 · tree
 

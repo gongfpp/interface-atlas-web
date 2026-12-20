@@ -2,7 +2,7 @@
 
 > Components · `id: fab`
 
-A circular button anchored to a corner of the viewport, floating above the content and carrying the one primary action of the current view (create, compose, scan). Shadow and placement declare "I sit above everything" — louder than an inline primary button, but there should be only one per screen. On click it may expand into a labeled bar or fan out into a set of quick actions.
+A floating action button keeps a primary action above page content. In a document list, a plus button can reveal shortcuts to draft, scan or import.
 
 **Aliases:** 悬浮按钮 · 浮动按钮 · 悬浮球 · 右下角那个圆按钮 · FAB · floating action button
 

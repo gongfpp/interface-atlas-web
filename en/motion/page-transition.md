@@ -2,7 +2,7 @@
 
 > Motion · `id: page-transition`
 
-When navigating, the outgoing page slides or fades away while the incoming one arrives — turning a hard cut into 200–400ms of continuous motion. Direction should mirror hierarchy: pushing left to go deeper, exiting right to go back, building a spatial mental model.
+Page transitions connect two screens with motion that signals navigation direction. An article slides in from the right and slides back out on return.
 
 **Aliases:** 页面转场 · 切换动画 · 页面跳转动画 · 转场效果 · 路由过渡 · page switch animation
 

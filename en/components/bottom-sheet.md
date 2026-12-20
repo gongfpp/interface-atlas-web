@@ -2,7 +2,7 @@
 
 > Components · `id: bottom-sheet`
 
-A panel that rises from the bottom edge over the current page, with a grabber for dragging or swipe-to-dismiss. Its interruption level sits between a modal and a popover: there is a backdrop, yet it is thumb-reachable and collapses on a downward swipe. The default mobile container for filters, sharing and short forms; on desktop prefer a side drawer or centered dialog.
+A bottom sheet slides up over the current screen. When sharing a board, you can choose a short link or a QR code, or drag the handle down to dismiss it.
 
 **Aliases:** 底部抽屉 · 底部面板 · 上拉面板 · 手机底部弹出来的面板 · 底部弹层 · bottom sheet · action sheet
 

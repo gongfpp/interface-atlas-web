@@ -2,7 +2,7 @@
 
 > Styles · `id: retro-web`
 
-A visual language borrowed from early personal websites and desktop browsers: grey beveled borders, serif text, blue underlined links, directory sidebars and visitor counters. It recalls the intimacy of a handmade website without sacrificing modern keyboard access, responsive layout or readability.
+Retro web design recalls early personal sites with blue links and beveled borders. A sidebar with a guestbook evokes the era without pixel art.
 
 **Aliases:** 老网页 · 早期互联网 · 个人主页风格 · Web 1.0 · old-school web · retro website
 

@@ -2,7 +2,7 @@
 
 > Components · `id: menu`
 
-A temporary overlay listing actions, opened by click or right-click: flat or grouped command items that execute and close on selection. It houses infrequent actions (more, settings, delete), usually behind a "⋯" button or a context click.
+A menu lists actions for the current item. Open a file’s More actions menu to rename, duplicate or archive it, or choose Delete to see a confirmation.
 
 **Aliases:** 菜单 · 下拉菜单 · 右键菜单 · 上下文菜单 · 操作菜单 · 更多操作 · 三个点点出来的菜单
 

@@ -2,7 +2,7 @@
 
 > Motion · `id: morphing-icon`
 
-One icon smoothly morphs between two states instead of being swapped — classically the hamburger turning into a close X. Built from the same strokes rotating, translating and fading, it says "same control, new state".
+Icon morphing reshapes one symbol into another to show a change of state. A menu icon turns into an X when opened and back into three lines when closed.
 
 **Aliases:** 图标变形 · 汉堡变叉 · 图标切换动画 · 菜单变关闭 · 图标过渡
 

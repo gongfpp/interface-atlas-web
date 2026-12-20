@@ -2,7 +2,7 @@
 
 > Motion · `id: confetti`
 
-On completing a key action, a burst of coloured pieces erupts and falls — a one-shot, high-energy celebration. It belongs only to milestones: submission success, task done, subscription reached. Rarity is what gives it weight.
+Confetti marks a milestone with a burst of colored pieces that drift down. Save it for finishing a challenge so routine clicks stay quiet.
 
 **Aliases:** 撒花 · 彩带动画 · 庆祝特效 · 五彩纸屑 · 撒花庆祝
 

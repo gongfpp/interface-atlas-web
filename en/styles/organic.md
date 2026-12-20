@@ -2,7 +2,7 @@
 
 > Styles · `id: organic`
 
-A visual language of natural shapes, warm materials and muted earth tones. Soft contours and generous spacing create an unhurried rhythm while text and controls keep clear boundaries. It suits lifestyle and sustainability themes, provided organic decoration supports content without weakening readability or interaction.
+Organic design pairs earthy colors with flowing curves and generous space. In a homeware catalog, rounded shapes can frame products without hiding labels.
 
 **Aliases:** 自然系设计 · 植物感网页 · 大地色风格 · organic design
 

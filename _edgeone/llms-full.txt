@@ -203,9 +203,9 @@
 - Type: components · Aliases: 警告条 · 提示横幅 · 警告框 · 通知横幅 · 错误提示条 · 页面顶部提示 · 表单提交后的错误提示
 - [HTML](https://atlas.gongfpp.icu/components/alert/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/alert.json) · [Markdown](https://atlas.gongfpp.icu/components/alert.md)
 
-**What / 这是什么:** 嵌在页面流内、带状态色底色的横条，用于必须被看见的消息：错误、警告、重要通知。 它占据文档流而不是覆盖内容，通常常驻直到问题被处理或用户手动关闭。
+**What / 这是什么:** 警告提示是页面内的消息条，用颜色和文字标明操作状态，提醒用户处理问题。保存项目时如果漏填了名称，表单旁的提示会说明保存失败，并指出需要补填的内容。
 
-**What (en):** An inline, status-coloured banner inside the page flow for messages that must be seen: errors, warnings, important notices. It takes layout space instead of overlaying, and stays until the issue is resolved or the user dismisses it.
+**What (en):** An alert displays a prominent message within the page. If a project fails to save, it can point out that the project name is missing.
 
 **When to use:** 表单提交后的整体错误汇总；系统级通知（维护、额度将满）；破坏性操作前的页面内警告
 
@@ -261,9 +261,9 @@
 - Type: components · Aliases: 徽章 · 小红点 · 角标 · 状态标签 · 计数气泡 · 数字角标 · 图标右上角的小圆点
 - [HTML](https://atlas.gongfpp.icu/components/badge/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/badge.json) · [Markdown](https://atlas.gongfpp.icu/components/badge.md)
 
-**What / 这是什么:** 附着在元素角落或行内的小型状态标记：圆点、数字计数或短文字标签。用于表达未读数量、 状态（新、已废弃）或分类；不参与交互，视觉上从属于宿主元素。
+**What / 这是什么:** 徽标是附在图标或文字旁的小标记，用圆点、数字或短标签说明相关内容的状态。消息入口旁的圆点表示有新消息，数字则告诉用户还有多少条未读，方便决定是否现在查看。
 
-**What (en):** A small status marker attached to an element's corner or inline: a dot, a count or a short label. It signals unread counts, status (new, deprecated) or category; non-interactive and visually subordinate to its host element.
+**What (en):** A badge adds a small status marker to an icon or label. A dot signals new messages, while a number tells you how many are unread.
 
 **When to use:** 未读消息数、购物车数量；行内状态标注（成功、过期、Beta）；图标右上角的小红点提醒
 
@@ -290,9 +290,9 @@
 - Type: components · Aliases: 底部抽屉 · 底部面板 · 上拉面板 · 手机底部弹出来的面板 · 底部弹层 · bottom sheet · action sheet
 - [HTML](https://atlas.gongfpp.icu/components/bottom-sheet/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/bottom-sheet.json) · [Markdown](https://atlas.gongfpp.icu/components/bottom-sheet.md)
 
-**What / 这是什么:** 从屏幕底边升起、覆盖在当前页面之上的面板，顶部有抓手可供拖动或下滑关闭。打断程度介于模态框与 气泡卡片之间：有遮罩但拇指可及、可下滑快速收起。是移动端承接筛选、分享、短表单的默认容器， 桌面端应改用侧边抽屉或居中对话框。
+**What / 这是什么:** 底部抽屉是从屏幕下沿升起的面板，让用户在当前页面上方处理一组相关操作。分享看板时，可以在面板里选择复制短链或生成二维码，可拖动的抽屉还能下滑收起。
 
-**What (en):** A panel that rises from the bottom edge over the current page, with a grabber for dragging or swipe-to-dismiss. Its interruption level sits between a modal and a popover: there is a backdrop, yet it is thumb-reachable and collapses on a downward swipe. The default mobile container for filters, sharing and short forms; on desktop prefer a side drawer or centered dialog.
+**What (en):** A bottom sheet slides up over the current screen. When sharing a board, you can choose a short link or a QR code, or drag the handle down to dismiss it.
 
 **When to use:** 移动端筛选、排序、分享等短任务，需覆盖在当前页上；操作列表或选项数量有限，单手拇指可达；内容比一行 tooltip 多、比整页流程短
 
@@ -314,9 +314,9 @@
 - Type: components · Aliases: 面包屑导航 · 路径导航 · 层级路径 · 位置导航 · 首页大于分类那种路径 · 网站路径条 · trail
 - [HTML](https://atlas.gongfpp.icu/components/breadcrumb/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/breadcrumb.json) · [Markdown](https://atlas.gongfpp.icu/components/breadcrumb.md)
 
-**What / 这是什么:** 用"首页 / 分类 / 子类 / 当前页"的层级路径表示用户在信息架构中所处的位置： 每个上级都可点击跳回，末项为当前页不可点。这是防止用户迷路成本最低的手段， 命名源自童话中沿途撒下用来标记归路的面包屑。常置于页面标题上方。
+**What / 这是什么:** 面包屑按层级列出从入口到当前页面的路径，帮助用户看清自己在哪里，并直接返回任意上级。浏览组件库里的导航文件夹时，点击路径中的组件库就能回到上层，无需逐页后退。
 
-**What (en):** A hierarchical path like "Home / Library / Page" that states where the user sits in the information architecture: every ancestor is a link back, and the last item marks the current page. The cheapest way to keep users oriented — the name comes from the breadcrumbs Hansel dropped to find his way home. Usually placed above the page title.
+**What (en):** Breadcrumbs show the hierarchy leading to the current page. In a nested folder, select a parent to go straight there regardless of browsing history.
 
 **When to use:** 层级深于两层的内容型站点（文档、电商类目）；用户可能从搜索或外链直达深层页面；需要低成本的逐级回退路径
 
@@ -342,9 +342,9 @@
 - Type: components · Aliases: 按钮 · 按键 · 点击按钮 · 主按钮 · 提交按钮 · CTA 按钮
 - [HTML](https://atlas.gongfpp.icu/components/button/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/button.json) · [Markdown](https://atlas.gongfpp.icu/components/button.md)
 
-**What / 这是什么:** 用可点击的色块触发一个明确的动作，是界面中最基础的操作入口。 通过填充、描边、幽灵等视觉层级区分主次操作，按压时有即时的下沉反馈， 繁忙时进入加载态并禁用点击，防止重复提交。
+**What / 这是什么:** 按钮是点击或用键盘激活后触发操作的控件，文字说明执行什么动作，外观体现操作的主次。编辑发布设置时，可以用实心按钮突出保存更改，让预览和取消在旁边保持可见。
 
-**What (en):** A clickable block that triggers one clear action — the most basic interactive element of any interface. Fill, outline and ghost styles rank primary against secondary actions; presses give instant sink-in feedback, and a busy state disables further clicks to prevent double submission.
+**What (en):** A button triggers an action when clicked or activated by keyboard. A solid fill makes Save Changes stand out beside Preview and Cancel.
 
 **When to use:** 需要用户主动触发一个明确动作（提交、创建、确认）；同一区域存在主次多个操作，需要视觉分层；操作会改变数据或状态，需要防止误触与重复提交
 
@@ -370,9 +370,9 @@
 - Type: components · Aliases: 卡片 · 卡片容器 · 信息卡 · 内容卡片 · 卡片式布局 · 商品卡片 · 一块一块的内容板
 - [HTML](https://atlas.gongfpp.icu/components/card/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/card.json) · [Markdown](https://atlas.gongfpp.icu/components/card.md)
 
-**What / 这是什么:** 用圆角边框或底色围出一块自包含内容的矩形容器，一块卡片聚合一组相关信息： 封面图、标题、摘要与操作。是内容流、仪表盘与电商列表的通用显示单元。
+**What / 这是什么:** 卡片把同一对象的图片、标题、简介和相关操作放在一个有边界的区域里，方便用户逐项浏览。展示摄影合集时，读者可以先看封面和作品数量，再决定查看详情还是保存合集。
 
-**What (en):** A self-contained rectangular container outlined by rounded borders or a surface colour, aggregating related content: cover, title, excerpt and actions. The universal display unit of content feeds, dashboards and commerce lists.
+**What (en):** A card groups related content and actions in one panel. A photo collection can show a cover and image count alongside View and Save buttons.
 
 **When to use:** 封面图 + 标题 + 摘要的流式内容展示；仪表盘中并列的多块摘要指标；可点击跳转的聚合入口（商品、文章、项目）
 
@@ -398,9 +398,9 @@
 - Type: components · Aliases: 轮播 · 图片轮播 · 轮播图 · banner 切换 · 跑马灯切换 · carousel · slider gallery
 - [HTML](https://atlas.gongfpp.icu/components/carousel/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/carousel.json) · [Markdown](https://atlas.gongfpp.icu/components/carousel.md)
 
-**What / 这是什么:** 用水平滑动的轨道展示一组内容，同一时刻只突出一项，其余滑出视野或露出边缘作暗示。通过分页点、 箭头或自动播放切换，常用于首屏 Banner、图片画廊与推荐位。适合「一组同类内容、逐个浏览」的场景， 不适合需要并排对照的信息。
+**What / 这是什么:** 轮播让一组同类内容轮流出现在同一块区域，每次突出其中一项。浏览设计风格画廊时，可以用左右箭头逐张查看示例，也可以通过分页点判断当前位置并跳到感兴趣的一张。
 
-**What (en):** A horizontally scrolling track of items where one slide takes focus at a time and the rest slide out or peek at the edge as a hint. Switching uses dots, arrows or autoplay — common in hero banners, image galleries and recommendation rails. Fits "browse one item after another" content, not information that must be compared side by side.
+**What (en):** A carousel shows one item at a time in a shared space. In a style gallery, arrows move between examples and dots let you jump to a specific slide.
 
 **When to use:** 一组同类内容需要逐个浏览（Banner、图集、推荐位）；横向空间有限，又想保留「还有更多」的暗示；图片或卡片为主、文字说明简短
 
@@ -449,9 +449,9 @@
 - Type: components · Aliases: 取色器 · 选色器 · 颜色选择 · 挑颜色的控件 · color picker
 - [HTML](https://atlas.gongfpp.icu/components/color-picker/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/color-picker.json) · [Markdown](https://atlas.gongfpp.icu/components/color-picker.md)
 
-**What / 这是什么:** 用于选定颜色值的控件，形式包括色板网格、渐变取色区加色相滑杆，或直接调用系统取色器。输出十六进制、RGB 或 OKLCH 等颜色值，常与文本输入、透明度滑杆组合；设计工具与主题配置中最常见。
+**What / 这是什么:** 色彩选择器让用户通过色板、渐变区域或输入颜色值来选定颜色。设置品牌色时，可以先用滑杆调整色相，再在渐变区域选取深浅，也可以直接输入已有的十六进制色值。
 
-**What (en):** A control for choosing a colour, taking the form of a swatch grid, a gradient canvas with hue sliders, or the OS picker. It outputs hex, RGB or OKLCH values and often pairs with a text field and an opacity slider. Most at home in design tools and theme settings.
+**What (en):** A color picker lets you choose a color visually or by value. For a brand color, adjust the hue and pick a shade, or enter a known hex code.
 
 **When to use:** 用户需要指定品牌色、主题色或标注色；预设色板足够覆盖需求；需要精确微调色相、饱和度与透明度
 
@@ -503,9 +503,9 @@
 - Type: components · Aliases: 命令搜索框 · 快捷搜索框 · 快速操作面板 · spotlight 搜索 · ctrl+k 搜索 · Mac 那种快捷搜索框 · cmd+k
 - [HTML](https://atlas.gongfpp.icu/components/command-palette/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/command-palette.json) · [Markdown](https://atlas.gongfpp.icu/components/command-palette.md)
 
-**What / 这是什么:** 用快捷键（⌘K / Ctrl+K）唤出的浮动搜索面板：输入即筛选命令、页面或内容， 键盘上下选择、回车执行。macOS Spotlight 把它带入大众视野， 现在是效率工具和开发者产品的标配。
+**What / 这是什么:** 命令面板把操作和页面入口集中在一个可搜索的列表里，输入关键词就能缩小范围。想找设置页时，输入“设置”即可筛出对应入口，也可以用上下方向键在候选项之间移动。
 
-**What (en):** A floating search panel summoned with ⌘K / Ctrl+K: type to filter commands, pages or content, navigate with arrow keys, execute with Enter. Popularized by macOS Spotlight; now standard in power-user products.
+**What (en):** A command palette filters actions and pages as you type. Search for Settings to narrow the list, or use the arrow keys to highlight a match.
 
 **When to use:** 功能多、层级深的产品（后台、开发工具、笔记软件）；目标用户是高频操作的高阶用户；想减少导航层级、直达任何地方
 
@@ -532,9 +532,9 @@
 - Type: components · Aliases: 日期选择器 · 日历选择 · 选日期控件 · 日历弹层 · 日期输入框 · 时间选择
 - [HTML](https://atlas.gongfpp.icu/components/date-picker/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/date-picker.json) · [Markdown](https://atlas.gongfpp.icu/components/date-picker.md)
 
-**What / 这是什么:** 用日历网格选择日期的复合控件，通常由输入框触发弹出，也常内嵌展示。 头部提供年月切换，网格按周排列日期并高亮今天与选中日； 范围形态用两个日期夹出区间。避免手输日期的格式错误。
+**What / 这是什么:** 日期选择器把日期按周排在日历中，让用户直接点选某一天或一段时间。选择日期范围时，先点开始日期再点结束日期，日历会标出两端之间的日期，方便核对选中了哪几天。
 
-**What (en):** A composite control picking dates on a calendar grid, usually popped from a trigger input but often shown inline. The header navigates months, the grid lays days out by week highlighting today and the selection; the range form bounds an interval with two dates. It avoids manual date-entry mistakes.
+**What (en):** A date picker lets you choose a day or a range on a calendar. Select the start and end dates to see which days fall within the highlighted range.
 
 **When to use:** 表单需要选择日期且格式易错（预订、报表）；需要直观查看日期所在星期与月份结构；选择区间（入住退房、活动起止）
 
@@ -617,9 +617,9 @@
 - Type: components · Aliases: 悬浮按钮 · 浮动按钮 · 悬浮球 · 右下角那个圆按钮 · FAB · floating action button
 - [HTML](https://atlas.gongfpp.icu/components/fab/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/fab.json) · [Markdown](https://atlas.gongfpp.icu/components/fab.md)
 
-**What / 这是什么:** 锚在视口角落、悬浮于内容之上的圆形按钮，承载当前页面唯一的主操作（新建、撰写、扫码）。 用阴影和位置宣告「我在所有内容之上」，比行内主按钮更醒目，但一屏只应有一个。点击后可展开 为带标签的扩展形态，或扇出一组快捷动作。
+**What / 这是什么:** 悬浮按钮浮在页面内容上方，通常放在屏幕角落，让用户随时找到当前页面最重要的操作。浏览文档列表时，点击加号可以展开新建草稿、扫描文档和导入文件等快捷操作。
 
-**What (en):** A circular button anchored to a corner of the viewport, floating above the content and carrying the one primary action of the current view (create, compose, scan). Shadow and placement declare "I sit above everything" — louder than an inline primary button, but there should be only one per screen. On click it may expand into a labeled bar or fan out into a set of quick actions.
+**What (en):** A floating action button keeps a primary action above page content. In a document list, a plus button can reveal shortcuts to draft, scan or import.
 
 **When to use:** 页面有唯一、高频、正向的主操作（新建、撰写）；底部拇指热区需要常驻入口；工具型界面需要比行内按钮更强的操作召唤
 
@@ -641,9 +641,9 @@
 - Type: components · Aliases: 拖文件进去上传 · 拖拽上传框 · 选文件的地方 · dropzone
 - [HTML](https://atlas.gongfpp.icu/components/file-upload/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/file-upload.json) · [Markdown](https://atlas.gongfpp.icu/components/file-upload.md)
 
-**What / 这是什么:** 用于选择文件、展示校验反馈并管理待处理文件列表的表单区域。常见形式为原生文件选择按钮或可拖放区域；拖拽必须有按钮选择作为替代。选择文件不代表已经上传，界面应清楚区分待上传、处理中、成功和失败，并说明允许的格式与大小。
+**What / 这是什么:** 文件上传区让用户拖入文件或从设备中选择文件，并在提交前核对文件列表。示例会检查文件格式和大小，允许移除选错的文件，页面只列出文件名和大小，不会上传文件。
 
-**What (en):** A form region for selecting files, checking constraints and managing a pending list. It may use a native picker or a drop zone, but drag-and-drop must have a picker alternative. Selection is not upload completion: distinguish pending, processing, success and failure, and explain accepted types and size limits.
+**What (en):** A file upload area accepts dropped files or opens a file chooser. This demo checks type and size and lists file names without uploading anything.
 
 **When to use:** 提交图片、附件、PDF 等用户文件。；多文件任务需要逐项查看和移除。
 
@@ -667,9 +667,9 @@
 - Type: components · Aliases: 筛选面板 · 过滤器 · 筛选器 · 过滤面板 · 条件筛选 · 侧边筛选 · 左边勾选条件的那种面板
 - [HTML](https://atlas.gongfpp.icu/components/filter-panel/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/filter-panel.json) · [Markdown](https://atlas.gongfpp.icu/components/filter-panel.md)
 
-**What / 这是什么:** 集中承载筛选条件的面板，常驻列表侧边或以抽屉、浮层唤起：复选组、单选、滑杆组合出当前查询。 与列表实时联动刷新结果数，并支持已选条件回显与一键清除。
+**What / 这是什么:** 筛选面板把多个条件放在一起，帮助用户从列表中找出符合要求的结果。选购家居用品时，同时选择灯具和金属就能缩小范围，查看匹配数量，清除全部条件后再浏览完整列表。
 
-**What (en):** A panel concentrating filter controls beside the list (or revealed in a drawer or popover): checkbox groups, radios and sliders compose the current query. It syncs with the list to refresh result counts, echoes selected conditions and offers clear-all.
+**What (en):** A filter panel narrows a list by combining criteria. Choose lighting and metal to see matches and their count, or clear all filters to start over.
 
 **When to use:** 电商、检索结果等多维度数据浏览；后台列表需要组合条件定位记录；需要展示各选项的结果数（facet count）
 
@@ -696,9 +696,9 @@
 - Type: components · Aliases: 输入框 · 文本输入框 · 文本框 · 输入栏 · 表单输入框 · 单行输入框
 - [HTML](https://atlas.gongfpp.icu/components/input/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/input.json) · [Markdown](https://atlas.gongfpp.icu/components/input.md)
 
-**What / 这是什么:** 用一条带边框的水平输入区收集单行文本，是表单的基本单元。 占位符提示期望格式，聚焦时高亮边框引导视线，校验失败时切换错误色 并附提示文案；可内嵌前后缀图标与清除按钮，受控管理输入值。
+**What / 这是什么:** 输入框用来收集单行文字，通常用标签说明填写内容，在格式有误时给出修改提示。填写工作邮箱时，如果提交的地址不完整，用户可以对照提示中的邮箱示例修改后再提交。
 
-**What (en):** A single-line bordered field for collecting text — the basic unit of every form. Placeholder hints the expected format, focus highlights the border to guide the eye, and failed validation switches to an error color with a hint. Prefix and suffix icons or a clear button can live inside, and the value is controlled state.
+**What (en):** A text input collects a single line of text. If you submit an incomplete work email address, an error message shows an example of the expected format.
 
 **When to use:** 收集用户名、邮箱、标题等单行短文本；表单校验需要即时反馈错误与格式提示；搜索等需要前后缀图标或清除按钮的场景
 
@@ -724,9 +724,9 @@
 - Type: components · Aliases: 图片灯箱 · 大图预览 · 图片放大预览 · 看大图 · lightbox
 - [HTML](https://atlas.gongfpp.icu/components/lightbox/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/lightbox.json) · [Markdown](https://atlas.gongfpp.icu/components/lightbox.md)
 
-**What / 这是什么:** 以压暗遮罩放大展示图片或视频的媒体浮层，原页面暂时失去交互。内容居中呈现，常配左右切换、缩放与关闭；它是媒体专用的模态框，与通用对话框的区别在于主体是可观赏的视觉内容而非表单或文案。
+**What / 这是什么:** 灯箱是在原页面上方放大展示图片或视频的浮层，周围的遮罩压暗背景，让视线集中在作品上。浏览相册时，点开缩略图就能查看大图，还可以用左右箭头切换同组照片。
 
-**What (en):** A media overlay that enlarges an image or video over a dimmed, temporarily inert page. The media is centered and usually paired with prev/next, zoom and close. It is a modal specialised for viewing rather than for forms or copy — that is what separates it from a generic dialog.
+**What (en):** A lightbox displays media over a dimmed page. Select a thumbnail to see a larger photo, then use the arrows to browse the rest of the gallery.
 
 **When to use:** 需要查看图片细节、原图或成组照片；视频需要脱离页面布局专注播放；缩略图点击后预期放大预览
 
@@ -752,9 +752,9 @@
 - Type: components · Aliases: 菜单 · 下拉菜单 · 右键菜单 · 上下文菜单 · 操作菜单 · 更多操作 · 三个点点出来的菜单
 - [HTML](https://atlas.gongfpp.icu/components/menu/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/menu.json) · [Markdown](https://atlas.gongfpp.icu/components/menu.md)
 
-**What / 这是什么:** 点击或右键触发的临时操作列表浮层：平铺或分组的命令项，选中即执行并关闭。 用于收纳非高频操作（更多、设置、删除），通常以「⋯」按钮或右键唤起。
+**What / 这是什么:** 菜单把针对当前对象的操作收进临时展开的列表，方便用户按需选择。点击文件旁的更多操作按钮，可以选择重命名、创建副本或移入归档，选择删除时还会出现确认提示。
 
-**What (en):** A temporary overlay listing actions, opened by click or right-click: flat or grouped command items that execute and close on selection. It houses infrequent actions (more, settings, delete), usually behind a "⋯" button or a context click.
+**What (en):** A menu lists actions for the current item. Open a file’s More actions menu to rename, duplicate or archive it, or choose Delete to see a confirmation.
 
 **When to use:** 收纳低频操作，避免界面堆满按钮；右键唤起的上下文操作（文件、画布元素）；顶部导航的站点栏目入口
 
@@ -810,9 +810,9 @@
 - Type: components · Aliases: 多选 · 多选下拉 · 可多选的选择框 · 多选框 · multi select
 - [HTML](https://atlas.gongfpp.icu/components/multi-select/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/multi-select.json) · [Markdown](https://atlas.gongfpp.icu/components/multi-select.md)
 
-**What / 这是什么:** 允许从一组选项中挑选多个值，并以标签形式回显已选集合的选择控件。与单选下拉不同，展开面板在选择后保持打开，已选项可逐个移除；适合标签、权限、筛选条件等需要累积多个值的表单场景。选项很多时应配合搜索。
+**What / 这是什么:** 多选框组允许用户从同一份列表中连续选择多个值，并把已选项显示为可移除的标签。为文章选择主题时，可以同时选中动效和排版，之后单独移除其中一个，保留其余选择。
 
-**What (en):** A control for picking several values from one option set, echoing the chosen ones as removable chips. Unlike a single select, the panel stays open after each pick and every chip can be removed on its own. Fits tags, permissions and filter facets; pair it with search when the set is large.
+**What (en):** A multi-select lets users pick several values from one list and shows them as removable tags. An author can drop Motion while keeping Typography.
 
 **When to use:** 需要一次提交多个值，如标签、权限、筛选条件；已选项需要随时可见并可单独删除；选项集合固定，且可能较多、需要搜索或分组
 
@@ -833,9 +833,9 @@
 - Type: components · Aliases: 导航栏 · 顶部菜单 · 页面最上面那一条 · header 导航 · 页头导航 · 汉堡菜单那条栏 · top bar
 - [HTML](https://atlas.gongfpp.icu/components/navbar/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/navbar.json) · [Markdown](https://atlas.gongfpp.icu/components/navbar.md)
 
-**What / 这是什么:** 固定在页面顶部的水平导航条：左侧品牌标识，中间主导航链接，右侧搜索、 入口按钮与用户头像。它是网站的"门面导航"，把最重要的三到七个入口压进 一条横向空间，移动端折叠为汉堡菜单。常配合 position: sticky 在滚动时保持可见。
+**What / 这是什么:** 顶部导航栏把网站的主要入口横向排在页面上方，常固定在顶部，方便用户切换栏目。浏览产品网站时，可以在产品、资源和定价之间切换，窄屏下则能展开菜单查看这些入口。
 
-**What (en):** A horizontal navigation bar pinned to the top of the page: brand on the left, primary links in the middle, search, actions and avatar on the right. It is the front door of a site — the 3–7 most important destinations compressed into one strip, folding into a hamburger menu on mobile. Usually kept visible with position: sticky.
+**What (en):** A navigation bar groups key destinations at the top of a site. Switch between Product, Resources and Pricing or expand the menu on small screens.
 
 **When to use:** 入口少而扁平的官网、产品站、文档站；品牌与全局动作需要常驻首屏；页面结构上下流动、适合顶部横向空间
 
@@ -861,9 +861,9 @@
 - Type: components · Aliases: 分页器 · 翻页 · 页码 · 上一页下一页 · 页码条 · pager
 - [HTML](https://atlas.gongfpp.icu/components/pagination/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/pagination.json) · [Markdown](https://atlas.gongfpp.icu/components/pagination.md)
 
-**What / 这是什么:** 用带页码的控件把长结果集切分为离散页面：用户显式点击页码或上一页 / 下一页 按钮取回对应片段，当前位置永远可知、可分享、可回退。与无限滚动的"失控 漂移"相对，它是数据浏览中最可控的方式，也是搜索结果与后台表格的默认选择。
+**What / 这是什么:** 分页把长列表分成有编号的页面，用当前页码标明用户正在浏览哪一段内容。查找搜索结果时，可以用上一页和下一页顺序浏览，也可以直接点选页码，回到之前看过的那一页。
 
-**What (en):** A page-numbered control that slices long result sets into discrete pages: users explicitly click a page number or prev / next to fetch that slice, so the current position is always known, shareable and reversible. The controlled counterpart to infinite scrolling's endless drift — the default for search results and admin tables.
+**What (en):** Pagination divides a long list into numbered pages and marks the current one. In search results, use Next to browse or pick a page number to revisit it.
 
 **When to use:** 结果集有序、用户需要定位与回溯；需要可分享的页码 URL（搜索、后台表格）；需要跳到末页或精确页码
 
@@ -975,9 +975,9 @@
 - Type: components · Aliases: 点星星评分 · 五颗星评价 · 满意度打分 · star rating
 - [HTML](https://atlas.gongfpp.icu/components/rating/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/rating.json) · [Markdown](https://atlas.gongfpp.icu/components/rating.md)
 
-**What / 这是什么:** 用有限等级收集主观评价的输入组件，常见形式是星级或带文字的满意度选项。悬停表示候选分值，点击或键盘选择才提交当前值。应提供每一档的文字含义，区分尚未评分与最低分；只读平均分则应明确标注统计数量，避免让用户误以为可以操作。
+**What / 这是什么:** 评分让用户从有限的等级中选择一档来表达满意程度，每一档都可以配上文字说明。评价使用体验时，悬停在星星上可以预览对应的评价，点选星级后再提交这次反馈。
 
-**What (en):** An input for a bounded subjective score, often represented by stars or labeled satisfaction levels. Hover previews a value; pointer or keyboard selection commits it. Give each level a text meaning, distinguish no rating from the lowest score, and label read-only averages and their sample counts clearly.
+**What (en):** A rating control lets you choose a level of satisfaction. Hover over a star to preview its label, then select a score before submitting feedback.
 
 **When to use:** 收集一次服务或产品体验的满意度。；有明确等级定义的轻量反馈。
 
@@ -1001,9 +1001,9 @@
 - Type: components · Aliases: 分段选择 · 几个按钮连在一起 · 周月年切换 · segmented buttons
 - [HTML](https://atlas.gongfpp.icu/components/segmented-control/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/segmented-control.json) · [Markdown](https://atlas.gongfpp.icu/components/segmented-control.md)
 
-**What / 这是什么:** 将少量互斥选项并排放在同一个容器中的选择控件。选中状态通过底色、文字和边界同时表达，切换后立即更新当前视图或设置。它适合时间范围、显示方式等轻量选择；选项应简短、稳定且始终可见。与标签页不同，它通常修改同一内容的呈现方式，而不是进入另一组内容。
+**What / 这是什么:** 分段控制器把少量互斥选项并排放在一起，选中一项就更新当前内容的呈现方式。查看任务统计时，可按周、月、年切换同一张图的统计周期，标签页则常用来切换不同的内容面板。
 
-**What (en):** A compact group of mutually exclusive choices with an immediately visible selection. Use it to change a time range or display mode within the same view. Keep labels short and all choices visible. Unlike tabs, it usually changes how the current content is presented rather than moving between separate panels.
+**What (en):** A segmented control groups a few visible choices and applies one at a time. Switch between week, month and year to change the range of a task chart.
 
 **When to use:** 在统计图中选择周、月、年。；在同一内容中切换显示密度或排序方式。
 
@@ -1055,9 +1055,9 @@
 - Type: components · Aliases: 左侧菜单 · 侧栏 · 左边菜单 · 导航侧栏 · 固定菜单 · 网页左边固定菜单 · 侧边导航
 - [HTML](https://atlas.gongfpp.icu/components/sidebar/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/sidebar.json) · [Markdown](https://atlas.gongfpp.icu/components/sidebar.md)
 
-**What / 这是什么:** 固定在页面一侧（通常左侧）的垂直导航区，承载产品的主要层级入口。 后台管理系统的事实标准：顶部放品牌与全局搜索，侧边栏放模块树，内容区专注任务。
+**What / 这是什么:** 侧边栏沿页面一侧纵向排列导航入口，适合把后台中的多个模块按用途分组。用户可以在概览组中选中分析报表，也可以折叠侧边栏，给右侧正在查看的内容留出更多空间。
 
-**What (en):** A vertical navigation area pinned to one side of the page (usually the left), carrying the primary hierarchy of a product. The de facto standard of admin systems: brand and global search on top, module tree in the sidebar, content focused on the task.
+**What (en):** A sidebar groups navigation links vertically beside the main content. In a dashboard, select a report or collapse the sidebar to make room for the view.
 
 **When to use:** 层级较多的后台、文档站、管理面板；导航项需要常驻可见、随时切换；桌面端为主的宽屏布局
 
@@ -1083,9 +1083,9 @@
 - Type: components · Aliases: 滑块 · 滑动条 · 拖动条 · 调节杆 · 滑杆 · range 滑块
 - [HTML](https://atlas.gongfpp.icu/components/slider/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/slider.json) · [Markdown](https://atlas.gongfpp.icu/components/slider.md)
 
-**What / 这是什么:** 用轨道上可拖动的手柄在连续区间内取值，拖动时数值与已填充轨道实时跟随。 适合调音量、亮度、价格区间等量级选择，比输入框更直观； 可带刻度标记、步进与双端区间形态。
+**What / 这是什么:** 滑块让用户沿轨道拖动手柄来调整数值，手柄的位置和已填充的轨道同时表示当前大小。调节音量时，可以一边拖动一边查看音量数值，无需先想好具体数字再用键盘输入。
 
-**What (en):** A draggable handle on a track picks a value from a continuous range, with the number and filled track following in real time. Ideal for magnitudes like volume, brightness or price ranges — more intuitive than a text box; supports tick marks, steps and a dual-handle range form.
+**What (en):** A slider adjusts a value as you drag a thumb along a track. For volume, you can watch the value change instead of typing a number in advance.
 
 **When to use:** 在连续区间内选量级（音量、透明度、预算）；精确数值不重要，相对大小即可；双端选择价格区间等范围场景
 
@@ -1111,9 +1111,9 @@
 - Type: components · Aliases: 分裂按钮 · 组合按钮 · 带下拉的按钮 · 主副按钮 · split button
 - [HTML](https://atlas.gongfpp.icu/components/split-button/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/split-button.json) · [Markdown](https://atlas.gongfpp.icu/components/split-button.md)
 
-**What / 这是什么:** 由主操作区与附属箭头组成的复合按钮：主区直接执行默认动作，箭头展开同组的备选菜单。比「按钮加独立下拉」少一次定位，比整键打开菜单的下拉按钮更快命中高频操作，常用于保存、发送、新建等带变体的动作。
+**What / 这是什么:** 分体按钮把常用操作和备选菜单放在相邻的两个点击区域，点击主区就能直接执行默认操作。编辑文档时，点保存即可保留修改，点旁边的箭头还能选择保存并发布或存为模板。
 
-**What (en):** A two-part button whose main area runs the default action while an attached arrow opens a menu of related ones. It saves a targeting step compared with a separate button and menu, and hits the frequent action faster than a dropdown whose whole face opens a list. Common for save, send and new-with-variants.
+**What (en):** A split button pairs a default action with an arrow for alternatives. Click Save directly or open the menu to save and publish or save as a template.
 
 **When to use:** 存在一个高频默认动作，外加若干同组变体；希望默认动作一次点击即可执行；工具栏或表单操作区空间紧凑
 
@@ -1139,9 +1139,9 @@
 - Type: components · Aliases: 分步表单 · 第几步那个进度 · 步骤指示器 · wizard steps
 - [HTML](https://atlas.gongfpp.icu/components/stepper/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/stepper.json) · [Markdown](https://atlas.gongfpp.icu/components/stepper.md)
 
-**What / 这是什么:** 用有序节点展示任务的阶段、当前位置和已完成步骤的进度组件。它通常与分步表单配合，把较长任务拆成易理解的阶段。步骤条负责说明进度，下一步和上一步负责推进流程；进入下一步前应校验当前输入，返回时应保留已经填写的信息。
+**What / 这是什么:** 步骤条用一组有序节点标出流程中的已完成步骤、当前步骤和剩余步骤，帮助用户估计还有多少工作。创建工作区时，步骤条显示进度，用户通过上一步和下一步按钮在各阶段之间移动。
 
-**What (en):** An ordered progress indicator that explains the stages of a task, the current step and completed work. Pair it with a multi-step form to make a long task easier to understand. Validate before advancing, preserve values when going back, and keep progress indication distinct from the controls that move the flow forward.
+**What (en):** A stepper shows completed, current and upcoming stages of a task. During workspace setup, it tracks progress while Back and Next move between stages.
 
 **When to use:** 注册、配置、结账等有明确顺序的任务。；用户需要了解剩余工作量的多步操作。
 
@@ -1193,9 +1193,9 @@
 - Type: components · Aliases: 表格 · 数据表格 · 数据列表 · 二维表 · 可排序表格 · 后台数据列表 · 订单列表那种表
 - [HTML](https://atlas.gongfpp.icu/components/table/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/table.json) · [Markdown](https://atlas.gongfpp.icu/components/table.md)
 
-**What / 这是什么:** 用行与列精确对齐数据的二维表格：一行一条记录、一列一个字段，适合逐列比较、排序与大容量数据浏览。 行可悬停高亮、点击选中，列头通常带排序控制。
+**What / 这是什么:** 表格把每条记录排成一行，把同类字段对齐成列，方便用户比较不同记录的数值。查看订单时，点击金额列的表头可以切换升序和降序，再选中一行核对客户和订单状态。
 
-**What (en):** A two-dimensional grid aligning data in rows and columns — one record per row, one field per column — built for column-by-column comparison, sorting and high-volume browsing. Rows highlight on hover and support selection; column headers usually carry sort controls.
+**What (en):** A table aligns records in rows and fields in columns. Click the Amount header to sort orders by value, then select a row to check the customer and status.
 
 **When to use:** 字段多、需要逐列比较的数据；后台管理列表（订单、用户、日志）；需要排序、筛选、批量操作的密集数据
 
@@ -1250,9 +1250,9 @@
 - Type: components · Aliases: 标签输入 · 标签框 · 打标签的输入框 · chips 输入 · token input · tag box
 - [HTML](https://atlas.gongfpp.icu/components/tag-input/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/tag-input.json) · [Markdown](https://atlas.gongfpp.icu/components/tag-input.md)
 
-**What / 这是什么:** 在文本框里回车或输入分隔符，就把当前内容固化成一枚可删除的标签（chip），标签在框内横向排列， 输入光标始终停在末尾。兼顾「自由输入」与「逐项管理」，常用于收件人、话题标签、文件名与 过滤条件。Backspace 删最后一枚，点 × 删指定项。
+**What / 这是什么:** 标签输入让用户在同一个输入框中逐项添加和移除独立的值。填写话题时，输入一个词后按回车或逗号就能生成一枚标签，点标签上的叉号可以单独移除它，保留其他话题。
 
-**What (en):** Pressing Enter or typing a separator turns the current text into a removable chip; chips line up inside the field while the caret stays at the end. It mixes free typing with per-item management — common for recipients, hashtags, file names and filter terms. Backspace removes the last chip, the × removes a specific one.
+**What (en):** A tag input turns typed values into separate tags. Press Enter or type a comma to add a topic, then use its remove button to drop just that topic.
 
 **When to use:** 多值输入且每项可单独删除（收件人、标签、过滤词）；选项集合开放，允许用户创造新值；需要在输入过程中一眼看清「已经选了什么」
 
@@ -1274,9 +1274,9 @@
 - Type: components · Aliases: 多行输入框 · 文本域 · 大输入框 · 留言框 · 备注框 · 富文本输入区
 - [HTML](https://atlas.gongfpp.icu/components/textarea/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/textarea.json) · [Markdown](https://atlas.gongfpp.icu/components/textarea.md)
 
-**What / 这是什么:** 用一块可多行增长的输入区收集长文本，如简介、备注、留言与反馈。 支持手动或自动增高，常配字数统计与提交按钮；超出上限时计数变红提醒， 内容换行显示而非溢出截断。
+**What / 这是什么:** 多行输入框让用户在同一块区域里分行填写较长的文字，适合撰写留言或产品反馈。内容增加时，输入框可以随行数自动增高，也可以保持固定高度，让用户在框内滚动查看。
 
-**What (en):** A growing multi-line field for long text — bios, notes, messages and feedback. It grows manually or automatically, usually paired with a counter and submit button; the count turns red past the limit and content wraps instead of clipping.
+**What (en):** A text area accepts multiple lines of text for comments or feedback. It can grow as you type or stay at a fixed height and scroll within the field.
 
 **When to use:** 收集简介、备注、留言等多段落长文本；用户需要换行组织内容结构；字数有限制，需要实时统计反馈
 
@@ -1302,9 +1302,9 @@
 - Type: components · Aliases: 按时间排的记录 · 活动时间轴 · 事件进展记录 · activity timeline
 - [HTML](https://atlas.gongfpp.icu/components/timeline/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/timeline.json) · [Markdown](https://atlas.gongfpp.icu/components/timeline.md)
 
-**What / 这是什么:** 沿时间顺序组织事件的展示组件，通过时间、节点和内容说明事件之间的先后关系。它适合展示活动日志、项目进展或订单状态。时间线呈现已经发生或计划发生的事件，而步骤条强调需要用户完成的任务阶段；当事件可展开时，应保留事件标题和时间，避免用户失去位置。
+**What / 这是什么:** 时间线按时间顺序排列事件，用时间和节点展示事情的先后经过。回顾设计项目时，可以从需求对齐一路看到原型评审，展开某个节点查看详情，也可以反转顺序先看最近的进展。
 
-**What (en):** A display that orders events by time, using timestamps, markers and content to explain sequence. It works for activity logs, project journals or order history. Unlike a stepper, which emphasizes task stages to complete, a timeline tells an event story. Keep titles and times visible when details expand.
+**What (en):** A timeline arranges events in time order. Review a design project from initial goals to prototype review, expand an event or show the latest update first.
 
 **When to use:** 项目事件、订单流转和操作记录。；需要理解先后关系的叙事内容。
 
@@ -1357,9 +1357,9 @@
 - Type: components · Aliases: 工具条 · 工具栏 · 操作栏 · 快捷操作那一排 · toolbar · tool bar
 - [HTML](https://atlas.gongfpp.icu/components/toolbar/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/toolbar.json) · [Markdown](https://atlas.gongfpp.icu/components/toolbar.md)
 
-**What / 这是什么:** 把作用于当前视图或选中项的操作按钮压成一条横向（偶尔纵向）控件带，按功能分组并用分隔线 划分。工具条管「动作」，菜单管「选项」，站点导航管「去哪」。典型如编辑器的加粗 / 斜体排版条、 图片查看器的旋转下载条、列表页的批量操作条。
+**What / 这是什么:** 工具条把作用于当前内容的常用操作并排放在一起，方便用户连续使用。编辑文字时，可以用工具条设置加粗、斜体和对齐方式，也可以在选中文字后才显示相关的排版操作。
 
-**What (en):** A strip of controls that act on the current view or selection, grouped by function and split by separators. A toolbar runs actions; a menu lists options; site navigation says where to go. Think of an editor's bold/italic bar, an image viewer's rotate/download bar, or a list page's bulk-action bar.
+**What (en):** A toolbar groups common actions for the current content. Text editors can keep formatting buttons in view or show them when you select text.
 
 **When to use:** 对当前视图或选中项有一组高频动作（格式化、批量操作）；动作需要常驻可见、一次点击即达；图标足以表达含义，可省略文字标签
 
@@ -1410,9 +1410,9 @@
 - Type: components · Aliases: 树形列表 · 文件树 · 目录树 · 树结构 · tree
 - [HTML](https://atlas.gongfpp.icu/components/tree-view/) · [JSON](https://atlas.gongfpp.icu/api/concept/components/tree-view.json) · [Markdown](https://atlas.gongfpp.icu/components/tree-view.md)
 
-**What / 这是什么:** 以嵌套分支展示层级结构的可展开列表，每层节点可折叠或展开，子节点缩进排布于父节点之下。适合文件目录、组织架构、分类体系等天然成树的数据；节点可单选或多选，展开状态与选中状态相互独立。
+**What / 这是什么:** 树形控件用缩进表示上下级关系，展开一个分支就能看到它下面的项目。浏览文件目录时，可以展开文件夹查找子项，也可以单独选中某个节点，展开分支和选中节点互不影响。
 
-**What (en):** An expandable list that shows hierarchy as nested branches: each node folds or opens and its children indent underneath. Fits file directories, org charts and taxonomies. Nodes may be single- or multi-select, and expanded state stays independent of selection.
+**What (en):** A tree view indents child items beneath their parents. In a file tree, expanding a folder reveals its contents without changing the selection.
 
 **When to use:** 数据天然分层，如目录、组织架构、分类树；需要折叠分支以管理大量同级节点；层级关系本身是信息的一部分
 
@@ -1952,9 +1952,9 @@
 - Type: motion · Aliases: 撒花 · 彩带动画 · 庆祝特效 · 五彩纸屑 · 撒花庆祝
 - [HTML](https://atlas.gongfpp.icu/motion/confetti/) · [JSON](https://atlas.gongfpp.icu/api/concept/motion/confetti.json) · [Markdown](https://atlas.gongfpp.icu/motion/confetti.md)
 
-**What / 这是什么:** 完成关键动作后从一点爆出彩色纸屑飘落，用一次性高能量庆祝"做成了"。 只在里程碑出现：提交成功、任务完成、订阅达成—— 正因为稀有，才有庆祝的分量。
+**What / 这是什么:** 撒花彩带在关键任务完成时让彩色纸屑从一点散开再飘落，用短暂的庆祝动作告诉用户目标已经达成。它适合出现在完成整组挑战的那一刻，日常每次勾选小任务都播放容易分散注意力。
 
-**What (en):** On completing a key action, a burst of coloured pieces erupts and falls — a one-shot, high-energy celebration. It belongs only to milestones: submission success, task done, subscription reached. Rarity is what gives it weight.
+**What (en):** Confetti marks a milestone with a burst of colored pieces that drift down. Save it for finishing a challenge so routine clicks stay quiet.
 
 **When to use:** 里程碑完成（首次发布、支付成功、目标达成）；空状态被首次打破、成就解锁；品牌调性允许庆祝的 C 端产品
 
@@ -2008,9 +2008,9 @@
 - Type: motion · Aliases: 弹性回跳 · 果冻效果 · 回弹动画 · 弹簧动效 · Q弹效果
 - [HTML](https://atlas.gongfpp.icu/motion/elastic-bounce/) · [JSON](https://atlas.gongfpp.icu/api/concept/motion/elastic-bounce.json) · [Markdown](https://atlas.gongfpp.icu/motion/elastic-bounce.md)
 
-**What / 这是什么:** 元素到位后不是稳稳停住，而是带一两次越过后回弹的振荡， 像有弹性地"Q 一下"。 给界面注入物理感和俏皮感， 常用于成功状态、奖励时刻或品牌化入场。
+**What / 这是什么:** 弹性回跳让元素短暂越过目标位置或尺寸，再回到最终状态，形成轻快的弹跳感。任务提交成功时，完成标记可以先放大再缩回原来的大小，吸引用户注意刚刚发生的状态变化。
 
-**What (en):** The element overshoots its resting point and oscillates once or twice before settling — a springy "boing". It injects physics and playfulness, best saved for success states, reward moments and branded entrances.
+**What (en):** An elastic bounce briefly overshoots a target before settling back. After a task succeeds, a checkmark can grow past its final size and shrink back.
 
 **When to use:** 成功、奖励、升级等正向关键时刻；品牌调性活泼，需要记忆点；拖拽松手后的回弹落位
 
@@ -2119,9 +2119,9 @@
 - Type: motion · Aliases: 磁吸按钮 · 磁性按钮 · 按钮被鼠标吸过去 · 鼠标靠近按钮偏移 · magnetic effect · 磁力吸附
 - [HTML](https://atlas.gongfpp.icu/motion/magnetic-button/) · [JSON](https://atlas.gongfpp.icu/api/concept/motion/magnetic-button.json) · [Markdown](https://atlas.gongfpp.icu/motion/magnetic-button.md)
 
-**What / 这是什么:** 鼠标靠近按钮时，按钮像被磁铁吸住一样朝光标方向偏移一小段距离， 离开后弹性归位。偏移量按光标与按钮中心的距离计算，通常限制在 8～20px。 一种高"手感"的桌面端彩蛋交互，常出现在作品集与创意官网。
+**What / 这是什么:** 磁吸按钮会在鼠标靠近时朝指针方向移动一小段距离，指针离开后再回到原位。作品集首页可以用这种效果突出联系按钮，和普通悬停变色相比，按钮移动的方向会随鼠标位置变化。
 
-**What (en):** As the cursor approaches, the button is pulled toward it like iron to a magnet, then springs home on leave. The offset is computed from cursor-to-center distance and usually clamped to 8–20px. A tactile desktop flourish common on portfolios and creative sites.
+**What (en):** A magnetic button shifts toward a nearby pointer and returns when it leaves. On a portfolio, the contact button can follow the cursor within a small area.
 
 **When to use:** 落地页的 CTA、导航图标等少量关键按钮；创意类 / 作品集网站的品牌调性；桌面端为主、留白充足的布局
 
@@ -2174,9 +2174,9 @@
 - Type: motion · Aliases: 图标变形 · 汉堡变叉 · 图标切换动画 · 菜单变关闭 · 图标过渡
 - [HTML](https://atlas.gongfpp.icu/motion/morphing-icon/) · [JSON](https://atlas.gongfpp.icu/api/concept/motion/morphing-icon.json) · [Markdown](https://atlas.gongfpp.icu/motion/morphing-icon.md)
 
-**What / 这是什么:** 一个图标在两种状态间平滑变形，而不是替换—— 最经典是汉堡三横变关闭叉。 用同一组线条的旋转、位移与透明度组合完成， 传达"同一个控件换了状态"。
+**What / 这是什么:** 图标变形让同一组线条平滑地变成另一个符号，提示用户这个控件的状态和用途已经改变。打开导航菜单时，三条横线可以转成关闭用的叉号，再次点击时又在原位变回三条横线。
 
-**What (en):** One icon smoothly morphs between two states instead of being swapped — classically the hamburger turning into a close X. Built from the same strokes rotating, translating and fading, it says "same control, new state".
+**What (en):** Icon morphing reshapes one symbol into another to show a change of state. A menu icon turns into an X when opened and back into three lines when closed.
 
 **When to use:** 汉堡菜单 ↔ 关闭、播放 ↔ 暂停等成对状态；同一位置的切换型图标按钮；需要强调"状态变了"而空间不变
 
@@ -2229,9 +2229,9 @@
 - Type: motion · Aliases: 页面转场 · 切换动画 · 页面跳转动画 · 转场效果 · 路由过渡 · page switch animation
 - [HTML](https://atlas.gongfpp.icu/motion/page-transition/) · [JSON](https://atlas.gongfpp.icu/api/concept/motion/page-transition.json) · [Markdown](https://atlas.gongfpp.icu/motion/page-transition.md)
 
-**What / 这是什么:** 页面之间切换时，旧页面滑出或淡出、新页面滑入或淡入，让路由跳转 从"硬切"变成一段 200～400ms 的连续运动。方向应与信息层级一致： 进入下级页面向左推入，返回时向右退出，帮助用户建立空间心智模型。
+**What / 这是什么:** 页面切换过渡用滑动或淡入淡出衔接前后两个页面，帮助用户看清跳转方向。点开文章时，详情页从右侧滑入，返回列表时再向右退场，用户可以从运动方向判断自己回到了上一级。
 
-**What (en):** When navigating, the outgoing page slides or fades away while the incoming one arrives — turning a hard cut into 200–400ms of continuous motion. Direction should mirror hierarchy: pushing left to go deeper, exiting right to go back, building a spatial mental model.
+**What (en):** Page transitions connect two screens with motion that signals navigation direction. An article slides in from the right and slides back out on return.
 
 **When to use:** SPA 路由切换、分步向导、tab 式页面流；需要表达页面间父子层级关系；原生 App 风格的 Web 产品调性
 
@@ -2425,9 +2425,9 @@
 - Type: motion · Aliases: 弹簧动画 · 弹簧效果 · 弹一下 · 物理动画 · 回弹落位 · spring animation · spring physics · springy motion
 - [HTML](https://atlas.gongfpp.icu/motion/spring-animation/) · [JSON](https://atlas.gongfpp.icu/api/concept/motion/spring-animation.json) · [Markdown](https://atlas.gongfpp.icu/motion/spring-animation.md)
 
-**What / 这是什么:** 用弹簧物理（刚度、阻尼）驱动的运动：可冲过终点再回落稳定，也可临界阻尼稳稳停住。比固定缓动更有质量感与连续性，适合拖拽落位、开关拨动与强调出现。过冲幅度需克制，避免失控感。
+**What / 这是什么:** 弹簧动画模拟物体受弹力和阻尼作用靠近目标的过程，既可以越过终点再回落，也可以平稳停下。示例用缓动曲线模拟不同手感，沿同一条轨道就能比较小球到达终点时的差别。
 
-**What (en):** Motion driven by spring physics (stiffness, damping): it may overshoot and settle, or stop dead at critical damping. Compared with fixed easing it carries mass and continuity — good for drag snap-into-place, switch throws and emphatic entrances. Keep overshoot modest or it reads as broken.
+**What (en):** Spring animation models how tension and damping guide motion toward a target. The demo uses easing curves to compare overshoot with a smooth stop.
 
 **When to use:** 拖拽松手、开关拨动等需要"落位感"的时刻；界面要表达质量、惯性与连续物理；强调出现或共享元素归位
 
@@ -3936,9 +3936,9 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 - Type: styles · Aliases: 极光渐变 · 极光风格 · 渐变光斑背景 · 流动光晕设计 · 那种绿紫渐变的模糊背景 · 大面积渐变光效 · Aurora Background · Mesh Gradient
 - [HTML](https://atlas.gongfpp.icu/styles/aurora/) · [JSON](https://atlas.gongfpp.icu/api/concept/styles/aurora.json) · [Markdown](https://atlas.gongfpp.icu/styles/aurora.md)
 
-**What / 这是什么:** 用大面积流动渐变光斑营造氛围的视觉语言：青绿 紫 蓝 多色模糊色块在背景 中缓慢漂移融合，前景内容保持极简克制。色彩是主角——像极光一样柔和 跨 色相 渐次过渡，界面因此获得呼吸感与情绪温度。
+**What / 这是什么:** 极光渐变把多种颜色的柔和光斑叠在背景里，让色彩像夜空中的极光一样自然交融。用在首页首屏时，可以让光斑缓慢漂移，标题和按钮保持静止，方便访客阅读和操作。
 
-**What (en):** An atmosphere built from large flowing gradient blooms: teal, violet and blue blurred blobs drift and merge across the background while the foreground stays minimal. Color is the protagonist — soft, cross-hue, aurora-like transitions that give the interface breath and warmth.
+**What (en):** Aurora gradients blend soft pools of color across a background. On a landing page, let the colors drift while the headline and button stay still.
 
 **When to use:** 落地页 首屏 品牌页，需要第一眼氛围与情绪；AI 创意工具类产品，渐变已成为其品类视觉符号；极简前景 + 需要一点温度的深浅色界面
 
@@ -4061,9 +4061,9 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 - Type: styles · Aliases: 企业孟菲斯 · 大厂插画风 · 蓝色小人插画 · 长手长脚扁平小人 · 科技公司插画风 · Alegria · Big Tech illustration · flat blob people
 - [HTML](https://atlas.gongfpp.icu/styles/corporate-memphis/) · [JSON](https://atlas.gongfpp.icu/api/concept/styles/corporate-memphis.json) · [Markdown](https://atlas.gongfpp.icu/styles/corporate-memphis.md)
 
-**What / 这是什么:** 用扁平抽象人形与受限纯色表示「友好大厂」的插画视觉语言：小头长肢、无面部细节、 紫黄桃等有限色板，圆润色块构图。生产成本低、人人可画，也因此高度同质。
+**What / 这是什么:** 企业孟菲斯用小脑袋、长手脚的扁平人物和少量纯色，表现轻松友好的工作与生活场景。和常用几何纹样做装饰的孟菲斯风格相比，它更常用人物的姿势来讲故事。
 
-**What (en):** Flat abstract human figures and a limited solid palette as the friendly big-tech illustration look: small heads, exaggerated limbs, no facial detail, purple-yellow-peach blocks in rounded compositions. Cheap to mass-produce — and therefore highly homogenous.
+**What (en):** Corporate Memphis uses flat figures with tiny heads and long limbs. A waving figure can welcome new users where a geometric pattern would just decorate.
 
 **When to use:** SaaS、工具类产品的空状态、引导页、营销插画，需要无攻击性的友好感；多人多地协作维护插画系统，要求画风可复制；要传达包容、协作、普惠的抽象价值观
 
@@ -4186,9 +4186,9 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 - Type: styles · Aliases: 手绘风 · 涂鸦风格 · 手绘描边 · 歪歪扭扭的线 · 纸感手写界面 · hand-drawn UI · doodle UI · sketchy UI
 - [HTML](https://atlas.gongfpp.icu/styles/hand-drawn/) · [JSON](https://atlas.gongfpp.icu/api/concept/styles/hand-drawn.json) · [Markdown](https://atlas.gongfpp.icu/styles/hand-drawn.md)
 
-**What / 这是什么:** 用抖动线条、歪斜描边、纸张纹理和马克笔高亮表示「人手画的」的界面视觉语言。 圆故意画不圆，边框带手感抖动，图标像随手勾的。以人的温度对抗机器级完美。
+**What / 这是什么:** 手绘涂鸦用略微歪斜的线条、不规则的边框和纸张纹理，让界面看起来像随手画下的笔记。制作活动邀请页时，可以用马克笔色块标出日期，再用手绘线条圈出报名入口。
 
-**What (en):** Wobbly strokes, skewed borders, paper texture and marker highlights as a human-made interface look. Circles stay imperfect, outlines tremble, icons read as quick sketches. Human warmth against machine-perfect UI.
+**What (en):** Hand-drawn design uses uneven outlines and paper textures to mimic a sketch. On an invitation, a marker stroke can draw attention to the date.
 
 **When to use:** 独立创作者、手作品牌、教育类产品，需要亲和与在场感；空状态、引导气泡、彩蛋等轻量场景，涂鸦当调味；想打破 AI 生成界面的过度光滑与同质
 
@@ -4343,9 +4343,9 @@ Explore 打开晚宴意向表，填写称呼、日期、人数并保存对应结
 - Type: styles · Aliases: 自然系设计 · 植物感网页 · 大地色风格 · organic design
 - [HTML](https://atlas.gongfpp.icu/styles/organic/) · [JSON](https://atlas.gongfpp.icu/api/concept/styles/organic.json) · [Markdown](https://atlas.gongfpp.icu/styles/organic.md)
 
-**What / 这是什么:** 以自然形态、温暖材质和低饱和大地色建立亲近感的视觉语言。页面通过不规则曲线、圆润容器和宽松留白形成舒展节奏，文字与按钮仍保持明确边界。适合生活方式与可持续主题；自然装饰应衬托内容，而不能牺牲可读性、信息层级或操作效率。
+**What / 这是什么:** 有机自然风格用柔和的大地色、不规则曲线和宽松的留白，让界面呈现自然的形态与节奏。展示家居器物时，可以用圆润的轮廓衬托产品，同时为名称和操作按钮留出清晰的位置。
 
-**What (en):** A visual language of natural shapes, warm materials and muted earth tones. Soft contours and generous spacing create an unhurried rhythm while text and controls keep clear boundaries. It suits lifestyle and sustainability themes, provided organic decoration supports content without weakening readability or interaction.
+**What (en):** Organic design pairs earthy colors with flowing curves and generous space. In a homeware catalog, rounded shapes can frame products without hiding labels.
 
 **When to use:** 家居、生活方式、园艺与手工艺品牌。；需要温暖、舒适、安静气质的内容展示。
 
@@ -4404,9 +4404,9 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 - Type: styles · Aliases: 复古未来主义 · 复古未来风 · 太空时代风 · 原子时代设计 · 七八十年代科幻风 · 落日灰壳那种怀旧科技 · Atompunk · Raygun Gothic
 - [HTML](https://atlas.gongfpp.icu/styles/retro-futurism/) · [JSON](https://atlas.gongfpp.icu/api/concept/styles/retro-futurism.json) · [Markdown](https://atlas.gongfpp.icu/styles/retro-futurism.md)
 
-**What / 这是什么:** "过去的人想象中的未来"的视觉语言：奶油橙棕的暖色底、粗圆角机身、轨道线 与星球贴纸、像素化屏幕与 CRT 荧光，乐观却已过时的科技感。它把登机舱 仪表盘、老式家电与太空竞赛海报揉成一种温暖的怀旧未来。
+**What / 这是什么:** 复古未来主义借用过去的人对未来的想象，把太空时代的轨道线和老式设备的圆角外壳带进界面。设计音乐播放器时，可以用奶油色面板和橙色按键，营造老式科幻电影里的仪表盘质感。
 
-**What (en):** The future as imagined by the past: cream-orange-brown warm palettes, chunky rounded casings, orbit lines and planet decals, pixel screens and CRT phosphor — optimistic tech that has aged. Space-age dashboards, vintage appliances and space-race posters fold into one warm nostalgic future.
+**What (en):** Retrofuturism shows the future as imagined in the past. A cream panel, orange controls and orbital lines can turn a music player into a space-age console.
 
 **When to use:** 游戏 音乐 与怀旧科技主题的品牌叙事；需要温暖乐观的未来感，拒绝冰冷的赛博叙事；概念产品 活动页，"过去的明天"是故事本身
 
@@ -4429,9 +4429,9 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 - Type: styles · Aliases: 老网页 · 早期互联网 · 个人主页风格 · Web 1.0 · old-school web · retro website
 - [HTML](https://atlas.gongfpp.icu/styles/retro-web/) · [JSON](https://atlas.gongfpp.icu/api/concept/styles/retro-web.json) · [Markdown](https://atlas.gongfpp.icu/styles/retro-web.md)
 
-**What / 这是什么:** 借用早期个人网站与桌面浏览器的视觉语言：灰色凹凸边框、衬线文字、蓝色下划线链接、侧栏目录和访客计数器。它表达的是手工制作网页的亲切感；不等同于像素艺术，也不需要牺牲今天的键盘操作、响应式布局和阅读体验。
+**What / 这是什么:** 复古互联网风格用蓝色下划线链接、灰色立体边框和侧栏目录，重现早期个人网站的样子。制作个人主页时，访客可以沿目录找到项目和留言簿，即使不用像素画也能认出这种风格。
 
-**What (en):** A visual language borrowed from early personal websites and desktop browsers: grey beveled borders, serif text, blue underlined links, directory sidebars and visitor counters. It recalls the intimacy of a handmade website without sacrificing modern keyboard access, responsive layout or readability.
+**What (en):** Retro web design recalls early personal sites with blue links and beveled borders. A sidebar with a guestbook evokes the era without pixel art.
 
 **When to use:** 个人主页、爱好者站点、互联网历史展览或怀旧创意项目。；希望强调手工整理、慢慢发现和个人表达的内容。
 
@@ -4536,9 +4536,9 @@ Explore 进入自然物件系列，查看三个产品、加入/移除选物清�
 - Type: styles · Aliases: 千禧风 · Y2K风格 · 千禧年美学 · 镀铬金属质感 · iMac糖果色那种 · 闪亮科技感 · 千禧辣妹风 · Cyber Y2K
 - [HTML](https://atlas.gongfpp.icu/styles/y2k/) · [JSON](https://atlas.gongfpp.icu/api/concept/styles/y2k.json) · [Markdown](https://atlas.gongfpp.icu/styles/y2k.md)
 
-**What / 这是什么:** 复刻千禧年前后数码乐观主义的视觉语言：镀铬液态金属、iMac 糖果半透明塑料、 气泡字与闪光星形、粉紫蓝渐变配银白高光。它混合了对未来的天真想象与低分辨率 3D 的笨拙质感，甜腻、闪亮、毫不克制。
+**What / 这是什么:** Y2K 千禧美学用镀铬金属、半透明糖果色塑料和闪亮的星形装饰，重现千禧年前后的数码产品质感。设计音乐封面时，可以把银色高光叠在粉蓝渐变上，让标题像立体的金属字。
 
-**What (en):** A visual language reviving turn-of-the-millennium digital optimism: liquid chrome, iMac translucent candy plastics, bubble type, sparkle stars, and pink-purple-blue gradients on silver highlights. It mixes naive futurism with clumsy low-poly 3D — sweet, shiny, gloriously unrestrained.
+**What (en):** Y2K design recalls early 2000s gadgets with chrome and translucent candy colors. On an album cover, silver highlights give lettering a metallic sheen.
 
 **When to use:** 音乐 潮流 时尚品牌，瞄准怀旧千禧的年轻受众；派对 社交 娱乐类产品，需要甜腻高饱和情绪；复古主题营销活动与限定包装
 

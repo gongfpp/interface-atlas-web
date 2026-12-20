@@ -2,7 +2,7 @@
 
 > Motion · `id: elastic-bounce`
 
-The element overshoots its resting point and oscillates once or twice before settling — a springy "boing". It injects physics and playfulness, best saved for success states, reward moments and branded entrances.
+An elastic bounce briefly overshoots a target before settling back. After a task succeeds, a checkmark can grow past its final size and shrink back.
 
 **Aliases:** 弹性回跳 · 果冻效果 · 回弹动画 · 弹簧动效 · Q弹效果
 

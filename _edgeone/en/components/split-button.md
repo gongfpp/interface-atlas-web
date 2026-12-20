@@ -2,7 +2,7 @@
 
 > Components · `id: split-button`
 
-A two-part button whose main area runs the default action while an attached arrow opens a menu of related ones. It saves a targeting step compared with a separate button and menu, and hits the frequent action faster than a dropdown whose whole face opens a list. Common for save, send and new-with-variants.
+A split button pairs a default action with an arrow for alternatives. Click Save directly or open the menu to save and publish or save as a template.
 
 **Aliases:** 分裂按钮 · 组合按钮 · 带下拉的按钮 · 主副按钮 · split button
 

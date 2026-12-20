@@ -2,7 +2,7 @@
 
 > Components · `id: timeline`
 
-A display that orders events by time, using timestamps, markers and content to explain sequence. It works for activity logs, project journals or order history. Unlike a stepper, which emphasizes task stages to complete, a timeline tells an event story. Keep titles and times visible when details expand.
+A timeline arranges events in time order. Review a design project from initial goals to prototype review, expand an event or show the latest update first.
 
 **Aliases:** 按时间排的记录 · 活动时间轴 · 事件进展记录 · activity timeline
 

@@ -2,7 +2,7 @@
 
 > Components · `id: multi-select`
 
-A control for picking several values from one option set, echoing the chosen ones as removable chips. Unlike a single select, the panel stays open after each pick and every chip can be removed on its own. Fits tags, permissions and filter facets; pair it with search when the set is large.
+A multi-select lets users pick several values from one list and shows them as removable tags. An author can drop Motion while keeping Typography.
 
 **Aliases:** 多选 · 多选下拉 · 可多选的选择框 · 多选框 · multi select
 

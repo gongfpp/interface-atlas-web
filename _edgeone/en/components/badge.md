@@ -2,7 +2,7 @@
 
 > Components · `id: badge`
 
-A small status marker attached to an element's corner or inline: a dot, a count or a short label. It signals unread counts, status (new, deprecated) or category; non-interactive and visually subordinate to its host element.
+A badge adds a small status marker to an icon or label. A dot signals new messages, while a number tells you how many are unread.
 
 **Aliases:** 徽章 · 小红点 · 角标 · 状态标签 · 计数气泡 · 数字角标 · 图标右上角的小圆点
 

@@ -2,7 +2,7 @@
 
 > Components · `id: command-palette`
 
-A floating search panel summoned with ⌘K / Ctrl+K: type to filter commands, pages or content, navigate with arrow keys, execute with Enter. Popularized by macOS Spotlight; now standard in power-user products.
+A command palette filters actions and pages as you type. Search for Settings to narrow the list, or use the arrow keys to highlight a match.
 
 **Aliases:** 命令搜索框 · 快捷搜索框 · 快速操作面板 · spotlight 搜索 · ctrl+k 搜索 · Mac 那种快捷搜索框 · cmd+k
 

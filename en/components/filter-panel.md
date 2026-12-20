@@ -2,7 +2,7 @@
 
 > Components · `id: filter-panel`
 
-A panel concentrating filter controls beside the list (or revealed in a drawer or popover): checkbox groups, radios and sliders compose the current query. It syncs with the list to refresh result counts, echoes selected conditions and offers clear-all.
+A filter panel narrows a list by combining criteria. Choose lighting and metal to see matches and their count, or clear all filters to start over.
 
 **Aliases:** 筛选面板 · 过滤器 · 筛选器 · 过滤面板 · 条件筛选 · 侧边筛选 · 左边勾选条件的那种面板
 

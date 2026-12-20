@@ -2,7 +2,7 @@
 
 > Components · `id: rating`
 
-An input for a bounded subjective score, often represented by stars or labeled satisfaction levels. Hover previews a value; pointer or keyboard selection commits it. Give each level a text meaning, distinguish no rating from the lowest score, and label read-only averages and their sample counts clearly.
+A rating control lets you choose a level of satisfaction. Hover over a star to preview its label, then select a score before submitting feedback.
 
 **Aliases:** 点星星评分 · 五颗星评价 · 满意度打分 · star rating
 

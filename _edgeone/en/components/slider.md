@@ -2,7 +2,7 @@
 
 > Components · `id: slider`
 
-A draggable handle on a track picks a value from a continuous range, with the number and filled track following in real time. Ideal for magnitudes like volume, brightness or price ranges — more intuitive than a text box; supports tick marks, steps and a dual-handle range form.
+A slider adjusts a value as you drag a thumb along a track. For volume, you can watch the value change instead of typing a number in advance.
 
 **Aliases:** 滑块 · 滑动条 · 拖动条 · 调节杆 · 滑杆 · range 滑块
 

@@ -2,7 +2,7 @@
 
 > Components · `id: sidebar`
 
-A vertical navigation area pinned to one side of the page (usually the left), carrying the primary hierarchy of a product. The de facto standard of admin systems: brand and global search on top, module tree in the sidebar, content focused on the task.
+A sidebar groups navigation links vertically beside the main content. In a dashboard, select a report or collapse the sidebar to make room for the view.
 
 **Aliases:** 左侧菜单 · 侧栏 · 左边菜单 · 导航侧栏 · 固定菜单 · 网页左边固定菜单 · 侧边导航
 

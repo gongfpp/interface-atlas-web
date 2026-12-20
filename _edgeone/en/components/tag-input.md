@@ -2,7 +2,7 @@
 
 > Components · `id: tag-input`
 
-Pressing Enter or typing a separator turns the current text into a removable chip; chips line up inside the field while the caret stays at the end. It mixes free typing with per-item management — common for recipients, hashtags, file names and filter terms. Backspace removes the last chip, the × removes a specific one.
+A tag input turns typed values into separate tags. Press Enter or type a comma to add a topic, then use its remove button to drop just that topic.
 
 **Aliases:** 标签输入 · 标签框 · 打标签的输入框 · chips 输入 · token input · tag box
 

@@ -2,7 +2,7 @@
 
 > Styles · `id: aurora`
 
-An atmosphere built from large flowing gradient blooms: teal, violet and blue blurred blobs drift and merge across the background while the foreground stays minimal. Color is the protagonist — soft, cross-hue, aurora-like transitions that give the interface breath and warmth.
+Aurora gradients blend soft pools of color across a background. On a landing page, let the colors drift while the headline and button stay still.
 
 **Aliases:** 极光渐变 · 极光风格 · 渐变光斑背景 · 流动光晕设计 · 那种绿紫渐变的模糊背景 · 大面积渐变光效 · Aurora Background · Mesh Gradient
 

@@ -2,7 +2,7 @@
 
 > Components · `id: lightbox`
 
-A media overlay that enlarges an image or video over a dimmed, temporarily inert page. The media is centered and usually paired with prev/next, zoom and close. It is a modal specialised for viewing rather than for forms or copy — that is what separates it from a generic dialog.
+A lightbox displays media over a dimmed page. Select a thumbnail to see a larger photo, then use the arrows to browse the rest of the gallery.
 
 **Aliases:** 图片灯箱 · 大图预览 · 图片放大预览 · 看大图 · lightbox
 

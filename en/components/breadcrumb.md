@@ -2,7 +2,7 @@
 
 > Components · `id: breadcrumb`
 
-A hierarchical path like "Home / Library / Page" that states where the user sits in the information architecture: every ancestor is a link back, and the last item marks the current page. The cheapest way to keep users oriented — the name comes from the breadcrumbs Hansel dropped to find his way home. Usually placed above the page title.
+Breadcrumbs show the hierarchy leading to the current page. In a nested folder, select a parent to go straight there regardless of browsing history.
 
 **Aliases:** 面包屑导航 · 路径导航 · 层级路径 · 位置导航 · 首页大于分类那种路径 · 网站路径条 · trail
 

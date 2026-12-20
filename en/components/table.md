@@ -2,7 +2,7 @@
 
 > Components · `id: table`
 
-A two-dimensional grid aligning data in rows and columns — one record per row, one field per column — built for column-by-column comparison, sorting and high-volume browsing. Rows highlight on hover and support selection; column headers usually carry sort controls.
+A table aligns records in rows and fields in columns. Click the Amount header to sort orders by value, then select a row to check the customer and status.
 
 **Aliases:** 表格 · 数据表格 · 数据列表 · 二维表 · 可排序表格 · 后台数据列表 · 订单列表那种表
 

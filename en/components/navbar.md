@@ -2,7 +2,7 @@
 
 > Components · `id: navbar`
 
-A horizontal navigation bar pinned to the top of the page: brand on the left, primary links in the middle, search, actions and avatar on the right. It is the front door of a site — the 3–7 most important destinations compressed into one strip, folding into a hamburger menu on mobile. Usually kept visible with position: sticky.
+A navigation bar groups key destinations at the top of a site. Switch between Product, Resources and Pricing or expand the menu on small screens.
 
 **Aliases:** 导航栏 · 顶部菜单 · 页面最上面那一条 · header 导航 · 页头导航 · 汉堡菜单那条栏 · top bar
 

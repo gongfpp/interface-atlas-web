@@ -2,7 +2,7 @@
 
 > Components · `id: button`
 
-A clickable block that triggers one clear action — the most basic interactive element of any interface. Fill, outline and ghost styles rank primary against secondary actions; presses give instant sink-in feedback, and a busy state disables further clicks to prevent double submission.
+A button triggers an action when clicked or activated by keyboard. A solid fill makes Save Changes stand out beside Preview and Cancel.
 
 **Aliases:** 按钮 · 按键 · 点击按钮 · 主按钮 · 提交按钮 · CTA 按钮
 

@@ -2,7 +2,7 @@
 
 > Components · `id: textarea`
 
-A growing multi-line field for long text — bios, notes, messages and feedback. It grows manually or automatically, usually paired with a counter and submit button; the count turns red past the limit and content wraps instead of clipping.
+A text area accepts multiple lines of text for comments or feedback. It can grow as you type or stay at a fixed height and scroll within the field.
 
 **Aliases:** 多行输入框 · 文本域 · 大输入框 · 留言框 · 备注框 · 富文本输入区
 

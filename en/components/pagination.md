@@ -2,7 +2,7 @@
 
 > Components · `id: pagination`
 
-A page-numbered control that slices long result sets into discrete pages: users explicitly click a page number or prev / next to fetch that slice, so the current position is always known, shareable and reversible. The controlled counterpart to infinite scrolling's endless drift — the default for search results and admin tables.
+Pagination divides a long list into numbered pages and marks the current one. In search results, use Next to browse or pick a page number to revisit it.
 
 **Aliases:** 分页器 · 翻页 · 页码 · 上一页下一页 · 页码条 · pager
 

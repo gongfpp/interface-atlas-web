@@ -2,7 +2,7 @@
 
 > Styles · `id: hand-drawn`
 
-Wobbly strokes, skewed borders, paper texture and marker highlights as a human-made interface look. Circles stay imperfect, outlines tremble, icons read as quick sketches. Human warmth against machine-perfect UI.
+Hand-drawn design uses uneven outlines and paper textures to mimic a sketch. On an invitation, a marker stroke can draw attention to the date.
 
 **Aliases:** 手绘风 · 涂鸦风格 · 手绘描边 · 歪歪扭扭的线 · 纸感手写界面 · hand-drawn UI · doodle UI · sketchy UI
 

@@ -2,7 +2,7 @@
 
 > Components · `id: input`
 
-A single-line bordered field for collecting text — the basic unit of every form. Placeholder hints the expected format, focus highlights the border to guide the eye, and failed validation switches to an error color with a hint. Prefix and suffix icons or a clear button can live inside, and the value is controlled state.
+A text input collects a single line of text. If you submit an incomplete work email address, an error message shows an example of the expected format.
 
 **Aliases:** 输入框 · 文本输入框 · 文本框 · 输入栏 · 表单输入框 · 单行输入框
 

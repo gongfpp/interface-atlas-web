@@ -2,7 +2,7 @@
 
 > Components · `id: segmented-control`
 
-A compact group of mutually exclusive choices with an immediately visible selection. Use it to change a time range or display mode within the same view. Keep labels short and all choices visible. Unlike tabs, it usually changes how the current content is presented rather than moving between separate panels.
+A segmented control groups a few visible choices and applies one at a time. Switch between week, month and year to change the range of a task chart.
 
 **Aliases:** 分段选择 · 几个按钮连在一起 · 周月年切换 · segmented buttons
 

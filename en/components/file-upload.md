@@ -2,7 +2,7 @@
 
 > Components · `id: file-upload`
 
-A form region for selecting files, checking constraints and managing a pending list. It may use a native picker or a drop zone, but drag-and-drop must have a picker alternative. Selection is not upload completion: distinguish pending, processing, success and failure, and explain accepted types and size limits.
+A file upload area accepts dropped files or opens a file chooser. This demo checks type and size and lists file names without uploading anything.
 
 **Aliases:** 拖文件进去上传 · 拖拽上传框 · 选文件的地方 · dropzone
 

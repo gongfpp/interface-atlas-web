@@ -2,7 +2,7 @@
 
 > Components · `id: toolbar`
 
-A strip of controls that act on the current view or selection, grouped by function and split by separators. A toolbar runs actions; a menu lists options; site navigation says where to go. Think of an editor's bold/italic bar, an image viewer's rotate/download bar, or a list page's bulk-action bar.
+A toolbar groups common actions for the current content. Text editors can keep formatting buttons in view or show them when you select text.
 
 **Aliases:** 工具条 · 工具栏 · 操作栏 · 快捷操作那一排 · toolbar · tool bar
 

@@ -2,7 +2,7 @@
 
 > Styles · `id: y2k`
 
-A visual language reviving turn-of-the-millennium digital optimism: liquid chrome, iMac translucent candy plastics, bubble type, sparkle stars, and pink-purple-blue gradients on silver highlights. It mixes naive futurism with clumsy low-poly 3D — sweet, shiny, gloriously unrestrained.
+Y2K design recalls early 2000s gadgets with chrome and translucent candy colors. On an album cover, silver highlights give lettering a metallic sheen.
 
 **Aliases:** 千禧风 · Y2K风格 · 千禧年美学 · 镀铬金属质感 · iMac糖果色那种 · 闪亮科技感 · 千禧辣妹风 · Cyber Y2K
 

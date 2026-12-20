@@ -2,7 +2,7 @@
 
 > Styles · `id: retro-futurism`
 
-The future as imagined by the past: cream-orange-brown warm palettes, chunky rounded casings, orbit lines and planet decals, pixel screens and CRT phosphor — optimistic tech that has aged. Space-age dashboards, vintage appliances and space-race posters fold into one warm nostalgic future.
+Retrofuturism shows the future as imagined in the past. A cream panel, orange controls and orbital lines can turn a music player into a space-age console.
 
 **Aliases:** 复古未来主义 · 复古未来风 · 太空时代风 · 原子时代设计 · 七八十年代科幻风 · 落日灰壳那种怀旧科技 · Atompunk · Raygun Gothic
 

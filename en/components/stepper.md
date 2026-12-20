@@ -2,7 +2,7 @@
 
 > Components · `id: stepper`
 
-An ordered progress indicator that explains the stages of a task, the current step and completed work. Pair it with a multi-step form to make a long task easier to understand. Validate before advancing, preserve values when going back, and keep progress indication distinct from the controls that move the flow forward.
+A stepper shows completed, current and upcoming stages of a task. During workspace setup, it tracks progress while Back and Next move between stages.
 
 **Aliases:** 分步表单 · 第几步那个进度 · 步骤指示器 · wizard steps
 

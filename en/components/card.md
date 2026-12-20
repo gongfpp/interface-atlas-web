@@ -2,7 +2,7 @@
 
 > Components · `id: card`
 
-A self-contained rectangular container outlined by rounded borders or a surface colour, aggregating related content: cover, title, excerpt and actions. The universal display unit of content feeds, dashboards and commerce lists.
+A card groups related content and actions in one panel. A photo collection can show a cover and image count alongside View and Save buttons.
 
 **Aliases:** 卡片 · 卡片容器 · 信息卡 · 内容卡片 · 卡片式布局 · 商品卡片 · 一块一块的内容板
 

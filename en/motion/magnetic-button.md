@@ -2,7 +2,7 @@
 
 > Motion · `id: magnetic-button`
 
-As the cursor approaches, the button is pulled toward it like iron to a magnet, then springs home on leave. The offset is computed from cursor-to-center distance and usually clamped to 8–20px. A tactile desktop flourish common on portfolios and creative sites.
+A magnetic button shifts toward a nearby pointer and returns when it leaves. On a portfolio, the contact button can follow the cursor within a small area.
 
 **Aliases:** 磁吸按钮 · 磁性按钮 · 按钮被鼠标吸过去 · 鼠标靠近按钮偏移 · magnetic effect · 磁力吸附
 

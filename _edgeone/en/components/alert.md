@@ -2,7 +2,7 @@
 
 > Components · `id: alert`
 
-An inline, status-coloured banner inside the page flow for messages that must be seen: errors, warnings, important notices. It takes layout space instead of overlaying, and stays until the issue is resolved or the user dismisses it.
+An alert displays a prominent message within the page. If a project fails to save, it can point out that the project name is missing.
 
 **Aliases:** 警告条 · 提示横幅 · 警告框 · 通知横幅 · 错误提示条 · 页面顶部提示 · 表单提交后的错误提示
 
